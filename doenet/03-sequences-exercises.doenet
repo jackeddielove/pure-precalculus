@@ -147,30 +147,6 @@
 </problem>
 
 <problem>
-  <p>Use the definitions of convergence and divergence to infinity.</p>
-
-  <part>
-    <p>For <m>a_n = 2 + \frac{3}{n}</m>, which positive integer <m>N</m> guarantees that <m>|a_n - 2| &lt; \frac{1}{10}</m> for every integer <m>n > N</m>?</p>
-    <answer name="epsilonThreshold">
-      <choice><m>N = 5</m></choice>
-      <choice><m>N = 10</m></choice>
-      <choice credit="1"><m>N = 30</m></choice>
-      <choice>No such positive integer exists.</choice>
-    </answer>
-  </part>
-
-  <part>
-    <p>For <m>b_n = 3n - 2</m>, which positive integer <m>N</m> guarantees that <m>b_n > 100</m> for every integer <m>n > N</m>?</p>
-    <answer name="infinityThreshold">
-      <choice><m>N = 10</m></choice>
-      <choice><m>N = 20</m></choice>
-      <choice credit="1"><m>N = 34</m></choice>
-      <choice>No such positive integer exists.</choice>
-    </answer>
-  </part>
-</problem>
-
-<problem>
   <p>Suppose <m>a_n \to \infty</m> and <m>b_n \to -\infty</m>. What can be concluded about <m>a_n + b_n</m>?</p>
   <answer name="indeterminateSum">
     <choice>The sum must converge to 0.</choice>
