@@ -1,0 +1,151 @@
+<problem>
+  <p>For each series, find the limit of its terms. Use the divergence test to determine whether the series diverges or whether the test is inconclusive.</p>
+
+  <part>
+    <p><m>\sum_{k=1}^\infty \frac{2k+1}{k+3}</m></p>
+    <p>Limit of the terms: <mathInput name="divLimit1"/></p>
+    <answer name="divLimitAnswer1"><award><when>$divLimit1 = 2</when></award></answer>
+    <answer name="divConclusion1">
+      <choice credit="1">The series diverges.</choice>
+      <choice>The test is inconclusive.</choice>
+    </answer>
+  </part>
+
+  <part>
+    <p><m>\sum_{k=1}^\infty \frac{1}{k+2}</m></p>
+    <p>Limit of the terms: <mathInput name="divLimit2"/></p>
+    <answer name="divLimitAnswer2"><award><when>$divLimit2 = 0</when></award></answer>
+    <answer name="divConclusion2">
+      <choice>The series diverges.</choice>
+      <choice credit="1">The test is inconclusive.</choice>
+    </answer>
+  </part>
+
+  <part>
+    <p><m>\sum_{k=1}^\infty \frac{3k^2}{k^2+1}</m></p>
+    <p>Limit of the terms: <mathInput name="divLimit3"/></p>
+    <answer name="divLimitAnswer3"><award><when>$divLimit3 = 3</when></award></answer>
+    <answer name="divConclusion3">
+      <choice credit="1">The series diverges.</choice>
+      <choice>The test is inconclusive.</choice>
+    </answer>
+  </part>
+
+  <part>
+    <p><m>\sum_{k=1}^\infty \frac{k}{k^2+1}</m></p>
+    <p>Limit of the terms: <mathInput name="divLimit4"/></p>
+    <answer name="divLimitAnswer4"><award><when>$divLimit4 = 0</when></award></answer>
+    <answer name="divConclusion4">
+      <choice>The series diverges.</choice>
+      <choice credit="1">The test is inconclusive.</choice>
+    </answer>
+  </part>
+</problem>
+
+<problem>
+  <p>For each geometric series, identify its first term and common ratio. Determine whether the series converges or diverges. If it converges, find its sum.</p>
+
+  <part>
+    <p><m>\sum_{k=0}^\infty 3\left(\frac{1}{2}\right)^k</m></p>
+    <p>First term: <mathInput name="geoFirst1"/>; common ratio: <mathInput name="geoRatio1"/></p>
+    <answer name="geoTerms1"><award><when>$geoFirst1 = 3 and $geoRatio1 = 1/2</when></award></answer>
+    <choiceInput name="geoChoice1">
+      <choice name="geoConverges1">Converges</choice>
+      <choice name="geoDiverges1">Diverges</choice>
+    </choiceInput>
+    <group hide="not $geoConverges1.selected">
+      <p>Sum: <mathInput name="geoSum1"/></p>
+    </group>
+    <answer name="geoResult1"><award><when>$geoConverges1.selected and $geoSum1 = 6</when></award></answer>
+  </part>
+
+  <part>
+    <p><m>\sum_{k=1}^\infty \left(-\frac{1}{3}\right)^k</m></p>
+    <p>First term: <mathInput name="geoFirst2"/>; common ratio: <mathInput name="geoRatio2"/></p>
+    <answer name="geoTerms2"><award><when>$geoFirst2 = -1/3 and $geoRatio2 = -1/3</when></award></answer>
+    <choiceInput name="geoChoice2">
+      <choice name="geoConverges2">Converges</choice>
+      <choice name="geoDiverges2">Diverges</choice>
+    </choiceInput>
+    <group hide="not $geoConverges2.selected">
+      <p>Sum: <mathInput name="geoSum2"/></p>
+    </group>
+    <answer name="geoResult2"><award><when>$geoConverges2.selected and $geoSum2 = -1/4</when></award></answer>
+  </part>
+
+  <part>
+    <p><m>\sum_{k=0}^\infty 2\left(\frac{3}{2}\right)^k</m></p>
+    <p>First term: <mathInput name="geoFirst3"/>; common ratio: <mathInput name="geoRatio3"/></p>
+    <answer name="geoTerms3"><award><when>$geoFirst3 = 2 and $geoRatio3 = 3/2</when></award></answer>
+    <choiceInput name="geoChoice3">
+      <choice name="geoConverges3">Converges</choice>
+      <choice name="geoDiverges3">Diverges</choice>
+    </choiceInput>
+    <group hide="not $geoConverges3.selected">
+      <p>Sum: <mathInput name="geoSum3"/></p>
+    </group>
+    <answer name="geoResult3"><award><when>$geoDiverges3.selected</when></award></answer>
+  </part>
+
+  <part>
+    <p><m>4-4+4-4+\cdots</m></p>
+    <p>First term: <mathInput name="geoFirst4"/>; common ratio: <mathInput name="geoRatio4"/></p>
+    <answer name="geoTerms4"><award><when>$geoFirst4 = 4 and $geoRatio4 = -1</when></award></answer>
+    <choiceInput name="geoChoice4">
+      <choice name="geoConverges4">Converges</choice>
+      <choice name="geoDiverges4">Diverges</choice>
+    </choiceInput>
+    <group hide="not $geoConverges4.selected">
+      <p>Sum: <mathInput name="geoSum4"/></p>
+    </group>
+    <answer name="geoResult4"><award><when>$geoDiverges4.selected</when></award></answer>
+  </part>
+</problem>
+
+<problem>
+  <p>For each series, expand the first few terms on paper to show the cancellation. Enter a formula in <m>n</m> for the <m>n</m>th partial sum, and use it to determine whether the series converges or diverges. If it converges, find its sum.</p>
+
+  <part>
+    <p><m>\sum_{k=1}^\infty \left(\frac{1}{k}-\frac{1}{k+3}\right)</m></p>
+    <p><m>S_n = </m><mathInput name="telFormula1"/></p>
+    <answer name="telFormulaAnswer1">
+      <award><when>$telFormula1 = (11/6 - 1/(n+1) - 1/(n+2) - 1/(n+3))</when></award>
+    </answer>
+    <choiceInput name="telChoice1">
+      <choice name="telConverges1">Converges</choice>
+      <choice name="telDiverges1">Diverges</choice>
+    </choiceInput>
+    <group hide="not $telConverges1.selected">
+      <p>Sum: <mathInput name="telSum1"/></p>
+    </group>
+    <answer name="telResult1"><award><when>$telConverges1.selected and $telSum1 = 11/6</when></award></answer>
+  </part>
+
+  <part>
+    <p><m>\sum_{k=1}^\infty \frac{1}{k(k+1)}</m>, where <m>\frac{1}{k(k+1)}=\frac{1}{k}-\frac{1}{k+1}</m>.</p>
+    <p><m>S_n = </m><mathInput name="telFormula2"/></p>
+    <answer name="telFormulaAnswer2"><award><when>$telFormula2 = (1 - 1/(n+1))</when></award></answer>
+    <choiceInput name="telChoice2">
+      <choice name="telConverges2">Converges</choice>
+      <choice name="telDiverges2">Diverges</choice>
+    </choiceInput>
+    <group hide="not $telConverges2.selected">
+      <p>Sum: <mathInput name="telSum2"/></p>
+    </group>
+    <answer name="telResult2"><award><when>$telConverges2.selected and $telSum2 = 1</when></award></answer>
+  </part>
+
+  <part>
+    <p><m>\sum_{k=1}^\infty \bigl((k+1)^2-k^2\bigr)</m></p>
+    <p><m>S_n = </m><mathInput name="telFormula3"/></p>
+    <answer name="telFormulaAnswer3"><award><when>$telFormula3 = ((n+1)^2 - 1)</when></award></answer>
+    <choiceInput name="telChoice3">
+      <choice name="telConverges3">Converges</choice>
+      <choice name="telDiverges3">Diverges</choice>
+    </choiceInput>
+    <group hide="not $telConverges3.selected">
+      <p>Sum: <mathInput name="telSum3"/></p>
+    </group>
+    <answer name="telResult3"><award><when>$telDiverges3.selected</when></award></answer>
+  </part>
+</problem>

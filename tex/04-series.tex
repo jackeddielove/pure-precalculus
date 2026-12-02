@@ -50,4 +50,193 @@ S_4 &= \sum_{k=1}^{4} (2k - 1) = (2(1) - 1) + (2(2) - 1) + (2(3) - 1) + (2(4) - 
 
 \doenetlink{Series Preview Activity}{https://doenet.org/code/541419}
 
+\section{Convergence of Series}\label{sec:convergence-series}
+
+In the introduction, we defined the \(n\)th partial sum of a sequence \((a_k)_{k=1}^\infty\) as
+\[S_n = \sum_{k=1}^n a_k.\]
+Thus the first few partial sums are:
+\[S_1 = a_1, \quad S_2 = a_1 + a_2, \quad S_3 = a_1 + a_2 + a_3, \quad \ldots.\]
+Note that the partial sums \(S_n\) form a sequence themselves, \((S_1, S_2, S_3, \ldots)\). It is the sequence of partial sums that we now turn our attention to.
+
+% We can extend the notion of the partial sum of a sequence, introduced in \cref{sec:intro-series}, to the sum of \emph{all} the terms in the sequence, which is an infinite sum known as a series.
+
+\begin{definition}\label{def:series}
+Given a sequence \((a_k)_{k=1}^\infty\), the \textbf{infinite series}
+\(\sum_{k=1}^\infty a_k\) is the formal sum
+\[a_1+a_2+a_3+\cdots.\]
+\end{definition}
+
+We use the term \emph{formal sum} to emphasize that the series is a formal mathematical object, not necessarily a number that can be computed directly. Consider the sequence \((n)_{n=1}^\infty\). The corresponding series is
+\[\sum_{n=1}^\infty n = 1 + 2 + 3 + \cdots.\]
+This sum does not ``add up'' to a finite value. Perhaps surprisingly, some infinite sums do add up to a finite number if we are careful about what we mean by ``add up''.
+
+\begin{definition}\label{def:series-convergence}
+Let \(S_n=\sum_{k=1}^n a_k\) be the \(n\)th partial sum of a series.
+If the sequence of partial sums \((S_n)\) converges to a finite limit \(S\),
+then the series \(\sum_{k=1}^\infty a_k\) is \textbf{convergent}, and its
+sum is \(S\):
+\[\sum_{k=1}^\infty a_k = \lim_{n\to\infty} S_n = S.\]
+If \((S_n)\) does not converge to a finite limit, the series is
+\textbf{divergent}.
+\end{definition}
+
+\begin{example}\label{ex:convergent-series}
+Consider the series \(\sum_{k=1}^\infty \frac{1}{2^k}\).
+
+The partial sums are:
+\begin{align*}
+S_1 &= \frac{1}{2}, \\
+S_2 &= \frac{1}{2} + \frac{1}{4} = \frac{3}{4}, \\
+S_3 &= \frac{1}{2} + \frac{1}{4} + \frac{1}{8} = \frac{7}{8}, \\
+S_4 &= \frac{1}{2} + \frac{1}{4} + \frac{1}{8} + \frac{1}{16} = \frac{15}{16}.
+\end{align*}
+In general, \(S_n = \frac{2^n - 1}{2^n}\), or equivalently, \(S_n = 1 - \frac{1}{2^n}\). As \(n \to \infty\), we have \(S_n \to 1\). Therefore, the series is convergent and its sum is 1.
+\end{example}
+
+\begin{example}\label{ex:divergent-series}
+Consider the series \(\sum_{k=1}^\infty 2\).
+
+The partial sums are:
+\begin{align*}
+S_1 &= 2, \\
+S_2 &= 2 + 2 = 4, \\
+S_3 &= 2 + 2 + 2 = 6, \\
+S_4 &= 2 + 2 + 2 + 2 = 8.
+\end{align*}
+The \(n\)th partial sum is \(S_n = 2n\). As \(n \to \infty\), we have \(S_n \to \infty\). Therefore, the
+series diverges.
+\end{example}
+
+Notice that the terms in the series in \cref{ex:convergent-series} approach zero as \(k \to \infty\), while the terms in the series in \cref{ex:divergent-series} remain constant. It stands to reason that if the terms of a series do not tend to zero, then the series does not converge. We make this a formal result with the \(n\)th term test, also known as the divergence test.
+
+\begin{calloutbox}{Divergence Test}\label{callout:divergence-test}
+If \(\lim_{k \to \infty} a_k \neq 0\), then the series \(\sum_{k=1}^\infty a_k\) diverges.
+\medskip
+
+The divergence test is a necessary condition for convergence, but it is not sufficient. That is, if \(\lim_{k \to \infty} a_k = 0\), the series may still diverge. For example, the harmonic series \(\sum_{k=1}^\infty \frac{1}{k}\) has terms that approach zero, but the series diverges. (The proof that the harmonic series diverges is beyond the scope of this class.)
+\end{calloutbox}
+
+\begin{example}\label{ex:divergence-test}
+Consider the series
+\[\sum_{k=1}^\infty \frac{k}{k+1} = \frac{1}{2} + \frac{2}{3} + \frac{3}{4} + \cdots.\]
+Since
+\[\lim_{k\to\infty} \frac{k}{k+1} = 1 \neq 0,\]
+the divergence test tells us that the series diverges.
+\end{example}
+
+\begin{example}\label{ex:divergence-test-inconclusive}
+Consider the series
+\[\sum_{k=1}^\infty \frac{1}{k^2} = \frac{1}{1^2} + \frac{1}{2^2} + \frac{1}{3^2} + \cdots.\]
+Since
+\[\lim_{k\to\infty} \frac{1}{k^2} = 0,\]
+the divergence test is inconclusive. We need another method to determine
+whether the series converges or diverges.
+\end{example}
+
+\section{Some Important Series}\label{sec:important-series}
+
+Knowing whether or not a series \(\sum_{k=1}^\infty a_k\) converges, according to the definition of convergence, hinges on knowing the behavior of its sequence of partial sums \((S_n)\). However, finding a formula for the \(n\)th partial sum \(S_n\) of a series can be difficult. In this section, we look at particular kinds of series where this is possible.
+
+\subsection*{Geometric Series}
+
+Consider the geometric series 
+\[\sum_{k=0}^\infty ar^k = a + ar + ar^2 + ar^3 + \cdots.\]
+We first note that if \(|r| \geq 1\), the terms of the series do not approach zero, so the series diverges by the divergence test. If \(|r| < 1\), we investigate the sequence of partial sums to determine whether it converges. Its first few partial sums are:
+\begin{align*}
+S_0 &= a, \\
+S_1 &= a + ar, \\
+S_2 &= a + ar + ar^2, \\
+S_3 &= a + ar + ar^2 + ar^3
+\end{align*}
+and its \(n\)th partial sum is
+\[S_n = a + ar + ar^2 + \cdots + ar^n.\]
+Using algebra, we can find a closed formula for \(S_n\). Multiplying by \(r\) gives
+\[rS_n = ar + ar^2 + \cdots + ar^n + ar^{n+1}.\]
+Subtracting this equation from the equation for \(S_n\), the middle terms cancel:
+\[S_n - rS_n = a - ar^{n+1}.\]
+Factoring out an \(S_n\) on the left and an \(a\) on the right gives
+\[S_n(1 - r) = a(1 - r^{n+1}),\]
+and thus
+\[S_n = \frac{a(1-r^{n+1})}{1-r}.\]
+If the sequence \((S_n)\) converges, then the geometric series converges. Indeed, we have
+\[\lim_{n \to \infty} S_n = \lim_{n \to \infty} \frac{a(1-r^{n+1})}{1-r} = \frac{a}{1-r}.\]
+
+\begin{calloutbox}{Geometric Series}\label{callout:geometric-series}
+A geometric series \(\sum_{k=0}^\infty ar^k\) converges if and only if \(|r| < 1\). In this case, the series converges to \(\frac{a}{1-r}\).
+\end{calloutbox}
+
+\subsection*{Telescoping Series}
+
+In a telescoping series, the partial sums simplify because terms cancel when the summands are expanded.
+
+\begin{example}\label{ex:telescoping-series}
+Consider the series
+\[\sum_{k=1}^\infty \left(\frac{1}{k} - \frac{1}{k+1}\right).\]
+Its
+\(n\)th partial sum is
+\begin{align*}
+S_n &= \left(1-\frac{1}{2}\right)
+    + \left(\frac{1}{2}-\frac{1}{3}\right)
+    + \cdots
+    + \left(\frac{1}{n}-\frac{1}{n+1}\right) \\
+    &= 1-\frac{1}{n+1}.
+\end{align*}
+All the intermediate terms cancel. Thus,
+\[\lim_{n\to\infty} S_n = \lim_{n\to\infty} \left(1-\frac{1}{n+1}\right) = 1,\]
+so the series converges to \(1\).
+\end{example}
+
+\begin{example}\label{ex:telescoping-series-two}
+Consider the series
+\[\sum_{k=1}^\infty \left(\frac{1}{k}-\frac{1}{k+2}\right).\]
+For \(n \geq 4\), its \(n\)th partial sum is
+\begin{align*}
+S_n &= \left(1-\frac{1}{3}\right)
+    + \left(\frac{1}{2}-\frac{1}{4}\right)
+    + \left(\frac{1}{3}-\frac{1}{5}\right)
+    + \cdots
+    + \left(\frac{1}{n}-\frac{1}{n+2}\right) \\
+    &= \left(1+\frac{1}{2}+\frac{1}{3}+\cdots+\frac{1}{n}\right)
+    - \left(\frac{1}{3}+\cdots+\frac{1}{n}+\frac{1}{n+1}+\frac{1}{n+2}\right) \\
+    &= 1+\frac{1}{2}-\frac{1}{n+1}-\frac{1}{n+2}.
+\end{align*}
+The terms from \(\frac{1}{3}\) through \(\frac{1}{n}\) cancel.
+Thus we have
+\[\lim_{n \to \infty} S_n = \lim_{n \to \infty} \left(1+\frac{1}{2}-\frac{1}{n+1}-\frac{1}{n+2}\right) = 1+\frac{1}{2} = \frac{3}{2}.\]
+\end{example}
+
+\section{Activities}\label{sec:activities}
+
+\begin{activity}\label{act:divergence-test} Using the Divergence Test
+
+For each series, find the limit of its terms. Use the divergence test to determine whether the series diverges or whether the test is inconclusive.
+\begin{enumerate}[label=(\alph*)]
+    \item \(\displaystyle\sum_{k=1}^\infty \frac{2k+1}{k+3}\)
+    \item \(\displaystyle\sum_{k=1}^\infty \frac{1}{k+2}\)
+    \item \(\displaystyle\sum_{k=1}^\infty \frac{3k^2}{k^2+1}\)
+    \item \(\displaystyle\sum_{k=1}^\infty \frac{k}{k^2+1}\)
+\end{enumerate}
+\end{activity}
+
+\begin{activity}\label{act:geometric-series} Geometric Series
+
+For each geometric series, identify its first term and common ratio. Determine whether the series converges or diverges. If it converges, find its sum.
+\begin{enumerate}[label=(\alph*)]
+    \item \(\displaystyle\sum_{k=0}^\infty 3\left(\frac{1}{2}\right)^k\)
+    \item \(\displaystyle\sum_{k=1}^\infty \left(-\frac{1}{3}\right)^k\)
+    \item \(\displaystyle\sum_{k=0}^\infty 2\left(\frac{3}{2}\right)^k\)
+    \item \(4-4+4-4+\cdots\)
+\end{enumerate}
+\end{activity}
+
+\begin{activity}\label{act:telescoping-series} Telescoping Series
+
+For each series, expand the first few terms to show the cancellation. Find a formula for the \(n\)th partial sum, and use it to determine whether the series converges or diverges. If it converges, find its sum.
+\begin{enumerate}[label=(\alph*)]
+    \item \(\displaystyle\sum_{k=1}^\infty \left(\frac{1}{k}-\frac{1}{k+3}\right)\)
+    \item \(\displaystyle\sum_{k=1}^\infty \frac{1}{k(k+1)}\), where \(\displaystyle\frac{1}{k(k+1)}=\frac{1}{k}-\frac{1}{k+1}\)
+    \item \(\displaystyle\sum_{k=1}^\infty \bigl((k+1)^2-k^2\bigr)\)
+\end{enumerate}
+\end{activity}
+
 \end{document}
