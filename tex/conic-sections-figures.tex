@@ -1,6 +1,7 @@
 \documentclass{article}
 
 \usepackage{tikz}
+\usetikzlibrary{arrows.meta}
 
 \title{Conic Sections}
 \author{}
@@ -33,6 +34,15 @@
             (1.8,-1.8,{0.5+1.8*\slope}) --
             (1.8,1.8,{0.5+1.8*\slope}) --
             (-1.8,1.8,{0.5-1.8*\slope}) -- cycle;
+
+        % Unit normal vector to z = 0.5 + slope*x.
+        \pgfmathsetmacro{\normalx}{-\slope/sqrt(1+\slope*\slope)}
+        \pgfmathsetmacro{\normalz}{1/sqrt(1+\slope*\slope)}
+        \coordinate (normalstart) at (0,0,0.5);
+        \coordinate (normalend) at
+            ({1.2*\normalx},{0},{0.5+1.2*\normalz});
+        \draw[red!75!black, very thick, -{Latex}]
+            (normalstart) -- (normalend);
 
         % Double cone and its axis.
         \draw[gray, dashed] (0,0,-2.1) -- (0,0,2.1);

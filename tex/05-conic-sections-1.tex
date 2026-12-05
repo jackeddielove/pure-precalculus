@@ -1,6 +1,66 @@
 \documentclass{article}
 
 \input{preamble}
+\usetikzlibrary{arrows.meta}
+
+% Cone and conic-section plots.
+\newcommand{\coniccurve}[1]{%
+    \draw[blue!70!black, very thick]
+        plot[domain=#1, samples=140, variable=\t]
+        ({0.5*cos(\t)/(1-\slope*cos(\t))},
+         {0.5*sin(\t)/(1-\slope*cos(\t))},
+         {0.5/(1-\slope*cos(\t))});
+}
+
+\newcommand{\conicfigure}[2]{%
+    \begin{tikzpicture}[
+        scale=0.55,
+        x={(1cm,0cm)}, y={(0.45cm,-0.35cm)}, z={(0cm,1cm)}
+    ]
+        \def\slope{#1}
+
+        \fill[blue!15, opacity=0.6]
+            (-1.8,-1.8,{0.5-1.8*\slope}) --
+            (1.8,-1.8,{0.5+1.8*\slope}) --
+            (1.8,1.8,{0.5+1.8*\slope}) --
+            (-1.8,1.8,{0.5-1.8*\slope}) -- cycle;
+        \draw[blue!50!black]
+            (-1.8,-1.8,{0.5-1.8*\slope}) --
+            (1.8,-1.8,{0.5+1.8*\slope}) --
+            (1.8,1.8,{0.5+1.8*\slope}) --
+            (-1.8,1.8,{0.5-1.8*\slope}) -- cycle;
+
+        % Unit normal vector to z = 0.5 + slope*x.
+        \pgfmathsetmacro{\normalx}{-\slope/sqrt(1+\slope*\slope)}
+        \pgfmathsetmacro{\normalz}{1/sqrt(1+\slope*\slope)}
+        \coordinate (normalstart) at (0,0,0.5);
+        \coordinate (normalend) at
+            ({1.2*\normalx},{0},{0.5+1.2*\normalz});
+        \draw[red!75!black, very thick, -{Latex}]
+            (normalstart) -- (normalend);
+
+        \draw[gray, dashed] (0,0,-2.1) -- (0,0,2.1);
+        \pgfmathsetmacro{\viewangle}{atan(0.45)}
+        \pgfmathsetmacro{\tangentangle}{asin(0.35/sqrt(1+0.45^2))}
+        \draw[gray!70!black, thick]
+            ({1.8*cos(\viewangle+\tangentangle)},
+             {1.8*sin(\viewangle+\tangentangle)},1.8) -- (0,0,0) --
+            ({1.8*cos(\viewangle+180-\tangentangle)},
+             {1.8*sin(\viewangle+180-\tangentangle)},1.8)
+            ({1.8*cos(\viewangle-\tangentangle)},
+             {1.8*sin(\viewangle-\tangentangle)},-1.8) -- (0,0,0) --
+            ({1.8*cos(\viewangle+180+\tangentangle)},
+             {1.8*sin(\viewangle+180+\tangentangle)},-1.8);
+        \draw[gray!70!black]
+            plot[domain=0:360, samples=100, variable=\t]
+            ({1.8*cos(\t)},{1.8*sin(\t)},1.8);
+        \draw[gray!70!black]
+            plot[domain=0:360, samples=100, variable=\t]
+            ({1.8*cos(\t)},{1.8*sin(\t)},-1.8);
+
+        #2
+    \end{tikzpicture}%
+}
 
 \title{Conic Sections 1}
 \author{}
@@ -12,13 +72,124 @@
 
 \section{Introduction to Conic Sections}\label{sec:conics-intro}
 
-Suggested topics:
-\begin{itemize}
-    \item Conic sections as curves formed by intersecting a plane with a double cone.
-    \item How the orientation of the plane produces circles, parabolas, ellipses, and hyperbolas.
-\end{itemize}
+Conic sections are curves formed by intersecting a plane with a double cone. The type of curve depends on the angle between the plane's normal vector and the angle of the cone. If the normal vector is parallel to the cone's axis, the intersection is a circle. If the normal vector is at an angle less than the cone's half-angle, the intersection is an ellipse. If the normal vector is at an angle equal to the cone's half-angle, the intersection is a parabola. If the normal vector is at an angle greater than the cone's half-angle, the intersection is a hyperbola.
+
+\pgfmathsetmacro{\parabolaangle}{acos(1-0.5/1.8)}
+\pgfmathsetmacro{\hyperbolaupperangle}{acos((1-0.5/1.8)/1.5)}
+\pgfmathsetmacro{\hyperbolalowerangle}{acos((1+0.5/1.8)/1.5)}
+
+\begin{figure}[H]
+    \centering
+    \begin{minipage}{0.49\textwidth}
+        \centering
+        \conicfigure{0}{\coniccurve{0:360}}
+        \textbf{Circle}
+    \end{minipage}
+    \begin{minipage}{0.49\textwidth}
+        \centering
+        \conicfigure{0.5}{\coniccurve{0:360}}
+        \textbf{Ellipse}
+    \end{minipage}
+
+    \bigskip
+
+    \begin{minipage}{0.49\textwidth}
+        \centering
+        \conicfigure{1}{\coniccurve{\parabolaangle:360-\parabolaangle}}
+        \textbf{Parabola}
+    \end{minipage}
+    \begin{minipage}{0.49\textwidth}
+        \centering
+        \conicfigure{1.5}{
+            \coniccurve{\hyperbolaupperangle:360-\hyperbolaupperangle}
+            \coniccurve{-\hyperbolalowerangle:\hyperbolalowerangle}
+        }
+        \textbf{Hyperbola}
+    \end{minipage}
+    \caption{A plane intersecting a double cone forms a circle, ellipse, parabola, or hyperbola. The red arrows show the plane's normal vectors.}
+    \label{fig:conic-sections}
+\end{figure}
+
+In Conic Sections 1, we will focus on circles and parabolas. In Conic Sections 2, we will explore ellipses and hyperbolas.
 
 \section{Circles}\label{sec:conics-circles}
+
+Circles are a type of conic section that can be defined as the set of all points in a plane that are equidistant from a fixed point, called the center. The distance from the center to any point on the circle is called the radius. The circle with radius $r$ and center $(h,k)$ can be represented by the equation:
+\[
+(x - h)^2 + (y - k)^2 = r^2.
+\]
+As shown in \cref{fig:circle-pythagorean}, this equation follows from the Pythagorean theorem.
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[scale=0.8]
+        \draw[->] (-0.5,0) -- (5,0) node[right] {$x$};
+        \draw[->] (0,-0.5) -- (0,5) node[above] {$y$};
+        \draw[blue!70!black, thick] (2.5,2.5) circle (2);
+        \draw[red!75!black, thick] (2.5,2.5) -- (4.1,3.7)
+            node[midway, above left] {$r$};
+        \draw[thick] (2.5,2.5) -- (4.1,2.5)
+            node[midway, below] {$x-h$}
+            -- (4.1,3.7) node[midway, right, fill=white, inner sep=1pt] {$y-k$};
+        \draw (3.85,2.5) -- (3.85,2.75) -- (4.1,2.75);
+        \fill (2.5,2.5) circle (2pt) node[above left] {$(h,k)$};
+        \fill (4.1,3.7) circle (2pt) node[above right] {$(x,y)$};
+    \end{tikzpicture}
+    \caption{For the point shown, the horizontal and vertical legs have lengths \(x-h\) and \(y-k\), and the hypotenuse has length \(r\).}
+    \label{fig:circle-pythagorean}
+\end{figure}
+
+\begin{example}\label{ex:unit-circle}
+    The \textbf{unit circle} has center \((0,0)\) and radius \(1\). Its equation is
+    \[
+        x^2 + y^2 = 1.
+    \]
+    \begin{center}
+    \begin{tikzpicture}
+        \begin{axis}[
+            axis lines=middle, axis equal image,
+            xlabel={$x$}, ylabel={$y$},
+            xmin=-1.5, xmax=1.5, ymin=-1.5, ymax=1.5,
+            xtick={-1,0,1}, ytick={-1,0,1},
+            grid=major, width=0.55\textwidth
+        ]
+            \addplot[blue!70!black, thick, domain=0:360, samples=100]
+                ({cos(x)}, {sin(x)});
+            \addplot[only marks, mark=*, mark size=1.5pt] coordinates {(0,0)};
+            \draw[red!75!black, thick] (axis cs:0,0) -- (axis cs:1,0)
+                node[midway, above] {$1$};
+        \end{axis}
+    \end{tikzpicture}
+    \end{center}
+\end{example}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{example}\label{ex:shifted-circle}
+    A circle with center \((2,-1)\) and radius \(3\) has equation
+    \[
+        (x-2)^2 + (y+1)^2 = 9.
+    \]
+    \begin{center}
+    \begin{tikzpicture}
+        \begin{axis}[
+            axis lines=middle, axis equal image,
+            xlabel={$x$}, ylabel={$y$},
+            xmin=-2, xmax=6, ymin=-5, ymax=3,
+            xtick={-2,-1,...,6}, ytick={-5,-4,...,3},
+            xticklabels=\empty, yticklabels=\empty,
+            grid=major, width=0.55\textwidth
+        ]
+            \addplot[blue!70!black, thick, domain=0:360, samples=100]
+                ({2+3*cos(x)}, {-1+3*sin(x)});
+            \addplot[only marks, mark=*, mark size=1.5pt] coordinates {(2,-1)};
+            \node[below] at (axis cs:2,-1) {$(2,-1)$};
+            \draw[red!75!black, thick] (axis cs:2,-1) -- (axis cs:5,-1)
+                node[midway, above] {$3$};
+        \end{axis}
+    \end{tikzpicture}
+    \end{center}
+\end{example}
+\end{minipage}
 
 Suggested topics:
 \begin{itemize}
@@ -28,6 +199,43 @@ Suggested topics:
 \end{itemize}
 
 \section{Parabolas}\label{sec:conics-parabolas}
+
+
+Parabolas are a type of conic section that can be defined as the set of all points in a plane that are equidistant from a fixed point, called the \textbf{focus}, and a fixed line, called the \textbf{directrix}. The \textbf{vertex} is the point on the parabola that is closest to the focus and lies on the \textbf{axis of symmetry}, which is a line that passes through the vertex and focus and is perpendicular to the directrix.
+
+\begin{figure}[H]
+    \centering
+    \begin{tikzpicture}[scale=0.75]
+        \draw[->] (-4.2,-2.8) -- (4,-2.8) node[right] {$x$};
+        \draw[->] (-2.2,-4.3) -- (-2.2,3.5) node[above] {$y$};
+        \begin{scope}[rotate=-25]
+            \draw[gray!70!black, dashed] (0,-1.5) -- (0,3.2);
+            \draw[gray!70!black, dashed] (-3,-1) -- (3.5,-1);
+            \draw[blue!70!black, very thick, domain=-3:3.5, samples=100]
+                plot (\x, {\x*\x/4});
+            \draw[red!75!black, thick] (0,1) -- (2.8,1.96) -- (2.8,-1);
+            \draw (2.6,-1) -- (2.6,-0.8) -- (2.8,-0.8);
+            \coordinate (vertex) at (0,0);
+            \coordinate (focus) at (0,1);
+            \coordinate (point) at (2.8,1.96);
+            \coordinate (focus-distance) at (1.4,1.48);
+            \coordinate (directrix-distance) at (2.8,0.48);
+            \coordinate (axis-end) at (0,3.2);
+            \coordinate (directrix-end) at (3.5,-1);
+        \end{scope}
+        \fill (vertex) circle (2pt)
+            node[left=3pt, fill=white, inner sep=1pt] {Vertex};
+        \fill (focus) circle (2pt)
+            node[above=3pt, fill=white, inner sep=1pt] {Focus};
+        \fill (point) circle (2pt) node[above=5pt] {\(P\)};
+        \node[above, red!75!black] at (focus-distance) {\(d\)};
+        \node[right, red!75!black] at (directrix-distance) {\(d\)};
+        \node[above] at (axis-end) {Axis of symmetry};
+        \node[right] at (directrix-end) {Directrix};
+    \end{tikzpicture}
+    \caption{Given any point \(P\) on the parabola, the distances from \(P\) to the focus and perpendicularly to the directrix are equal.}
+    \label{fig:parabola-focus-directrix}
+\end{figure}
 
 Suggested topics:
 \begin{itemize}
@@ -51,5 +259,16 @@ Suggested topics:
     \item Modeling circular paths.
     \item Parabolic reflectors and their focal property.
 \end{itemize}
+
+\section{Activities}\label{sec:conics-activities-1}
+
+\begin{activity} Circles
+\begin{enumerate}[label=(\alph*)]
+    \item\label{act:graphing-a-circle} Find the center and radius of the circle \((x+3)^2+(y-2)^2=16\). Sketch its graph and label the center and four points on the circle.
+    \item\label{act:writing-a-circle-equation} Write an equation for the circle with center \((1,-2)\) that passes through \((4,2)\). Sketch the circle and label its center and the given point.
+    \item Write an equation for the circle with center \((1,-2)\) that passes through a point \((a,b)\ne(1,-2)\).
+    \item\label{act:circles-through-two-points} Let \(A=(0,0)\) and \(B=(6,0)\). Find the centers and equations of the two circles of radius \(5\) that pass through both \(A\) and \(B\). Explain why there are exactly two such circles.
+\end{enumerate}
+\end{activity}
 
 \end{document}
