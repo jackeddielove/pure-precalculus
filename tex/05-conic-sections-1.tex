@@ -10,31 +10,6 @@
 
 \maketitle
 
-\begin{center}
-\begin{tikzpicture}[scale=1.5]
-    % Cone
-    \fill[gray!15] (-2,0) -- (0,4) -- (2,0)
-        arc[start angle=0, end angle=-180, x radius=2, y radius=0.45]
-        -- cycle;
-
-    % Intersecting plane
-    \fill[blue!15, opacity=0.7]
-        (-1.6,1.66) -- (1.3,1.66) -- (1.6,2.34) -- (-1.3,2.34) -- cycle;
-    \draw[blue!60!black]
-        (-1.6,1.66) -- (1.3,1.66) -- (1.6,2.34) -- (-1.3,2.34) -- cycle;
-
-    % Cone edges and base
-    \draw[thick] (-2,0) -- (0,4) -- (2,0);
-    \draw[dashed] (2,0)
-        arc[start angle=0, end angle=180, x radius=2, y radius=0.45];
-    \draw[thick] (-2,0)
-        arc[start angle=180, end angle=360, x radius=2, y radius=0.45];
-
-    % Circular intersection
-    \draw[blue!70!black, very thick] (0,2) ellipse (1 and 0.225);
-\end{tikzpicture}
-\end{center}
-
 \section{Introduction to Conic Sections}\label{sec:conics-intro}
 
 Suggested topics:
