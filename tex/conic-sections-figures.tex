@@ -1,4 +1,9 @@
-\documentclass{article}
+% Define \conicpreview as 0, 1, 2, or 3 to export a single unlabeled figure.
+\ifdefined\conicpreview
+    \documentclass[tikz,border=4pt]{standalone}
+\else
+    \documentclass{article}
+\fi
 
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta}
@@ -70,14 +75,28 @@
 
 \begin{document}
 
+\pgfmathsetmacro{\parabolaangle}{acos(1-0.5/1.8)}
+\pgfmathsetmacro{\hyperbolaupperangle}{acos((1-0.5/1.8)/1.5)}
+\pgfmathsetmacro{\hyperbolalowerangle}{acos((1+0.5/1.8)/1.5)}
+
+\ifdefined\conicpreview
+    \ifcase\conicpreview
+        \conicfigure{0}{\coniccurve{0:360}}
+    \or
+        \conicfigure{0.5}{\coniccurve{0:360}}
+    \or
+        \conicfigure{1}{\coniccurve{\parabolaangle:360-\parabolaangle}}
+    \or
+        \conicfigure{1.5}{
+            \coniccurve{\hyperbolaupperangle:360-\hyperbolaupperangle}
+            \coniccurve{-\hyperbolalowerangle:\hyperbolalowerangle}
+        }
+    \fi
+\else
 \maketitle
 
 The blue curve is the intersection of the plane with the double cone.
 The open curves are shown only within the drawn portion of the cone.
-
-\pgfmathsetmacro{\parabolaangle}{acos(1-0.5/1.8)}
-\pgfmathsetmacro{\hyperbolaupperangle}{acos((1-0.5/1.8)/1.5)}
-\pgfmathsetmacro{\hyperbolalowerangle}{acos((1+0.5/1.8)/1.5)}
 
 \begin{center}
 \begin{minipage}{0.49\textwidth}
@@ -111,5 +130,6 @@ The open curves are shown only within the drawn portion of the cone.
     \textbf{Hyperbola}
 \end{minipage}
 \end{center}
+\fi
 
 \end{document}

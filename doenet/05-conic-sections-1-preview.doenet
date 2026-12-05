@@ -1,0 +1,31 @@
+<problem>
+  <p>For each picture, type the name of the conic section shown in blue. The open curves are shown only within the drawn portion of the cone.</p>
+
+  <part>
+    <image source="https://raw.githubusercontent.com/jackeddielove/pure-precalculus/main/docs/figures/conic-sections-preview-1.png" width="320px">
+      <shortDescription>A plane intersects a double cone, with the intersection shown in blue.</shortDescription>
+    </image>
+    <answer name="conic1" type="text" caseInsensitiveMatch>circle</answer>
+  </part>
+
+  <part>
+    <image source="https://raw.githubusercontent.com/jackeddielove/pure-precalculus/main/docs/figures/conic-sections-preview-2.png" width="320px">
+      <shortDescription>A plane intersects a double cone, with the intersection shown in blue.</shortDescription>
+    </image>
+    <answer name="conic2" type="text" caseInsensitiveMatch>hyperbola</answer>
+  </part>
+
+  <part>
+    <image source="https://raw.githubusercontent.com/jackeddielove/pure-precalculus/main/docs/figures/conic-sections-preview-3.png" width="320px">
+      <shortDescription>A plane intersects a double cone, with the intersection shown in blue.</shortDescription>
+    </image>
+    <answer name="conic3" type="text" caseInsensitiveMatch>ellipse</answer>
+  </part>
+
+  <part>
+    <image source="https://raw.githubusercontent.com/jackeddielove/pure-precalculus/main/docs/figures/conic-sections-preview-4.png" width="320px">
+      <shortDescription>A plane intersects a double cone, with the intersection shown in blue.</shortDescription>
+    </image>
+    <answer name="conic4" type="text" caseInsensitiveMatch>parabola</answer>
+  </part>
+</problem>
