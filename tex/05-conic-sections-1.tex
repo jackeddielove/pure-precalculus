@@ -191,13 +191,6 @@ As shown in \cref{fig:circle-pythagorean}, this equation follows from the Pythag
 \end{example}
 \end{minipage}
 
-Suggested topics:
-\begin{itemize}
-    \item The standard form of a circle and its center and radius.
-    \item Graphing a circle from its equation.
-    \item Writing an equation from a center and radius or other given features.
-\end{itemize}
-
 \section{Parabolas}\label{sec:conics-parabolas}
 
 
@@ -237,12 +230,81 @@ Parabolas are a type of conic section that can be defined as the set of all poin
     \label{fig:parabola-focus-directrix}
 \end{figure}
 
-Suggested topics:
-\begin{itemize}
-    \item Vertex and standard forms of parabolas with vertical or horizontal axes.
-    \item The vertex, axis of symmetry, focus, and directrix.
-    \item Graphing parabolas and writing equations from their features.
-\end{itemize}
+All of the parabolas we will consider have either a vertical or horizontal axis of symmetry. The standard forms of the equations of these parabolas are:
+\[
+\begin{aligned}
+    (y-k)^2 &= 4p(x-h) & \text{(horizontal axis)} \\
+    (x-h)^2 &= 4p(y-k) & \text{(vertical axis)}
+\end{aligned}
+\]
+where \((h,k)\) is the vertex and \(p\) is the signed displacement from the vertex to the focus along the axis of symmetry. The distance from the vertex to the focus and from the vertex to the directrix is \(|p|\). If \(p>0\), the parabola opens to the right (horizontal axis) or upward (vertical axis). If \(p<0\), the parabola opens to the left (horizontal axis) or downward (vertical axis).
+
+\medskip
+
+\noindent\begin{minipage}{\linewidth}
+\begin{example}\label{ex:horizontal-parabola}
+    Consider the parabola
+    \[
+        (y-1)^2 = 8(x+1).
+    \]
+    Comparing with \((y-k)^2=4p(x-h)\), we find \(h=-1\), \(k=1\), and \(p=2\). The parabola opens to the right, with vertex \((-1,1)\), focus \((1,1)\), directrix \(x=-3\), and axis of symmetry \(y=1\).
+    \begin{center}
+    \begin{tikzpicture}
+        \begin{axis}[
+            axis lines=middle, axis equal image,
+            xlabel={$x$}, ylabel={$y$},
+            xmin=-4.5, xmax=4.5, ymin=-4.5, ymax=6.5,
+            xtick={-4,-3,...,4}, ytick={-4,-3,...,6},
+            xticklabels=\empty, yticklabels=\empty,
+            grid=major, width=0.55\textwidth
+        ]
+            \addplot[black, semithick, dashed, domain=-4.5:6.5] ({-3},{x});
+            \addplot[black, semithick, dashed, domain=-4.5:4.5] ({x},{1});
+            \addplot[blue!70!black, thick, domain=-4:6, samples=100]
+                ({-1+(x-1)^2/8},{x});
+            \addplot[only marks, mark=*, mark size=1.5pt] coordinates {(-1,1) (1,1)};
+            \node[above left, fill=white, inner sep=1pt] at (axis cs:-1,1) {$(-1,1)$};
+            \node[below right, fill=white, inner sep=1pt] at (axis cs:1,1) {$(1,1)$};
+            \node[rotate=90, fill=white, inner sep=1pt] at (axis cs:-3.6,-2.5) {$x=-3$};
+        \end{axis}
+    \end{tikzpicture}
+    \end{center}
+\end{example}
+\end{minipage}
+
+\medskip
+
+\noindent\begin{minipage}{\linewidth}
+\begin{example}\label{ex:vertical-parabola}
+    Consider the parabola
+    \[
+        (x-1)^2 = -8(y+1).
+    \]
+    Comparing with \((x-h)^2=4p(y-k)\), we find \(h=1\), \(k=-1\), and \(p=-2\). The parabola opens downward, with vertex \((1,-1)\), focus \((1,-3)\), directrix \(y=1\), and axis of symmetry \(x=1\).
+    \begin{center}
+    \begin{tikzpicture}
+        \begin{axis}[
+            axis lines=middle, axis equal image,
+            xlabel={$x$}, ylabel={$y$},
+            xmin=-4.5, xmax=6.5, ymin=-5, ymax=3,
+            xtick={-4,-3,...,6}, ytick={-5,-4,...,3},
+            xticklabels=\empty, yticklabels=\empty,
+            grid=major, width=0.55\textwidth
+        ]
+            \addplot[black, semithick, dashed, domain=-4.5:6.5] ({x},{1});
+            \addplot[black, semithick, dashed, domain=-5:3] ({1},{x});
+            \addplot[blue!70!black, thick, domain=-4:6, samples=100]
+                ({x},{-1-(x-1)^2/8});
+            \addplot[only marks, mark=*, mark size=1.5pt] coordinates {(1,-1) (1,-3)};
+            \node[above right, fill=white, inner sep=1pt] at (axis cs:1,-1) {$(1,-1)$};
+            \node[below right, fill=white, inner sep=1pt] at (axis cs:1,-3) {$(1,-3)$};
+            \node[above right, fill=white, inner sep=1pt] at (axis cs:-4,1) {$y=1$};
+        \end{axis}
+    \end{tikzpicture}
+    \end{center}
+\end{example}
+\end{minipage}
+
 
 \section{Completing the Square}\label{sec:conics-completing-square-1}
 
@@ -270,5 +332,34 @@ Suggested topics:
     \item\label{act:circles-through-two-points} Let \(A=(0,0)\) and \(B=(6,0)\). Find the centers and equations of the two circles of radius \(5\) that pass through both \(A\) and \(B\). Explain why there are exactly two such circles.
 \end{enumerate}
 \end{activity}
+
+\noindent\begin{minipage}{\linewidth}
+\begin{activity} Parabolas
+\begin{enumerate}[label=(\alph*)]
+    \item\label{act:parabola-from-graph}
+        Write an equation for the parabola shown.
+        \begin{center}
+        \begin{tikzpicture}
+            \begin{axis}[
+                axis lines=middle, axis equal image,
+                xlabel={$x$}, ylabel={$y$},
+                xmin=-3.5, xmax=5.5, ymin=-1.5, ymax=7.5,
+                xtick={-3,-2,...,5}, ytick={-1,0,...,7},
+                xticklabels=\empty, yticklabels=\empty,
+                grid=major, width=0.55\textwidth
+            ]
+                \addplot[blue!70!black, thick, domain=-3:5, samples=100]
+                    ({x},{2+(x-1)^2/4});
+                \addplot[only marks, mark=*, mark size=1.5pt] coordinates {(1,2) (1,3)};
+                \node[below left, fill=white, inner sep=1pt] at (axis cs:1,2) {Vertex \((1,2)\)};
+                \node[above, fill=white, inner sep=1pt] at (axis cs:1,3) {Focus \((1,3)\)};
+            \end{axis}
+        \end{tikzpicture}
+        \end{center}
+    \item\label{act:parabola-features} Find the vertex, focus, directrix, and axis of symmetry of the parabola \((y+1)^2=-12(x-2)\). Sketch its graph and label these features.
+    \item\label{act:parabola-focus-point} A parabola has focus \((1,2)\), passes through \(P=(5,-1)\), and has a vertical axis of symmetry. If it opens upward, find its equation.
+\end{enumerate}
+\end{activity}
+\end{minipage}
 
 \end{document}
