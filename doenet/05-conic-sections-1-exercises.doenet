@@ -1,6 +1,4 @@
 <problem>
-  <p>Activity A: Circles (parts a-c). No sketches are needed.</p>
-
   <part>
     <p>Find the center and radius of the circle <m>(x+3)^2+(y-2)^2=16</m>.</p>
     <p>Center: <mathInput name="circleA1h"/>, <mathInput name="circleA1k"/>; radius: <mathInput name="circleA1r"/></p>
@@ -10,30 +8,28 @@
   </part>
 
   <part>
-    <p>A circle has center <m>(1,-2)</m> and passes through <m>(4,2)</m>. Enter the right-hand side of its equation in standard form.</p>
-    <p><m>(x-1)^2+(y+2)^2=</m><mathInput name="circleA2rSquared"/></p>
-    <answer name="circleA2Answer">
-      <award><when>$circleA2rSquared = 25</when></award>
+    <p>A circle has center <m>(-2,3)</m> and radius <m>4</m>. Enter its equation in standard form.</p>
+    <p>Equation: <mathInput name="circleA3Equation"/></p>
+    <answer name="circleA3Answer" symbolicEquality simplifyOnCompare="numbers">
+      <award><when>$circleA3Equation = ((x+2)^2+(y-3)^2=16)</when></award>
     </answer>
   </part>
 
   <part>
-    <p>A circle has center <m>(1,-2)</m> and passes through <m>(a,b)</m>, where <m>(a,b)\ne(1,-2)</m>. Enter the right-hand side of its equation in standard form.</p>
-    <p><m>(x-1)^2+(y+2)^2=</m><mathInput name="circleA3rSquared"/></p>
-    <answer name="circleA3Answer">
-      <award><when>$circleA3rSquared = (a-1)^2+(b+2)^2</when></award>
+    <p>A circle has center <m>(1,-2)</m> and passes through <m>(4,2)</m>. Enter its equation in standard form.</p>
+    <p>Equation: <mathInput name="circleA2Equation"/></p>
+    <answer name="circleA2Answer" symbolicEquality simplifyOnCompare="numbers">
+      <award><when>$circleA2Equation = ((x-1)^2+(y+2)^2=25)</when></award>
     </answer>
   </part>
 </problem>
 
 <problem>
-  <p>Activity B: Parabolas (parts a-b). No graphing is required.</p>
-
   <part>
-    <p>A parabola has vertex <m>(1,2)</m> and focus <m>(1,3)</m>. Enter the coefficient that completes its standard-form equation.</p>
-    <p><m>(x-1)^2=</m><mathInput name="parabolaB1FourP"/><m>(y-2)</m></p>
-    <answer name="parabolaB1Answer">
-      <award><when>$parabolaB1FourP = 4</when></award>
+    <p>A parabola has vertex <m>(1,2)</m> and focus <m>(1,3)</m>. Enter its equation in standard form.</p>
+    <p>Equation: <mathInput name="parabolaB1Equation"/></p>
+    <answer name="parabolaB1Answer" symbolicEquality simplifyOnCompare="numbers">
+      <award><when>$parabolaB1Equation = ((x-1)^2=4(y-2))</when></award>
     </answer>
   </part>
 
@@ -41,46 +37,45 @@
     <p>Find the vertex, focus, directrix, and axis of symmetry of <m>(y+1)^2=-12(x-2)</m>.</p>
     <p>Vertex: <mathInput name="parabolaB2VertexX"/>, <mathInput name="parabolaB2VertexY"/></p>
     <p>Focus: <mathInput name="parabolaB2FocusX"/>, <mathInput name="parabolaB2FocusY"/></p>
-    <p>Directrix: <m>x=</m><mathInput name="parabolaB2Directrix"/></p>
-    <p>Axis of symmetry: <m>y=</m><mathInput name="parabolaB2Axis"/></p>
+    <p>Directrix: <mathInput name="parabolaB2Directrix"/></p>
+    <p>Axis of symmetry: <mathInput name="parabolaB2Axis"/></p>
     <answer name="parabolaB2Answer">
       <award>
-        <when>$parabolaB2VertexX = 2 and $parabolaB2VertexY = -1 and $parabolaB2FocusX = -1 and $parabolaB2FocusY = -1 and $parabolaB2Directrix = 5 and $parabolaB2Axis = -1</when>
+        <when>$parabolaB2VertexX = 2 and $parabolaB2VertexY = -1 and $parabolaB2FocusX = -1 and $parabolaB2FocusY = -1 and $parabolaB2Directrix = (x=5) and $parabolaB2Axis = (y=-1)</when>
       </award>
     </answer>
   </part>
 </problem>
 
 <problem>
-  <p>Activity C: Completing the Square (parts a-c). No graphing is required.</p>
-
   <part>
-    <p>Rewrite <m>x^2+8x+7</m> as a perfect square plus a constant.</p>
-    <p><m>x^2+8x+7=(x+</m><mathInput name="squareC1Shift"/><m>)^2+</m><mathInput name="squareC1Constant"/></p>
-    <answer name="squareC1Answer">
-      <award><when>$squareC1Shift = 4 and $squareC1Constant = -9</when></award>
+    <p>Rewrite <m>x^2+8x+7</m> as a perfect square plus a constant. Enter the resulting expression.</p>
+    <p>Expression: <mathInput name="squareC1Expression"/></p>
+    <answer name="squareC1Answer" symbolicEquality simplifyOnCompare="numbers">
+      <award><when>$squareC1Expression = (x+4)^2-9</when></award>
     </answer>
   </part>
 
   <part>
     <p>Rewrite <m>x^2+6x-3=12y</m> in standard form for a parabola. Find its vertex, focus, directrix, and axis of symmetry.</p>
-    <p>Standard form: <m>(x+</m><mathInput name="squareC2XShift"/><m>)^2=</m><mathInput name="squareC2FourP"/><m>(y+</m><mathInput name="squareC2YShift"/><m>)</m></p>
+    <p>Standard form: <mathInput name="squareC2Equation"/></p>
     <p>Vertex: <mathInput name="squareC2VertexX"/>, <mathInput name="squareC2VertexY"/></p>
     <p>Focus: <mathInput name="squareC2FocusX"/>, <mathInput name="squareC2FocusY"/></p>
-    <p>Directrix: <m>y=</m><mathInput name="squareC2Directrix"/></p>
-    <p>Axis of symmetry: <m>x=</m><mathInput name="squareC2Axis"/></p>
-    <answer name="squareC2Answer">
+    <p>Directrix: <mathInput name="squareC2Directrix"/></p>
+    <p>Axis of symmetry: <mathInput name="squareC2Axis"/></p>
+    <answer name="squareC2Answer" symbolicEquality simplifyOnCompare="numbers">
       <award>
-        <when>$squareC2XShift = 3 and $squareC2FourP = 12 and $squareC2YShift = 1 and $squareC2VertexX = -3 and $squareC2VertexY = -1 and $squareC2FocusX = -3 and $squareC2FocusY = 2 and $squareC2Directrix = -4 and $squareC2Axis = -3</when>
+        <when>$squareC2Equation = ((x+3)^2=12(y+1)) and $squareC2VertexX = -3 and $squareC2VertexY = -1 and $squareC2FocusX = -3 and $squareC2FocusY = 2 and $squareC2Directrix = (y=-4) and $squareC2Axis = (x=-3)</when>
       </award>
     </answer>
   </part>
 
   <part>
     <p>Rewrite <m>x^2-8x+y^2+2y=8</m> in standard form for a circle. Find its center and radius.</p>
-    <p>Standard form: <m>(x-</m><mathInput name="squareC3CenterX"/><m>)^2+(y-</m><mathInput name="squareC3CenterY"/><m>)^2=</m><mathInput name="squareC3Radius"/><m>^2</m></p>
-    <answer name="squareC3Answer">
-      <award><when>$squareC3CenterX = 4 and $squareC3CenterY = -1 and $squareC3Radius = 5</when></award>
+    <p>Standard form: <mathInput name="squareC3Equation"/></p>
+    <p>Center: <mathInput name="squareC3CenterX"/>, <mathInput name="squareC3CenterY"/>; radius: <mathInput name="squareC3Radius"/></p>
+    <answer name="squareC3Answer" symbolicEquality simplifyOnCompare="numbers">
+      <award><when>$squareC3Equation = ((x-4)^2+(y+1)^2=25) and $squareC3CenterX = 4 and $squareC3CenterY = -1 and $squareC3Radius = 5</when></award>
     </answer>
   </part>
 </problem>
