@@ -1,0 +1,26 @@
+\documentclass[tikz,border=4pt]{standalone}
+
+\begin{document}
+\begin{tikzpicture}[scale=0.7]
+    \pgfmathsetmacro{\focaldistance}{sqrt(16 - 6.25)}
+    \coordinate (F1) at (-\focaldistance,0);
+    \coordinate (F2) at (\focaldistance,0);
+    \coordinate (P) at (0,2.5);
+    \coordinate (Q) at ({8/sqrt(39)},{-2.5*sqrt(35/39)});
+
+    \draw[thick, dashed] (P) -- (F1)
+        node[midway, fill=white, inner sep=1pt] {$4$};
+    \draw[thick, dashed] (P) -- (F2)
+        node[midway, fill=white, inner sep=1pt] {$4$};
+    \draw[thick, dotted] (Q) -- (F1)
+        node[midway, fill=white, inner sep=1pt] {$5$};
+    \draw[thick, dotted] (Q) -- (F2)
+        node[midway, fill=white, inner sep=1pt] {$?$};
+    \draw[very thick] (0,0) ellipse (4 and 2.5);
+
+    \fill (F1) circle (2.5pt) node[below] {$F_1$};
+    \fill (F2) circle (2.5pt) node[below] {$F_2$};
+    \fill (P) circle (2.5pt) node[above] {$P$};
+    \fill (Q) circle (2.5pt) node[below] {$Q$};
+\end{tikzpicture}
+\end{document}

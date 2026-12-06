@@ -10,6 +10,68 @@
 
 \maketitle
 
+\section{Introduction}\label{sec:conics-intro-2}
+In this section, we look at the remaining conic sections: ellipses and hyperbolas. An ellipse is the set of all points in a plane such that the sum of the distances from two fixed points (the foci) is constant (see \cref{fig:ellipse-focal-distance-sum}).
+
+\begin{figure}[H]\label{fig:ellipse-focal-distance-sum}
+    \centering
+    \begin{tikzpicture}[scale=0.7]
+        \pgfmathsetmacro{\focaldistance}{sqrt(16 - 6.25)}
+        \coordinate (F1) at (-\focaldistance,0);
+        \coordinate (F2) at (\focaldistance,0);
+        \coordinate (P) at (0,2.5);
+        \coordinate (Q) at ({8/sqrt(39)},{-2.5*sqrt(35/39)});
+
+        \draw[thick, dashed] (P) -- (F1)
+            node[midway, fill=white, inner sep=1pt] {$4$};
+        \draw[thick, dashed] (P) -- (F2)
+            node[midway, fill=white, inner sep=1pt] {$4$};
+        \draw[thick, dotted] (Q) -- (F1)
+            node[midway, fill=white, inner sep=1pt] {$5$};
+        \draw[thick, dotted] (Q) -- (F2)
+            node[midway, fill=white, inner sep=1pt] {$3$};
+        \draw[very thick] (0,0) ellipse (4 and 2.5);
+
+        \fill (F1) circle (2.5pt) node[below] {$F_1$};
+        \fill (F2) circle (2.5pt) node[below] {$F_2$};
+        \fill (P) circle (2.5pt) node[above] {$P$};
+        \fill (Q) circle (2.5pt) node[below] {$Q$};
+    \end{tikzpicture}
+    \caption{For the points shown on the ellipse, the sums of distances to the foci are equal: \(PF_1+PF_2=QF_1+QF_2=8\).}
+\end{figure}
+
+A hyperbola is the set of all points in a plane such that the absolute value of the difference of the distances from two fixed points (the foci) is constant (see \cref{fig:hyperbola-focal-distance-difference}).
+
+\begin{figure}[H]\label{fig:hyperbola-focal-distance-difference}
+    \centering
+    \begin{tikzpicture}[scale=0.45]
+        \coordinate (F1) at (0,-2);
+        \coordinate (F2) at (0,2);
+        \coordinate (P) at (-12,-7);
+        \coordinate (Q) at (3,2);
+
+        \draw[thick, dashed] (P) -- (F1)
+            node[midway, fill=white, inner sep=1pt] {$13$};
+        \draw[thick, dashed] (P) -- (F2)
+            node[midway, fill=white, inner sep=1pt] {$15$};
+        \draw[thick, dotted] (Q) -- (F1)
+            node[midway, fill=white, inner sep=1pt] {$5$};
+        \draw[thick, dotted] (Q) -- (F2)
+            node[midway, fill=white, inner sep=1pt] {$3$};
+
+        \draw[very thick, smooth, samples=100, domain=-13:13, variable=\x]
+            plot ({\x},{sqrt(1+\x*\x/3)});
+        \draw[very thick, smooth, samples=100, domain=-13:13, variable=\x]
+            plot ({\x},{-sqrt(1+\x*\x/3)});
+
+        \fill (F1) circle (4pt) node[below] {$F_1$};
+        \fill (F2) circle (4pt) node[above] {$F_2$};
+        \fill (P) circle (4pt) node[above left] {$P$};
+        \fill (Q) circle (4pt) node[above] {$Q$};
+    \end{tikzpicture}
+    \caption{For the points shown on the hyperbola, the absolute differences of distances to the foci are equal: \(\lvert PF_1-PF_2\rvert=\lvert QF_1-QF_2\rvert=2\).}
+\end{figure}
+
 \section{Ellipses}\label{sec:conics-ellipses}
 
 Suggested topics:

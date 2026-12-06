@@ -1,0 +1,29 @@
+\documentclass[tikz,border=4pt]{standalone}
+
+\begin{document}
+\begin{tikzpicture}[scale=0.6]
+    \coordinate (F1) at (-5,0);
+    \coordinate (F2) at (5,0);
+    \coordinate (P) at (6,{sqrt(48)});
+    \coordinate (Q) at (-4.2,{-sqrt(15.36)});
+
+    \draw[thick, dashed] (P) -- (F1)
+        node[midway, fill=white, inner sep=1pt] {$13$};
+    \draw[thick, dashed] (P) -- (F2)
+        node[midway, fill=white, inner sep=1pt] {$7$};
+    \draw[thick, dotted] (Q) -- (F1)
+        node[midway, fill=white, inner sep=1pt] {$4$};
+    \draw[thick, dotted] (Q) -- (F2)
+        node[midway, fill=white, inner sep=1pt] {$?$};
+
+    \draw[very thick, smooth, samples=100, domain=-1.5:1.5, variable=\t]
+        plot ({3*cosh(\t)},{4*sinh(\t)});
+    \draw[very thick, smooth, samples=100, domain=-1.5:1.5, variable=\t]
+        plot ({-3*cosh(\t)},{4*sinh(\t)});
+
+    \fill (F1) circle (4pt) node[above] {$F_1$};
+    \fill (F2) circle (4pt) node[above] {$F_2$};
+    \fill (P) circle (4pt) node[above right] {$P$};
+    \fill (Q) circle (4pt) node[below] {$Q$};
+\end{tikzpicture}
+\end{document}
