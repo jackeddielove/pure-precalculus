@@ -10,7 +10,7 @@
   </part>
 
   <part>
-    <image source="https://raw.githubusercontent.com/jackeddielove/pure-precalculus/main/docs/figures/conic-sections-2-preview-2.png" width="320px">
+    <image source="https://raw.githubusercontent.com/jackeddielove/pure-precalculus/main/docs/figures/conic-sections-2-preview-2.png" width="396px">
       <shortDescription>An ellipse with foci F1 and F2 and points P and Q on the ellipse. P is 5 units from each focus. Q is 2 units from F2 and an unknown distance from F1.</shortDescription>
     </image>
     <p>Find the distance from <m>Q</m> to <m>F_1</m>.</p>
@@ -18,7 +18,7 @@
   </part>
 
   <part>
-    <image source="https://raw.githubusercontent.com/jackeddielove/pure-precalculus/main/docs/figures/conic-sections-2-preview-3.png" width="320px">
+    <image source="https://raw.githubusercontent.com/jackeddielove/pure-precalculus/main/docs/figures/conic-sections-2-preview-3.png" width="585px">
       <shortDescription>A hyperbola opening up and down with foci F1 and F2 and points P and Q on the hyperbola. P is on the lower branch, 13 units from F1 and 15 units from F2. Q is on the upper branch, 5 units from F1 and an unknown distance from F2.</shortDescription>
     </image>
     <p>Find the distance from <m>Q</m> to <m>F_2</m>.</p>
@@ -26,7 +26,7 @@
   </part>
 
   <part>
-    <image source="https://raw.githubusercontent.com/jackeddielove/pure-precalculus/main/docs/figures/conic-sections-2-preview-4.png" width="320px">
+    <image source="https://raw.githubusercontent.com/jackeddielove/pure-precalculus/main/docs/figures/conic-sections-2-preview-4.png" width="399px">
       <shortDescription>A hyperbola opening left and right with foci F1 and F2 and points P and Q on the hyperbola. P is on the right branch, 13 units from F1 and 7 units from F2. Q is on the left branch, 4 units from F1 and an unknown distance from F2.</shortDescription>
     </image>
     <p>Find the distance from <m>Q</m> to <m>F_2</m>.</p>
