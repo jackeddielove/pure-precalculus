@@ -11,9 +11,12 @@
 \maketitle
 
 \section{Introduction}\label{sec:conics-intro-2}
-In this section, we look at the remaining conic sections: ellipses and hyperbolas. An ellipse is the set of all points in a plane such that the sum of the distances from two fixed points (the foci) is constant (see \cref{fig:ellipse-focal-distance-sum}).
+In this section, we look at the remaining conic sections: ellipses and hyperbolas. An ellipse is the set of all points in a plane such that the sum of the distances from two fixed points (the foci) is constant (see \cref{fig:ellipse-focal-distance-sum}). A hyperbola is the set of all points in a plane such that the absolute value of the difference of the distances from two fixed points (the foci) is constant (see \cref{fig:hyperbola-focal-distance-difference}). Later in this section, we will look at the standard form of an ellipse equation,
+\[\frac{(x-h)^2}{a^2}+\frac{(y-k)^2}{b^2}=1,\]
+and the standard form of a hyperbola equation,
+\[\frac{(x-h)^2}{a^2}-\frac{(y-k)^2}{b^2}=1\quad\text{or}\quad\frac{(y-k)^2}{a^2}-\frac{(x-h)^2}{b^2}=1.\]
 
-\begin{figure}[H]\label{fig:ellipse-focal-distance-sum}
+\begin{figure}[H]
     \centering
     \begin{tikzpicture}[scale=0.7]
         \pgfmathsetmacro{\focaldistance}{sqrt(16 - 6.25)}
@@ -38,11 +41,10 @@ In this section, we look at the remaining conic sections: ellipses and hyperbola
         \fill (Q) circle (2.5pt) node[below] {$Q$};
     \end{tikzpicture}
     \caption{For the points shown on the ellipse, the sums of distances to the foci are equal: \(PF_1+PF_2=QF_1+QF_2=8\).}
+    \label{fig:ellipse-focal-distance-sum}
 \end{figure}
 
-A hyperbola is the set of all points in a plane such that the absolute value of the difference of the distances from two fixed points (the foci) is constant (see \cref{fig:hyperbola-focal-distance-difference}).
-
-\begin{figure}[H]\label{fig:hyperbola-focal-distance-difference}
+\begin{figure}[H]
     \centering
     \begin{tikzpicture}[scale=0.45]
         \coordinate (F1) at (0,-2);
@@ -70,6 +72,7 @@ A hyperbola is the set of all points in a plane such that the absolute value of 
         \fill (Q) circle (4pt) node[above] {$Q$};
     \end{tikzpicture}
     \caption{For the points shown on the hyperbola, the absolute differences of distances to the foci are equal: \(\lvert PF_1-PF_2\rvert=\lvert QF_1-QF_2\rvert=2\).}
+    \label{fig:hyperbola-focal-distance-difference}
 \end{figure}
 
 \doenetlink{Conic Sections 2 Preview Activity}{https://doenet.org/code/341638}
