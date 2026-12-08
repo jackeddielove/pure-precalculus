@@ -11,9 +11,9 @@
 \maketitle
 
 \section{Introduction}\label{sec:conics-intro-2}
-In this section, we look at the remaining conic sections: ellipses and hyperbolas. An ellipse is the set of all points in a plane such that the sum of the distances from two fixed points (the foci) is constant (see \cref{fig:ellipse-focal-distance-sum}). A hyperbola is the set of all points in a plane such that the absolute value of the difference of the distances from two fixed points (the foci) is constant (see \cref{fig:hyperbola-focal-distance-difference}). Later in this section, we will look at the standard form of an ellipse equation,
-\[\frac{(x-h)^2}{a^2}+\frac{(y-k)^2}{b^2}=1,\]
-and the standard form of a hyperbola equation,
+In this section, we look at the remaining conic sections: ellipses and hyperbolas. An ellipse is the set of all points in a plane such that the sum of the distances from two distinct fixed points (the foci) is constant and greater than the distance between the foci (see \cref{fig:ellipse-focal-distance-sum}). A hyperbola is the set of all points in a plane such that the absolute value of the difference of the distances from two distinct fixed points (the foci) is constant, positive, and less than the distance between the foci (see \cref{fig:hyperbola-focal-distance-difference}). Later in this section, we will look at the standard forms of an ellipse equation,
+\[\frac{(x-h)^2}{a^2}+\frac{(y-k)^2}{b^2}=1\quad\text{or}\quad\frac{(x-h)^2}{b^2}+\frac{(y-k)^2}{a^2}=1,\]
+and the standard forms of a hyperbola equation,
 \[\frac{(x-h)^2}{a^2}-\frac{(y-k)^2}{b^2}=1\quad\text{or}\quad\frac{(y-k)^2}{a^2}-\frac{(x-h)^2}{b^2}=1.\]
 
 \begin{figure}[H]
@@ -79,9 +79,9 @@ and the standard form of a hyperbola equation,
 
 \section{Ellipses}\label{sec:conics-ellipses}
 
-The standard form of an ellipse equation is
-\[\frac{(x-h)^2}{a^2}+\frac{(y-k)^2}{b^2}=1,\]
-where \((h,k)\) is the center of the ellipse, \(a\) is the distance from the center to a vertex along the major axis, and \(b\) is the distance from the center to a co-vertex along the minor axis. The foci are located along the major axis, at a distance of \(c\) from the center, where \(c^2=a^2-b^2\). The major axis is the longer axis of the ellipse, and the minor axis is the shorter axis. If \(a^2>b^2\), the major axis is horizontal, and if \(b^2>a^2\), the major axis is vertical.
+The standard forms of an ellipse equation are
+\[\frac{(x-h)^2}{a^2}+\frac{(y-k)^2}{b^2}=1\quad\text{or}\quad\frac{(x-h)^2}{b^2}+\frac{(y-k)^2}{a^2}=1,\]
+where \(a>b>0\), \((h,k)\) is the center of the ellipse, \(a\) is the distance from the center to a vertex along the major axis, and \(b\) is the distance from the center to a co-vertex along the minor axis. The foci are located along the major axis, at a distance of \(c\) from the center, where \(c^2=a^2-b^2\). The major axis is the longer axis of the ellipse, and the minor axis is the shorter axis. The major axis is horizontal in the first form and vertical in the second.
 
 \begin{figure}[H]
     \centering
@@ -91,8 +91,8 @@ where \((h,k)\) is the center of the ellipse, \(a\) is the distance from the cen
         \draw[gray!70!black, thick, dashed] (0,-2.8) -- (0,2.8);
         \draw[blue!70!black, very thick] (0,0) ellipse (4 and 2);
 
-        \node[fill=white, inner sep=1pt] at (0,-3.1) {Major axis};
-        \node[rotate=90, fill=white, inner sep=1pt] at (5.45,0) {Minor axis};
+        \node[right, fill=white, inner sep=1pt] at (5.2,0) {Major axis};
+        \node[above, fill=white, inner sep=1pt] at (0,2.8) {Minor axis};
 
         \fill (-4,0) circle (2pt) node[below left] {$V_1$};
         \fill (4,0) circle (2pt) node[below right] {$V_2$};
@@ -354,8 +354,10 @@ The branches approach two lines called asymptotes. The vertices and co-vertices 
         \begin{axis}[
             axis lines=middle, axis equal image,
             xlabel={$x$}, ylabel={$y$},
+            xlabel style={at={(current axis.right of origin)}, anchor=west, xshift=3pt},
             xmin=-5, xmax=7, ymin=-7, ymax=6,
-            xtick=\empty, ytick=\empty, width=0.6\textwidth
+            xtick=\empty, ytick=\empty, width=0.6\textwidth,
+            clip=false
         ]
             \addplot[blue!70!black, thick, domain=-5:7, samples=100]
                 ({x}, {-1+3*sqrt(1+(x-1)^2/16)});
@@ -363,8 +365,8 @@ The branches approach two lines called asymptotes. The vertices and co-vertices 
                 ({x}, {-1-3*sqrt(1+(x-1)^2/16)});
             \addplot[only marks, mark=*, mark size=1.5pt]
                 coordinates {(1,-1) (1,2) (1,4)};
-            \node[right, fill=white, inner sep=1pt] at (axis cs:1,-1) {Center \((1,-1)\)};
-            \node[below right, fill=white, inner sep=1pt] at (axis cs:1,2) {Vertex \((1,2)\)};
+            \node[right, xshift=4pt, fill=white, inner sep=1pt] at (axis cs:1,-1) {Center \((1,-1)\)};
+            \node[below right, xshift=3pt, yshift=-2pt, fill=white, inner sep=1pt] at (axis cs:1,2) {Vertex \((1,2)\)};
             \node[above right, fill=white, inner sep=1pt] at (axis cs:1,4) {Focus \((1,4)\)};
         \end{axis}
     \end{tikzpicture}
@@ -382,26 +384,61 @@ The branches approach two lines called asymptotes. The vertices and co-vertices 
 
 \section{Completing the Square}\label{sec:conics-completing-square-2}
 
-Suggested topics:
-\begin{itemize}
-    \item Rewriting equations of ellipses and hyperbolas in standard form.
-    \item Identifying features and graphing translated ellipses and hyperbolas.
-\end{itemize}
+As in the previous section, we can use completing the square to rewrite equations of ellipses and hyperbolas in standard form. This allows us to identify the center, vertices, co-vertices, foci, and asymptotes of the conic section.
 
-\section{Classifying Conic Sections}\label{sec:conics-classification}
+\begin{example}\label{ex:ellipse-completing-square}
+    Rewrite the equation \(9x^2+16y^2-72x+64y-64=0\) in standard form and identify the center, vertices, co-vertices, and foci of the ellipse.
 
-Suggested topics:
-\begin{itemize}
-    \item Recognizing conic types from equations involving \(x^2\) and \(y^2\).
-    \item Mixed practice identifying, graphing, and writing equations of conic sections.
-\end{itemize}
+    \medskip
+    
+    \noindent We begin with the given equation:
+    \[9x^2-72x+16y^2+64y-64=0.\]
+    We can group the \(x\) and \(y\) terms and move the constant to the other side:
+    \[9(x^2-8x)+16(y^2+4y)=64.\]
+    Next, we complete the square for each group:
+    \[x^2 - 8x = x^2 - 8x + 16 - 16 = (x-4)^2 - 16\]
+    \[y^2 + 4y = y^2 + 4y + 4 - 4 = (y+2)^2 - 4\]
+    Substituting these back into the equation gives:
+    \[9((x-4)^2 - 16)+16((y+2)^2 - 4)=64,\]
+    and distributing the \(9\) and \(16\) yields:
+    \[9(x-4)^2 - 144 + 16(y+2)^2 - 64 = 64.\]
+    Moving the constants to the other side gives
+    \[9(x-4)^2 + 16(y+2)^2 = 272,\]
+    and dividing both sides by \(272\) gives the standard form:
+    \[\frac{(x-4)^2}{\frac{272}{9}}+\frac{(y+2)^2}{17}=1.\]
+    The center is \((4,-2)\), with \(a=\sqrt{\frac{272}{9}}=\frac{4\sqrt{17}}{3}\) and \(b=\sqrt{17}\). Since \(a>b\), the major axis is horizontal. The focal distance is
+    \[
+        c=\sqrt{a^2-b^2}=\sqrt{\frac{272}{9}-17}=\frac{\sqrt{119}}{3}.
+    \]
+    Therefore, the vertices are \((4-\frac{4\sqrt{17}}{3},-2)\) and \((4+\frac{4\sqrt{17}}{3},-2)\), the co-vertices are \((4,-2-\sqrt{17})\) and \((4,-2+\sqrt{17})\), and the foci are \((4-\frac{\sqrt{119}}{3},-2)\) and \((4+\frac{\sqrt{119}}{3},-2)\).
+\end{example}
 
-\section{Applications}\label{sec:conics-applications-2}
+\begin{example}\label{ex:hyperbola-completing-square}
+    Rewrite the equation \(4x^2-9y^2-16x+36y+36=0\) in standard form and identify the center, vertices, co-vertices, foci, and asymptotes of the hyperbola.
 
-Suggested topics:
-\begin{itemize}
-    \item Applications of ellipses and hyperbolas.
-\end{itemize}
+    \medskip
+    
+    \noindent We begin with the given equation:
+    \[4x^2-16x-9y^2+36y+36=0.\]
+    We can group the \(x\) and \(y\) terms and move the constant to the other side:
+    \[4(x^2-4x)-9(y^2-4y)= -36.\]
+    Next, we complete the square for each group:
+    \[x^2 - 4x = x^2 - 4x + 4 - 4 = (x-2)^2 - 4\]
+    \[y^2 - 4y = y^2 - 4y + 4 - 4 = (y-2)^2 - 4\]
+    Substituting these back into the equation gives:
+    \[4((x-2)^2 - 4)-9((y-2)^2 - 4)= -36,\]
+    and distributing the \(4\) and \(-9\) yields:
+    \[4(x-2)^2 - 16 - 9(y-2)^2 + 36 = -36.\]
+    Moving the constants to the other side gives
+    \[4(x-2)^2 - 9(y-2)^2 = -56,\]
+    and dividing both sides by \(-56\) gives the standard form:
+    \[\frac{(y-2)^2}{\frac{56}{9}}-\frac{(x-2)^2}{14}=1.\]
+    The center is \((2,2)\), with \(a=\sqrt{\frac{56}{9}}=\frac{2\sqrt{14}}{3}\) and \(b=\sqrt{14}\). Since the \(y\)-term is positive, the transverse axis is vertical. The focal distance is
+    \[
+        c=\sqrt{a^2+b^2}=\sqrt{\frac{56}{9}+14}=\sqrt{\frac{182}{9}}=\frac{\sqrt{182}}{3}.
+    \]
+    Therefore, the vertices are \((2,2-\frac{2\sqrt{14}}{3})\) and \((2,2+\frac{2\sqrt{14}}{3})\), the co-vertices are \((2-\sqrt{14},2)\) and \((2+\sqrt{14},2)\), the foci are \((2,2-\frac{\sqrt{182}}{3})\) and \((2,2+\frac{\sqrt{182}}{3})\), and the asymptotes are \(y-2=\pm\frac{2}{3}(x-2)\).
+\end{example}
 
 \section{Activities}\label{sec:conics-activities-2}
 
@@ -413,7 +450,7 @@ Suggested topics:
         \]
         and sketch its graph.
     \item \begin{minipage}[t]{\linewidth}
-        Write an equation for the ellipse shown and find its foci.
+        An ellipse is shown with its vertices and one co-vertex labeled. Find the equation of the ellipse and its foci.
         \begin{center}
         \begin{tikzpicture}
             \begin{axis}[
@@ -441,19 +478,84 @@ Suggested topics:
                 axis lines=middle, axis equal image,
                 xlabel={$x$}, ylabel={$y$},
                 xmin=-4, xmax=6, ymin=-8, ymax=5,
-                xtick=\empty, ytick=\empty, width=0.65\textwidth
+                xtick=\empty, ytick=\empty, width=0.65\textwidth,
+                clip=false
             ]
                 \addplot[blue!70!black, thick, domain=0:360, samples=100]
                     ({1+3*cos(x)}, {-2+5*sin(x)});
                 \addplot[only marks, mark=*, mark size=1.5pt]
                     coordinates {(1,-2) (1,2) (1,3)};
-                \node[right, fill=white, inner sep=1pt] at (axis cs:1,-2) {Center \((1,-2)\)};
-                \node[left, fill=white, inner sep=1pt] at (axis cs:1,2) {Focus \((1,2)\)};
-                \node[right, fill=white, inner sep=1pt] at (axis cs:1,3) {Vertex \((1,3)\)};
+                \node[right, xshift=4pt, fill=white, inner sep=1pt] at (axis cs:1,-2) {Center \((1,-2)\)};
+                \node[left, xshift=-4pt, fill=white, inner sep=1pt] at (axis cs:1,2) {Focus \((1,2)\)};
+                \node[right, xshift=4pt, fill=white, inner sep=1pt] at (axis cs:1,3) {Vertex \((1,3)\)};
             \end{axis}
         \end{tikzpicture}
         \end{center}
     \end{minipage}
+\end{enumerate}
+\end{activity}
+
+\begin{activity} Hyperbolas
+\begin{enumerate}[label=(\alph*)]
+    \item Find the center, vertices, co-vertices, foci, and asymptotes of the hyperbola
+        \[
+            \frac{(x+2)^2}{9}-\frac{(y-1)^2}{16}=1,
+        \]
+        and sketch its graph.
+    \item \begin{minipage}[t]{\linewidth}
+        A hyperbola is shown with its vertices and another point labeled. Find the equation of the hyperbola and its foci.
+        \begin{center}
+        \begin{tikzpicture}
+            \begin{axis}[
+                axis lines=middle, axis equal image,
+                xlabel={$x$}, ylabel={$y$},
+                xmin=-6, xmax=6, ymin=-5, ymax=7,
+                xtick=\empty, ytick=\empty, width=0.65\textwidth
+            ]
+                \addplot[blue!70!black, thick, domain=-4:6, samples=100]
+                    ({sqrt(9+(x-1)^2)}, {x});
+                \addplot[blue!70!black, thick, domain=-4:6, samples=100]
+                    ({-sqrt(9+(x-1)^2)}, {x});
+                \addplot[only marks, mark=*, mark size=1.5pt]
+                    coordinates {(-3,1) (3,1) (5,5)};
+                \node[above left, fill=white, inner sep=1pt] at (axis cs:-3,1) {$(-3,1)$};
+                \node[above right, fill=white, inner sep=1pt] at (axis cs:3,1) {$(3,1)$};
+                \node[above left, fill=white, inner sep=1pt] at (axis cs:5,5) {$(5,5)$};
+            \end{axis}
+        \end{tikzpicture}
+        \end{center}
+    \end{minipage}
+    \item \begin{minipage}[t]{\linewidth}
+        Write an equation for the hyperbola shown.
+        \begin{center}
+        \begin{tikzpicture}
+            \begin{axis}[
+                axis lines=middle, axis equal image,
+                xlabel={$x$}, ylabel={$y$},
+                xmin=-4, xmax=6, ymin=-9, ymax=7,
+                xtick=\empty, ytick=\empty, width=0.65\textwidth,
+                clip=false
+            ]
+                \addplot[blue!70!black, thick, domain=-4:6, samples=100]
+                    ({x}, {-1+4*sqrt(1+(x-1)^2/9)});
+                \addplot[blue!70!black, thick, domain=-4:6, samples=100]
+                    ({x}, {-1-4*sqrt(1+(x-1)^2/9)});
+                \addplot[only marks, mark=*, mark size=1.5pt]
+                    coordinates {(1,-1) (1,3) (1,4)};
+                \node[right, xshift=4pt, fill=white, inner sep=1pt] at (axis cs:1,-1) {Center \((1,-1)\)};
+                \node[below right, xshift=3pt, yshift=-2pt, fill=white, inner sep=1pt] at (axis cs:1,3) {Vertex \((1,3)\)};
+                \node[above left, xshift=-3pt, fill=white, inner sep=1pt] at (axis cs:1,4) {Focus \((1,4)\)};
+            \end{axis}
+        \end{tikzpicture}
+        \end{center}
+    \end{minipage}
+\end{enumerate}
+\end{activity}
+
+\begin{activity} Completing the Square
+\begin{enumerate}[label=(\alph*)]
+    \item Rewrite \(9x^2+25y^2-36x+50y-164=0\) in standard form. Find the center, vertices, co-vertices, and foci of the ellipse.
+    \item Rewrite \(16y^2-9x^2-64y-18x-89=0\) in standard form. Find the center, vertices, co-vertices, foci, and asymptotes of the hyperbola.
 \end{enumerate}
 \end{activity}
 
