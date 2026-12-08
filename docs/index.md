@@ -15,3 +15,7 @@ Course notes, preview activities, and exercises.
 | **04. Series** | <a href="04-series.pdf" target="_blank" rel="noopener">Read Notes</a> | <a href="https://doenet.org/code/541419" target="_blank" rel="noopener">Start Preview</a> | <a href="https://doenet.org/code/183453" target="_blank" rel="noopener">Start Exercises</a> |
 | **05. Conic Sections 1** | <a href="05-conic-sections-1.pdf" target="_blank" rel="noopener">Read Notes</a> | <a href="https://doenet.org/code/468537" target="_blank" rel="noopener">Start Preview</a> | <a href="https://doenet.org/code/597490" target="_blank" rel="noopener">Start Exercises</a> |
 | **06. Conic Sections 2** | <a href="06-conic-sections-2.pdf" target="_blank" rel="noopener">Read Notes</a> | <a href="https://doenet.org/code/341638" target="_blank" rel="noopener">Start Preview</a> | <a href="https://doenet.org/code/406355" target="_blank" rel="noopener">Start Exercises</a> |
+
+## Practice Assessments
+
+* <a href="assessment-01-through-06.pdf" target="_blank" rel="noopener">Sections 01–06 Practice Assessment (PDF)</a>

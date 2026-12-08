@@ -1,0 +1,221 @@
+\documentclass{article}
+\usepackage{graphicx}
+\usepackage{subcaption}
+\usepackage{xcolor}
+\usepackage{array}
+\usepackage{hyperref}
+\usepackage{geometry}
+\usepackage{amsmath}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage{float}
+\pagenumbering{gobble}
+\geometry{margin=1in}
+\renewcommand{\arraystretch}{1.5}
+\newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
+
+\title{Sections 01--06 Practice Assessment}
+\author{Math 90-S61, Fall 2026, Jack Love}
+\date{***}
+
+\begin{document}
+
+\maketitle
+
+Last name, first name, ID\#: \underline{\hspace{10cm}}
+\vspace{0.2in}
+
+\begin{center}
+\fbox{\fbox{\parbox{5.5in}{\centering
+\vspace{0.2in}
+   \textbf{Please read the following instructions carefully.}
+\begin{itemize}
+    \item You have until 12:25 PM to complete the assessment.
+
+    \item Use the backs of pages for rough work/scratch paper. Show all relevant work neatly in the spaces provided, and \fbox{box all final answers}.
+
+    \item You are welcome to ask me clarifying questions.
+\end{itemize}
+}}}
+\end{center}
+
+\newpage
+
+\begin{enumerate}
+\item (10 pts) \textbf{Section 01: Systems of Equations 1.}
+Use substitution or elimination to find the solution to each system.
+\begin{enumerate}
+    \item (5 pts)
+    \[
+    \begin{aligned}
+        2x+3y&=0\\
+        4x-y&=14
+    \end{aligned}
+    \]
+    \vspace{0.8in}
+
+    \item (5 pts)
+    \[
+    \begin{aligned}
+        x+y+z&=4\\
+        2x-y+z&=8\\
+        x+2y-z&=-3
+    \end{aligned}
+    \]
+    \vspace{1in}
+\end{enumerate}
+
+\item (10 pts) \textbf{Section 02: Systems of Equations 2.}
+Apply the elementary row operation \(R_3+2R_2\) to the augmented matrix. Write the resulting matrix.
+\[
+\left[\begin{array}{rrr|r}
+1&4&-1&2\\
+0&1&-3&5\\
+0&-2&7&-6
+\end{array}\right]
+\]
+\vspace{1in}
+
+\newpage
+
+\item (10 pts) \textbf{Section 02: Systems of Equations 2.}
+Select all matrices that are in reduced row echelon form (RREF).
+\begin{enumerate}
+    \item
+    \(\begin{bmatrix}
+    1&0&0&5\\
+    0&1&0&-2\\
+    0&0&1&4
+    \end{bmatrix}\)
+
+    \item
+    \(\begin{bmatrix}
+    1&3&0&5\\
+    0&1&0&-2\\
+    0&0&1&4
+    \end{bmatrix}\)
+
+    \item
+    \(\begin{bmatrix}
+    1&0&-4&2\\
+    0&1&3&-1\\
+    0&0&0&0
+    \end{bmatrix}\)
+
+    \item
+    \(\begin{bmatrix}
+    1&0&0&2\\
+    0&0&1&3\\
+    0&1&0&-1
+    \end{bmatrix}\)
+\end{enumerate}
+\vspace{0.5in}
+
+\item (10 pts) \textbf{Section 03: Sequences.}
+Find the requested terms of each sequence.
+\begin{enumerate}
+    \item (5 pts) Let \(a_n=3n-2\) for \(n\geq 1\). Find the first four terms.
+    \vspace{0.5in}
+
+    \item (5 pts) Let \(b_n=2(-3)^n\) for \(n\geq 0\). Find the first four terms.
+    \vspace{0.5in}
+\end{enumerate}
+
+\item (10 pts) \textbf{Section 03: Sequences.}
+For each sequence, find the requested values.
+\begin{enumerate}
+    \item (5 pts) The arithmetic sequence \((7,4,1,-2,\ldots)\) starts at index \(n=0\). Find the common difference \(d\) and the term \(a_8\).
+    \vspace{0.5in}
+
+    \item (5 pts) The geometric sequence \((3,6,12,24,\ldots)\) starts at index \(n=0\). Find the common ratio \(r\) and the term \(a_5\).
+    \vspace{0.5in}
+\end{enumerate}
+
+\newpage
+
+\item (10 pts) \textbf{Section 04: Series.}
+For each series, find the limit of its terms. Use the divergence test to determine whether the series diverges or whether the test is inconclusive.
+\begin{enumerate}
+    \item (5 pts) \(\displaystyle\sum_{k=1}^{\infty}\frac{2k+1}{k+3}\)
+    \[
+    \lim_{k\to\infty}\frac{2k+1}{k+3}=\rule{0.7in}{0.4pt}
+    \]
+    Conclusion:
+    \vspace{0.3in}
+
+    \item (5 pts) \(\displaystyle\sum_{k=1}^{\infty}\frac{1}{k+2}\)
+    \[
+    \lim_{k\to\infty}\frac{1}{k+2}=\rule{0.7in}{0.4pt}
+    \]
+    Conclusion:
+    \vspace{0.3in}
+\end{enumerate}
+
+\item (10 pts) \textbf{Section 04: Series.}
+For each geometric series, identify its first term and common ratio. Determine whether the series converges or diverges. If it converges, find its sum.
+\begin{enumerate}
+    \item (5 pts) \(\displaystyle\sum_{k=0}^{\infty}3\left(\frac12\right)^k\)
+    \vspace{0.6in}
+
+    \item (5 pts) \(\displaystyle\sum_{k=1}^{\infty}\left(-\frac13\right)^k\)
+    \vspace{0.6in}
+\end{enumerate}
+
+\item (10 pts) \textbf{Section 05: Conic Sections 1.}
+\begin{enumerate}
+    \item (5 pts) Find the center and radius of the circle
+    \[
+    (x+3)^2+(y-2)^2=16.
+    \]
+    \vspace{0.5in}
+
+    \item (5 pts) A circle has center \((-2,3)\) and radius \(4\). Enter its equation in standard form.
+    \vspace{0.5in}
+\end{enumerate}
+
+\newpage
+
+\item (10 pts) \textbf{Section 06: Conic Sections 2.}
+Find the center, vertices, co-vertices, and foci of the ellipse
+\[
+\frac{(x+1)^2}{25}+\frac{(y-2)^2}{16}=1.
+\]
+Enter each point as an \(x\)-coordinate followed by a \(y\)-coordinate.
+\[
+\begin{aligned}
+\text{Center: }&(\rule{0.5in}{0.4pt},\rule{0.5in}{0.4pt})\\
+\text{Vertices: }&(\rule{0.5in}{0.4pt},\rule{0.5in}{0.4pt}),\quad
+(\rule{0.5in}{0.4pt},\rule{0.5in}{0.4pt})\\
+\text{Co-vertices: }&(\rule{0.5in}{0.4pt},\rule{0.5in}{0.4pt}),\quad
+(\rule{0.5in}{0.4pt},\rule{0.5in}{0.4pt})\\
+\text{Foci: }&(\rule{0.5in}{0.4pt},\rule{0.5in}{0.4pt}),\quad
+(\rule{0.5in}{0.4pt},\rule{0.5in}{0.4pt})
+\end{aligned}
+\]
+\vspace{0.5in}
+
+\item (10 pts) \textbf{Section 06: Conic Sections 2.}
+Find the center, vertices, co-vertices, foci, and asymptotes of the hyperbola
+\[
+\frac{(x+2)^2}{9}-\frac{(y-1)^2}{16}=1.
+\]
+Enter each point as an \(x\)-coordinate followed by a \(y\)-coordinate.
+\[
+\begin{aligned}
+\text{Center: }&(\rule{0.5in}{0.4pt},\rule{0.5in}{0.4pt})\\
+\text{Vertices: }&(\rule{0.5in}{0.4pt},\rule{0.5in}{0.4pt}),\quad
+(\rule{0.5in}{0.4pt},\rule{0.5in}{0.4pt})\\
+\text{Co-vertices: }&(\rule{0.5in}{0.4pt},\rule{0.5in}{0.4pt}),\quad
+(\rule{0.5in}{0.4pt},\rule{0.5in}{0.4pt})\\
+\text{Foci: }&(\rule{0.5in}{0.4pt},\rule{0.5in}{0.4pt}),\quad
+(\rule{0.5in}{0.4pt},\rule{0.5in}{0.4pt})
+\end{aligned}
+\]
+Asymptote with positive slope: \rule{2in}{0.4pt}
+
+Asymptote with negative slope: \rule{2in}{0.4pt}
+\vspace{0.5in}
+
+\end{enumerate}
+
+\end{document}
