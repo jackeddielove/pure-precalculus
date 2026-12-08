@@ -13,13 +13,9 @@
 
   <part>
     <p>An ellipse is shown with vertices <m>(-3,1)</m> and <m>(5,1)</m> and co-vertex <m>(1,4)</m>. Find its equation in standard form and its foci.</p>
-    <graph xmin="-6" xmax="8" ymin="-5" ymax="7" identicalAxisScales>
+    <image source="https://raw.githubusercontent.com/jackeddielove/pure-precalculus/main/docs/figures/conic-sections-2-exercises-ellipse.png" width="426px">
       <shortDescription>An ellipse with vertices (-3,1) and (5,1) and co-vertex (1,4).</shortDescription>
-      <curve variable="t" parMin="0" parMax="2pi" draggable="false">(1+4cos(t),1+3sin(t))</curve>
-      <point coords="(-3,1)" draggable="false" labelPosition="lowerLeft"><label>(-3,1)</label></point>
-      <point coords="(5,1)" draggable="false" labelPosition="lowerRight"><label>(5,1)</label></point>
-      <point coords="(1,4)" draggable="false" labelPosition="top"><label>(1,4)</label></point>
-    </graph>
+    </image>
     <p>Equation: <mathInput name="ellipseA2Equation"/></p>
     <answer name="ellipseA2EquationAnswer" symbolicEquality simplifyOnCompare="numbers">
       <award referencesAreResponses><when>$ellipseA2Equation = ((x-1)^2/16+(y-1)^2/9=1)</when></award>
@@ -49,14 +45,9 @@
 
   <part>
     <p>A hyperbola is shown with vertices <m>(-3,1)</m> and <m>(3,1)</m> and another point <m>(5,5)</m> on the curve. Find its equation in standard form and its foci.</p>
-    <graph xmin="-7" xmax="7" ymin="-6" ymax="8" identicalAxisScales>
+    <image source="https://raw.githubusercontent.com/jackeddielove/pure-precalculus/main/docs/figures/conic-sections-2-exercises-hyperbola.png" width="426px">
       <shortDescription>A hyperbola opening left and right with vertices (-3,1) and (3,1) and a point (5,5) on the right branch.</shortDescription>
-      <curve variable="t" parMin="-5" parMax="7" draggable="false">(sqrt(9+(t-1)^2),t)</curve>
-      <curve variable="t" parMin="-5" parMax="7" draggable="false">(-sqrt(9+(t-1)^2),t)</curve>
-      <point coords="(-3,1)" draggable="false" labelPosition="upperLeft"><label>(-3,1)</label></point>
-      <point coords="(3,1)" draggable="false" labelPosition="upperRight"><label>(3,1)</label></point>
-      <point coords="(5,5)" draggable="false" labelPosition="upperLeft"><label>(5,5)</label></point>
-    </graph>
+    </image>
     <p>Equation: <mathInput name="hyperbolaB2Equation"/></p>
     <answer name="hyperbolaB2EquationAnswer" symbolicEquality simplifyOnCompare="numbers">
       <award referencesAreResponses><when>$hyperbolaB2Equation = (x^2/9-(y-1)^2/9=1)</when></award>

@@ -1,0 +1,24 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+
+\begin{document}
+\begin{tikzpicture}
+    \begin{axis}[
+        axis lines=middle, axis equal image,
+        xlabel={$x$}, ylabel={$y$},
+        xmin=-6, xmax=6, ymin=-5, ymax=7,
+        xtick=\empty, ytick=\empty, width=340pt
+    ]
+        \addplot[blue!70!black, thick, domain=-4:6, samples=100]
+            ({sqrt(9+(x-1)^2)}, {x});
+        \addplot[blue!70!black, thick, domain=-4:6, samples=100]
+            ({-sqrt(9+(x-1)^2)}, {x});
+        \addplot[only marks, mark=*, mark size=1.5pt]
+            coordinates {(-3,1) (3,1) (5,5)};
+        \node[above left, fill=white, inner sep=1pt] at (axis cs:-3,1) {$(-3,1)$};
+        \node[above right, fill=white, inner sep=1pt] at (axis cs:3,1) {$(3,1)$};
+        \node[above left, fill=white, inner sep=1pt] at (axis cs:5,5) {$(5,5)$};
+    \end{axis}
+\end{tikzpicture}
+\end{document}

@@ -1,0 +1,22 @@
+\documentclass[tikz,border=4pt]{standalone}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+
+\begin{document}
+\begin{tikzpicture}
+    \begin{axis}[
+        axis lines=middle, axis equal image,
+        xlabel={$x$}, ylabel={$y$},
+        xmin=-5, xmax=7, ymin=-3, ymax=5,
+        xtick=\empty, ytick=\empty, width=340pt
+    ]
+        \addplot[blue!70!black, thick, domain=0:360, samples=100]
+            ({1+4*cos(x)}, {1+3*sin(x)});
+        \addplot[only marks, mark=*, mark size=1.5pt]
+            coordinates {(-3,1) (5,1) (1,4)};
+        \node[below right, fill=white, inner sep=1pt] at (axis cs:-3,1) {$(-3,1)$};
+        \node[below left, fill=white, inner sep=1pt] at (axis cs:5,1) {$(5,1)$};
+        \node[above right, fill=white, inner sep=1pt] at (axis cs:1,4) {$(1,4)$};
+    \end{axis}
+\end{tikzpicture}
+\end{document}
