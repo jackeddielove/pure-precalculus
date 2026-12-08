@@ -1,0 +1,106 @@
+<problem>
+  <part>
+    <p>Find the center, vertices, co-vertices, and foci of the ellipse <m>\frac{(x+1)^2}{25}+\frac{(y-2)^2}{16}=1</m>. Sketch its graph on paper.</p>
+    <p>Enter each point as an <m>x</m>-coordinate followed by a <m>y</m>-coordinate. Enter the left point before the right point, and the lower point before the upper point.</p>
+    <p>Center: (<mathInput name="ellipseA1CenterX"/>, <mathInput name="ellipseA1CenterY"/>)</p>
+    <p>Vertices: (<mathInput name="ellipseA1Vertex1X"/>, <mathInput name="ellipseA1Vertex1Y"/>), (<mathInput name="ellipseA1Vertex2X"/>, <mathInput name="ellipseA1Vertex2Y"/>)</p>
+    <p>Co-vertices: (<mathInput name="ellipseA1Covertex1X"/>, <mathInput name="ellipseA1Covertex1Y"/>), (<mathInput name="ellipseA1Covertex2X"/>, <mathInput name="ellipseA1Covertex2Y"/>)</p>
+    <p>Foci: (<mathInput name="ellipseA1Focus1X"/>, <mathInput name="ellipseA1Focus1Y"/>), (<mathInput name="ellipseA1Focus2X"/>, <mathInput name="ellipseA1Focus2Y"/>)</p>
+    <answer name="ellipseA1Answer">
+      <award referencesAreResponses><when>$ellipseA1CenterX = -1 and $ellipseA1CenterY = 2 and $ellipseA1Vertex1X = -6 and $ellipseA1Vertex1Y = 2 and $ellipseA1Vertex2X = 4 and $ellipseA1Vertex2Y = 2 and $ellipseA1Covertex1X = -1 and $ellipseA1Covertex1Y = -2 and $ellipseA1Covertex2X = -1 and $ellipseA1Covertex2Y = 6 and $ellipseA1Focus1X = -4 and $ellipseA1Focus1Y = 2 and $ellipseA1Focus2X = 2 and $ellipseA1Focus2Y = 2</when></award>
+    </answer>
+  </part>
+
+  <part>
+    <p>An ellipse is shown with vertices <m>(-3,1)</m> and <m>(5,1)</m> and co-vertex <m>(1,4)</m>. Find its equation in standard form and its foci.</p>
+    <graph xmin="-6" xmax="8" ymin="-5" ymax="7" identicalAxisScales>
+      <shortDescription>An ellipse with vertices (-3,1) and (5,1) and co-vertex (1,4).</shortDescription>
+      <curve variable="t" parMin="0" parMax="2pi" draggable="false">(1+4cos(t),1+3sin(t))</curve>
+      <point coords="(-3,1)" draggable="false" labelPosition="lowerLeft"><label>(-3,1)</label></point>
+      <point coords="(5,1)" draggable="false" labelPosition="lowerRight"><label>(5,1)</label></point>
+      <point coords="(1,4)" draggable="false" labelPosition="top"><label>(1,4)</label></point>
+    </graph>
+    <p>Equation: <mathInput name="ellipseA2Equation"/></p>
+    <answer name="ellipseA2EquationAnswer" symbolicEquality simplifyOnCompare="numbers">
+      <award referencesAreResponses><when>$ellipseA2Equation = ((x-1)^2/16+(y-1)^2/9=1)</when></award>
+    </answer>
+    <p>Enter the foci as <m>x</m>- and <m>y</m>-coordinates, left focus first.</p>
+    <p>Foci: (<mathInput name="ellipseA2Focus1X"/>, <mathInput name="ellipseA2Focus1Y"/>), (<mathInput name="ellipseA2Focus2X"/>, <mathInput name="ellipseA2Focus2Y"/>)</p>
+    <answer name="ellipseA2FociAnswer">
+      <award referencesAreResponses><when>$ellipseA2Focus1X = 1-sqrt(7) and $ellipseA2Focus1Y = 1 and $ellipseA2Focus2X = 1+sqrt(7) and $ellipseA2Focus2Y = 1</when></award>
+    </answer>
+  </part>
+</problem>
+
+<problem>
+  <part>
+    <p>Find the center, vertices, co-vertices, foci, and asymptotes of the hyperbola <m>\frac{(x+2)^2}{9}-\frac{(y-1)^2}{16}=1</m>. Sketch its graph on paper.</p>
+    <p>Enter each point as an <m>x</m>-coordinate followed by a <m>y</m>-coordinate. Enter the left point before the right point, and the lower point before the upper point.</p>
+    <p>Center: (<mathInput name="hyperbolaB1CenterX"/>, <mathInput name="hyperbolaB1CenterY"/>)</p>
+    <p>Vertices: (<mathInput name="hyperbolaB1Vertex1X"/>, <mathInput name="hyperbolaB1Vertex1Y"/>), (<mathInput name="hyperbolaB1Vertex2X"/>, <mathInput name="hyperbolaB1Vertex2Y"/>)</p>
+    <p>Co-vertices: (<mathInput name="hyperbolaB1Covertex1X"/>, <mathInput name="hyperbolaB1Covertex1Y"/>), (<mathInput name="hyperbolaB1Covertex2X"/>, <mathInput name="hyperbolaB1Covertex2Y"/>)</p>
+    <p>Foci: (<mathInput name="hyperbolaB1Focus1X"/>, <mathInput name="hyperbolaB1Focus1Y"/>), (<mathInput name="hyperbolaB1Focus2X"/>, <mathInput name="hyperbolaB1Focus2Y"/>)</p>
+    <p>Asymptote with positive slope: <mathInput name="hyperbolaB1Asymptote1"/></p>
+    <p>Asymptote with negative slope: <mathInput name="hyperbolaB1Asymptote2"/></p>
+    <answer name="hyperbolaB1Answer">
+      <award referencesAreResponses><when>$hyperbolaB1CenterX = -2 and $hyperbolaB1CenterY = 1 and $hyperbolaB1Vertex1X = -5 and $hyperbolaB1Vertex1Y = 1 and $hyperbolaB1Vertex2X = 1 and $hyperbolaB1Vertex2Y = 1 and $hyperbolaB1Covertex1X = -2 and $hyperbolaB1Covertex1Y = -3 and $hyperbolaB1Covertex2X = -2 and $hyperbolaB1Covertex2Y = 5 and $hyperbolaB1Focus1X = -7 and $hyperbolaB1Focus1Y = 1 and $hyperbolaB1Focus2X = 3 and $hyperbolaB1Focus2Y = 1 and $hyperbolaB1Asymptote1 = (y-1=(4/3)(x+2)) and $hyperbolaB1Asymptote2 = (y-1=-(4/3)(x+2))</when></award>
+    </answer>
+  </part>
+
+  <part>
+    <p>A hyperbola is shown with vertices <m>(-3,1)</m> and <m>(3,1)</m> and another point <m>(5,5)</m> on the curve. Find its equation in standard form and its foci.</p>
+    <graph xmin="-7" xmax="7" ymin="-6" ymax="8" identicalAxisScales>
+      <shortDescription>A hyperbola opening left and right with vertices (-3,1) and (3,1) and a point (5,5) on the right branch.</shortDescription>
+      <curve variable="t" parMin="-5" parMax="7" draggable="false">(sqrt(9+(t-1)^2),t)</curve>
+      <curve variable="t" parMin="-5" parMax="7" draggable="false">(-sqrt(9+(t-1)^2),t)</curve>
+      <point coords="(-3,1)" draggable="false" labelPosition="upperLeft"><label>(-3,1)</label></point>
+      <point coords="(3,1)" draggable="false" labelPosition="upperRight"><label>(3,1)</label></point>
+      <point coords="(5,5)" draggable="false" labelPosition="upperLeft"><label>(5,5)</label></point>
+    </graph>
+    <p>Equation: <mathInput name="hyperbolaB2Equation"/></p>
+    <answer name="hyperbolaB2EquationAnswer" symbolicEquality simplifyOnCompare="numbers">
+      <award referencesAreResponses><when>$hyperbolaB2Equation = (x^2/9-(y-1)^2/9=1)</when></award>
+    </answer>
+    <p>Enter the foci as <m>x</m>- and <m>y</m>-coordinates, left focus first.</p>
+    <p>Foci: (<mathInput name="hyperbolaB2Focus1X"/>, <mathInput name="hyperbolaB2Focus1Y"/>), (<mathInput name="hyperbolaB2Focus2X"/>, <mathInput name="hyperbolaB2Focus2Y"/>)</p>
+    <answer name="hyperbolaB2FociAnswer">
+      <award referencesAreResponses><when>$hyperbolaB2Focus1X = -3sqrt(2) and $hyperbolaB2Focus1Y = 1 and $hyperbolaB2Focus2X = 3sqrt(2) and $hyperbolaB2Focus2Y = 1</when></award>
+    </answer>
+  </part>
+</problem>
+
+<problem>
+  <part>
+    <p>Rewrite <m>9x^2+25y^2-36x+50y-164=0</m> in standard form. Find the center, vertices, co-vertices, and foci of the ellipse.</p>
+    <p>Standard form: <mathInput name="squareC1Equation"/></p>
+    <answer name="squareC1EquationAnswer" symbolicEquality simplifyOnCompare="numbers">
+      <award referencesAreResponses><when>$squareC1Equation = ((x-2)^2/25+(y+1)^2/9=1)</when></award>
+    </answer>
+    <p>Enter each point as an <m>x</m>-coordinate followed by a <m>y</m>-coordinate. Enter the left point before the right point, and the lower point before the upper point.</p>
+    <p>Center: (<mathInput name="squareC1CenterX"/>, <mathInput name="squareC1CenterY"/>)</p>
+    <p>Vertices: (<mathInput name="squareC1Vertex1X"/>, <mathInput name="squareC1Vertex1Y"/>), (<mathInput name="squareC1Vertex2X"/>, <mathInput name="squareC1Vertex2Y"/>)</p>
+    <p>Co-vertices: (<mathInput name="squareC1Covertex1X"/>, <mathInput name="squareC1Covertex1Y"/>), (<mathInput name="squareC1Covertex2X"/>, <mathInput name="squareC1Covertex2Y"/>)</p>
+    <p>Foci: (<mathInput name="squareC1Focus1X"/>, <mathInput name="squareC1Focus1Y"/>), (<mathInput name="squareC1Focus2X"/>, <mathInput name="squareC1Focus2Y"/>)</p>
+    <answer name="squareC1FeaturesAnswer">
+      <award referencesAreResponses><when>$squareC1CenterX = 2 and $squareC1CenterY = -1 and $squareC1Vertex1X = -3 and $squareC1Vertex1Y = -1 and $squareC1Vertex2X = 7 and $squareC1Vertex2Y = -1 and $squareC1Covertex1X = 2 and $squareC1Covertex1Y = -4 and $squareC1Covertex2X = 2 and $squareC1Covertex2Y = 2 and $squareC1Focus1X = -2 and $squareC1Focus1Y = -1 and $squareC1Focus2X = 6 and $squareC1Focus2Y = -1</when></award>
+    </answer>
+  </part>
+
+  <part>
+    <p>Rewrite <m>16y^2-9x^2-64y-18x-89=0</m> in standard form. Find the center, vertices, co-vertices, foci, and asymptotes of the hyperbola.</p>
+    <p>Standard form: <mathInput name="squareC2Equation"/></p>
+    <answer name="squareC2EquationAnswer" symbolicEquality simplifyOnCompare="numbers">
+      <award referencesAreResponses><when>$squareC2Equation = ((y-2)^2/9-(x+1)^2/16=1)</when></award>
+    </answer>
+    <p>Enter each point as an <m>x</m>-coordinate followed by a <m>y</m>-coordinate. Enter the left point before the right point, and the lower point before the upper point.</p>
+    <p>Center: (<mathInput name="squareC2CenterX"/>, <mathInput name="squareC2CenterY"/>)</p>
+    <p>Vertices: (<mathInput name="squareC2Vertex1X"/>, <mathInput name="squareC2Vertex1Y"/>), (<mathInput name="squareC2Vertex2X"/>, <mathInput name="squareC2Vertex2Y"/>)</p>
+    <p>Co-vertices: (<mathInput name="squareC2Covertex1X"/>, <mathInput name="squareC2Covertex1Y"/>), (<mathInput name="squareC2Covertex2X"/>, <mathInput name="squareC2Covertex2Y"/>)</p>
+    <p>Foci: (<mathInput name="squareC2Focus1X"/>, <mathInput name="squareC2Focus1Y"/>), (<mathInput name="squareC2Focus2X"/>, <mathInput name="squareC2Focus2Y"/>)</p>
+    <p>Asymptote with positive slope: <mathInput name="squareC2Asymptote1"/></p>
+    <p>Asymptote with negative slope: <mathInput name="squareC2Asymptote2"/></p>
+    <answer name="squareC2FeaturesAnswer">
+      <award referencesAreResponses><when>$squareC2CenterX = -1 and $squareC2CenterY = 2 and $squareC2Vertex1X = -1 and $squareC2Vertex1Y = -1 and $squareC2Vertex2X = -1 and $squareC2Vertex2Y = 5 and $squareC2Covertex1X = -5 and $squareC2Covertex1Y = 2 and $squareC2Covertex2X = 3 and $squareC2Covertex2Y = 2 and $squareC2Focus1X = -1 and $squareC2Focus1Y = -3 and $squareC2Focus2X = -1 and $squareC2Focus2Y = 7 and $squareC2Asymptote1 = (y-2=(3/4)(x+1)) and $squareC2Asymptote2 = (y-2=-(3/4)(x+1))</when></award>
+    </answer>
+  </part>
+</problem>
