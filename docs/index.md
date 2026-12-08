@@ -1,6 +1,6 @@
 # Pure Precalculus
 
-Course notes, preview activities, and exercises.
+Course notes, preview activities, exercises, and practice assessments.
 
 ## Getting Started
 * <a href="doenet-sign-in.pdf" target="_blank" rel="noopener">Doenet Sign-In Instructions (PDF)</a>
