@@ -1,6 +1,6 @@
 <problem>
   <part>
-    <p>Find the center, vertices, co-vertices, and foci of the ellipse <m>\frac{(x+1)^2}{25}+\frac{(y-2)^2}{16}=1</m>. Sketch its graph on paper.</p>
+    <p>Find the center, vertices, co-vertices, and foci of the ellipse <m>\frac{(x+1)^2}{25}+\frac{(y-2)^2}{16}=1</m>.</p>
     <p>Enter each point as an <m>x</m>-coordinate followed by a <m>y</m>-coordinate.</p>
     <p>Center: (<mathInput name="ellipseA1CenterX"/>, <mathInput name="ellipseA1CenterY"/>)</p>
     <p>Vertices: (<mathInput name="ellipseA1Vertex1X"/>, <mathInput name="ellipseA1Vertex1Y"/>), (<mathInput name="ellipseA1Vertex2X"/>, <mathInput name="ellipseA1Vertex2Y"/>)</p>
@@ -41,7 +41,7 @@
 
 <problem>
   <part>
-    <p>Find the center, vertices, co-vertices, foci, and asymptotes of the hyperbola <m>\frac{(x+2)^2}{9}-\frac{(y-1)^2}{16}=1</m>. Sketch its graph on paper.</p>
+    <p>Find the center, vertices, co-vertices, foci, and asymptotes of the hyperbola <m>\frac{(x+2)^2}{9}-\frac{(y-1)^2}{16}=1</m>.</p>
     <p>Enter each point as an <m>x</m>-coordinate followed by a <m>y</m>-coordinate.</p>
     <p>Center: (<mathInput name="hyperbolaB1CenterX"/>, <mathInput name="hyperbolaB1CenterY"/>)</p>
     <p>Vertices: (<mathInput name="hyperbolaB1Vertex1X"/>, <mathInput name="hyperbolaB1Vertex1Y"/>), (<mathInput name="hyperbolaB1Vertex2X"/>, <mathInput name="hyperbolaB1Vertex2Y"/>)</p>
