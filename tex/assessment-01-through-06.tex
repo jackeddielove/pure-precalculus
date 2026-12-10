@@ -14,21 +14,41 @@
 \renewcommand{\arraystretch}{1.5}
 \newcolumntype{C}[1]{>{\centering\arraybackslash}p{#1}}
 
+\title{Sections 01--06 Assessment}
+\author{Math 90-S61, Fall 2026, Jack Love}
+\date{December 14, 2026}
+
 \begin{document}
 
+\maketitle
+
+Last name, first name, ID\#: \underline{\hspace{10cm}}
+\vspace{0.2in}
+
 \begin{center}
-\textbf{\Large Sections 01--06 Practice Assessment}
+\fbox{\fbox{\parbox{5.5in}{\centering
+\vspace{0.2in}
+   \textbf{Please read the following instructions carefully.}
+\begin{itemize}
+    \item Use the backs of pages for rough work or scratch paper.
+
+    \item Show all relevant work neatly in the spaces provided, and \fbox{box all final answers}.
+    \item You are welcome to ask me clarifying questions.
+\end{itemize}
+}}}
 \end{center}
 
+\newpage
+
 \begin{enumerate}
-\item (10 pts) \textbf{Section 01: Systems of Equations 1.}
+\item (10 pts)
 Use substitution or elimination to find the solution to each system.
 \begin{enumerate}
     \item (5 pts)
     \[
     \begin{aligned}
-        2x+3y&=0\\
-        4x-y&=14
+        2x+3y&=7\\
+        4x-y&=7
     \end{aligned}
     \]
     \vspace{2in}
@@ -36,115 +56,116 @@ Use substitution or elimination to find the solution to each system.
     \item (5 pts)
     \[
     \begin{aligned}
-        x+y+z&=4\\
-        2x-y+z&=8\\
-        x+2y-z&=-3
+        x+y+z&=3\\
+        2x-y+z&=0\\
+        x+2y-z&=5
     \end{aligned}
     \]
     \vspace{2.5in}
 \end{enumerate}
 
-\item (10 pts) \textbf{Section 02: Systems of Equations 2.}
+\item (10 pts)
 Apply the elementary row operation \(R_3+2R_2\) to the augmented matrix. Write the resulting matrix.
 \[
 \left[\begin{array}{rrr|r}
-1&4&-1&2\\
-0&1&-3&5\\
-0&-2&7&-6
+1&3&-2&4\\
+0&1&-2&3\\
+0&-2&5&-4
 \end{array}\right]
 \]
 \vspace{0.2in}
 
 \newpage
 
-\item (10 pts) \textbf{Section 02: Systems of Equations 2.}
+\item (10 pts)
 Select all matrices that are in reduced row echelon form (RREF).
 \begin{center}
 \begin{tabular}{c c @{\hspace{0.8in}} c c}
     (a) &
     \(\begin{bmatrix}
-    1&0&0&5\\
-    0&1&0&-2\\
-    0&0&1&4
+    1&0&0&2\\
+    0&1&0&-3\\
+    0&0&1&1
     \end{bmatrix}\) &
     (b) &
     \(\begin{bmatrix}
-    1&3&0&5\\
-    0&1&0&-2\\
-    0&0&1&4
+    1&4&0&2\\
+    0&1&0&-3\\
+    0&0&1&1
     \end{bmatrix}\) \\[0.35in]
     (c) &
     \(\begin{bmatrix}
-    1&0&-4&2\\
-    0&1&3&-1\\
+    1&0&3&-2\\
+    0&1&-4&5\\
     0&0&0&0
     \end{bmatrix}\) &
     (d) &
     \(\begin{bmatrix}
-    1&0&0&2\\
-    0&0&1&3\\
-    0&1&0&-1
+    1&0&0&3\\
+    0&0&1&2\\
+    0&1&0&-4
     \end{bmatrix}\)
 \end{tabular}
 \end{center}
 
-\item (10 pts) \textbf{Section 03: Sequences.}
+\item (10 pts)
 Find the requested terms of each sequence.
 \begin{enumerate}
-    \item (5 pts) Let \(a_n=3n-2\) for \(n\geq 1\). Find the first four terms.
+    \item (5 pts) Let \(a_n=4n-3\) for \(n\geq 1\). Find the first four terms.
     \vspace{1.25in}
 
-    \item (5 pts) Let \(b_n=2(-3)^n\) for \(n\geq 0\). Find the first four terms.
+    \item (5 pts) Let \(b_n=3(-2)^n\) for \(n\geq 0\). Find the first four terms.
     \vspace{1.25in}
 \end{enumerate}
 
-\item (10 pts) \textbf{Section 03: Sequences.}
+\item (10 pts)
 For each sequence, find the requested values.
 \begin{enumerate}
-    \item (5 pts) The arithmetic sequence \((7,4,1,-2,\ldots)\) starts at index \(n=0\). Find the common difference \(d\) and the term \(a_8\).
+    \item (5 pts) The arithmetic sequence \((8,5,2,-1,\ldots)\) starts at index \(n=0\). Find the common difference \(d\) and the term \(a_8\).
     \vspace{1.25in}
 
-    \item (5 pts) The geometric sequence \((3,6,12,24,\ldots)\) starts at index \(n=0\). Find the common ratio \(r\) and the term \(a_5\).
+    \item (5 pts) The geometric sequence \((4,8,16,32,\ldots)\) starts at index \(n=0\). Find the common ratio \(r\) and the term \(a_5\).
     \vspace{1.25in}
 \end{enumerate}
 
 \newpage
 
-\item (10 pts) \textbf{Section 04: Series.}
+\item (10 pts)
 For each series, find the limit of its terms. Use the divergence test to determine whether the series diverges or whether the test is inconclusive.
 \begin{enumerate}
-    \item (5 pts) \(\displaystyle\sum_{k=1}^{\infty}\frac{2k+1}{k+3}\)
+    \item (5 pts) \(\displaystyle\sum_{k=1}^{\infty}\frac{3k+2}{k+4}\)
     \[
-    \lim_{k\to\infty}\frac{2k+1}{k+3}=\rule{0.7in}{0.4pt}
+    \lim_{k\to\infty}\frac{3k+2}{k+4}=\rule{0.7in}{0.4pt}
     \]
     Conclusion:
     \vspace{1.1in}
 
-    \item (5 pts) \(\displaystyle\sum_{k=1}^{\infty}\frac{1}{k+2}\)
+    \item (5 pts) \(\displaystyle\sum_{k=1}^{\infty}\frac{1}{k+3}\)
     \[
-    \lim_{k\to\infty}\frac{1}{k+2}=\rule{0.7in}{0.4pt}
+    \lim_{k\to\infty}\frac{1}{k+3}=\rule{0.7in}{0.4pt}
     \]
     Conclusion:
     \vspace{1.1in}
 \end{enumerate}
 
-\item (10 pts) \textbf{Section 04: Series.}
+\item (10 pts)
 For each geometric series, identify its first term and common ratio. Determine whether the series converges or diverges. If it converges, find its sum.
 \begin{enumerate}
-    \item (5 pts) \(\displaystyle\sum_{k=0}^{\infty}3\left(\frac12\right)^k\)
+    \item (5 pts) \(\displaystyle\sum_{k=0}^{\infty}4\left(\frac13\right)^k\)
     \vspace{1.5in}
 
-    \item (5 pts) \(\displaystyle\sum_{k=1}^{\infty}\left(-\frac13\right)^k\)
+    \item (5 pts) \(\displaystyle\sum_{k=1}^{\infty}\left(-\frac14\right)^k\)
     \vspace{1.5in}
 \end{enumerate}
 
 \newpage
 
-\item (10 pts) \textbf{Section 05: Conic Sections 1.}
+\item (10 pts)
+Determine the following.
 \begin{enumerate}
     \item (5 pts) Find the center and radius of the circle
     \[
-    (x+3)^2+(y-2)^2=16.
+    (x-2)^2+(y+1)^2=25.
     \]
     \[
     \text{Center: }(\rule{0.5in}{0.4pt},\rule{0.5in}{0.4pt})
@@ -152,16 +173,16 @@ For each geometric series, identify its first term and common ratio. Determine w
     \]
     \vspace{0.1in}
 
-    \item (5 pts) A circle has center \((-2,3)\) and radius \(4\). Enter its equation in standard form.
+    \item (5 pts) A circle has center \((1,-3)\) and radius \(3\). Enter its equation in standard form.
     \[
     \text{Equation: }\rule{2in}{0.4pt}
     \]
 \end{enumerate}
 
-\item (10 pts) \textbf{Section 06: Conic Sections 2.}
+\item (10 pts)
 Find the center, vertices, co-vertices, and foci of the ellipse
 \[
-\frac{(x+1)^2}{25}+\frac{(y-2)^2}{16}=1.
+\frac{(x-2)^2}{25}+\frac{(y+1)^2}{9}=1.
 \]
 Enter each point as an \(x\)-coordinate followed by a \(y\)-coordinate.
 \[
@@ -177,10 +198,10 @@ Enter each point as an \(x\)-coordinate followed by a \(y\)-coordinate.
 \]
 \vspace{1.4in}
 
-\item (10 pts) \textbf{Section 06: Conic Sections 2.}
+\item (10 pts)
 Find the center, vertices, co-vertices, foci, and asymptotes of the hyperbola
 \[
-\frac{(x+2)^2}{9}-\frac{(y-1)^2}{16}=1.
+\frac{(x-1)^2}{16}-\frac{(y-2)^2}{9}=1.
 \]
 Enter each point as an \(x\)-coordinate followed by a \(y\)-coordinate.
 \[
@@ -194,10 +215,10 @@ Enter each point as an \(x\)-coordinate followed by a \(y\)-coordinate.
 (\rule{0.4in}{0.4pt},\rule{0.4in}{0.4pt})
 \end{aligned}
 \]
-\[
-\text{Asymptotes: }\rule{1.2in}{0.4pt}\ \text{(positive slope)}
-\qquad \rule{1.2in}{0.4pt}\ \text{(negative slope)}
-\]
+\begin{center}
+Asymptote (positive slope): \rule{2in}{0.4pt}\\[0.15in]
+Asymptote (negative slope): \rule{2in}{0.4pt}
+\end{center}
 \vspace{0.5in}
 
 \end{enumerate}

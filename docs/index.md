@@ -18,4 +18,4 @@ Course notes, preview activities, exercises, and practice assessments.
 
 ## Practice Assessments
 
-* <a href="assessment-01-through-06.pdf" target="_blank" rel="noopener">Sections 01–06 Practice Assessment (PDF)</a>
+* <a href="assessment-01-through-06-practice.pdf" target="_blank" rel="noopener">Sections 01–06 Practice Assessment (PDF)</a>
