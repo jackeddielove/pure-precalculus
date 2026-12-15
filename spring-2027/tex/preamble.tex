@@ -1,0 +1,126 @@
+\usepackage{graphicx}
+\usepackage{amsmath, amsthm, amssymb}
+\usepackage{mathtools}
+\usepackage{enumitem}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18} % Ensures backward compatibility
+\usepackage{mdframed}
+\usepackage{float}
+\usepackage{xcolor}
+\usepackage{tcolorbox}
+\usepackage{xurl}
+\usepackage{colortbl}
+\usepackage{hyperref} % Load this last in your preamble
+\hypersetup{
+    colorlinks=true,
+    urlcolor=blue!70!black,
+    linkcolor=purple!70!black
+}
+\usepackage[capitalise, noabbrev, nameinlink]{cleveref}
+
+% Callout accent colors
+\definecolor{definitionColor}{HTML}{2563EB}
+\definecolor{theoremColor}{HTML}{059669}
+\definecolor{exampleColor}{HTML}{F97316}
+\definecolor{workedExampleColor}{HTML}{DB2777}
+\definecolor{activityColor}{HTML}{7C3AED}
+\definecolor{cautionColor}{HTML}{D97706}
+
+\theoremstyle{definition}
+\newcounter{definition}
+\renewcommand{\thedefinition}{\arabic{definition}}
+\newenvironment{definition}{%
+    \refstepcounter{definition}%
+    \begin{tcolorbox}[
+        colback=white,
+        colframe=definitionColor,
+        boxrule=0pt,
+        leftrule=6pt,
+        rightrule=0pt,
+        toprule=0pt,
+        bottomrule=0pt,
+        arc=2pt,
+        left=8pt, right=8pt, top=6pt, bottom=6pt,
+        before skip=10pt, after skip=10pt
+    ]%
+    \textbf{Definition~\thedefinition}\par\smallskip\ignorespaces
+}{%
+    \end{tcolorbox}%
+}
+\crefname{definition}{Definition}{Definitions}
+\Crefname{definition}{Definition}{Definitions}
+\newcounter{example}
+\renewcommand{\theexample}{\arabic{example}}
+\newenvironment{example}[1][]{%
+    \refstepcounter{example}%
+    \begin{tcolorbox}[
+        colback=white,
+        colframe=exampleColor,
+        boxrule=0pt,
+        leftrule=6pt,
+        rightrule=0pt,
+        toprule=0pt,
+        bottomrule=0pt,
+        arc=2pt,
+        left=8pt, right=8pt, top=6pt, bottom=6pt,
+        before skip=10pt, after skip=10pt
+    ]%
+    \textbf{Example~\theexample\if\relax\detokenize{#1}\relax\else\space(#1)\fi}%
+    \par\smallskip\ignorespaces
+}{%
+    \end{tcolorbox}%
+}
+\crefname{example}{Example}{Examples}
+\Crefname{example}{Example}{Examples}
+\newtheorem{activity}{Activity}
+\renewcommand{\theactivity}{\Alph{activity}}
+
+\newcommand{\doenetlink}[2]{%
+    \begin{tcolorbox}[
+        colback=gray!6,
+        colframe=blue!60!black,
+        boxrule=0pt,
+        leftrule=3pt,
+        arc=2pt,
+        left=8pt, right=8pt, top=6pt, bottom=6pt,
+        before skip=10pt, after skip=10pt
+    ]
+    \textbf{\href{#2}{#1}} \\
+    {\small\ttfamily \url{#2}}
+    \end{tcolorbox}%
+}
+\newmdenv[
+    backgroundcolor=gray!15,
+    linecolor=black,
+    linewidth=1pt,
+    innertopmargin=10pt,
+    innerbottommargin=10pt,
+    userdefinedwidth=0.8\textwidth,
+    align=center,
+    nobreak=true,
+    settings={\refstepcounter{calloutbox}},
+    frametitle={\textbf{Box \thecalloutbox}}
+]{calloutframe}
+\newcounter{calloutbox}
+\renewcommand{\thecalloutbox}{\arabic{calloutbox}}
+\crefname{calloutbox}{Box}{Boxes}
+\Crefname{calloutbox}{Box}{Boxes}
+\newenvironment{calloutbox}[1]{%
+    \begin{calloutframe}\textbf{#1}\space\ignorespaces
+}{%
+    \end{calloutframe}%
+}
+
+% Augmented matrix with a continuous light-gray vertical bar
+% Usage: \begin{augmatrix}{ccc} ... \end{augmatrix} (specify coefficient columns only)
+\newenvironment{augmatrix}[1]{%
+  \left[\begin{array}{@{}#1!{\color{gray!75}\vrule}r@{}}%
+}{%
+  \end{array}\right]%
+}
+
+\newenvironment{rowops}{%
+  \;\begin{array}{@{}l@{}}%
+}{%
+  \end{array}%
+}

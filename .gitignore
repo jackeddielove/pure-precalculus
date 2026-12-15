@@ -9,6 +9,7 @@ build/
 *.toc
 *.pdf
 !docs/*.pdf
+!docs/spring-2027/*.pdf
 
 # macOS system files
 .DS_Store

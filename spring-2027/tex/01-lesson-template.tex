@@ -1,0 +1,37 @@
+\documentclass{article}
+
+\input{preamble}
+
+\title{01. Sets and their Cartesian Products}
+\author{}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction to Sets}\label{sec:introduction-to-sets}
+
+In some sense, sets are the most fundamental mathematical objects. Even numbers themselves can be defined in terms of sets. We will not go to that length in this class, but we will begin with a definition of a set and use it to build some of the basic machinery we will be working with.
+
+\begin{definition}
+    A \textbf{set} is a collection of objects.
+\end{definition}
+
+There are different ways to denote a set. If the set contains only a few objects, we may simply list them between curly braces, as in \cref{ex:counting-numbers-5-to-10}. If the set contains many objects, but only listing a few gets the idea across, we may suggest the pattern with ellipses, as in \cref{ex:counting-numbers-1-to-100}. We may also use a set-builder notation to describe a set, as in \cref{ex:counting-numbers-1-to-100-set-builder}.
+
+\begin{example}\label{ex:counting-numbers-5-to-10}
+    The collection of counting numbers from \(5\) to \(10\) is a set. It may be denoted as \(\{5, 6, 7, 8, 9, 10\}\).
+\end{example}
+
+\begin{example}\label{ex:counting-numbers-1-to-100}
+    The collection of counting numbers from \(1\) to \(100\) is a set. It may be denoted as \(\{1, 2, 3, \ldots, 100\}\).
+\end{example}
+
+\begin{example}\label{ex:counting-numbers-1-to-100-set-builder}
+    The collection of counting numbers from \(1\) to \(100\) is a set. It may be denoted as \(\{n \mid n \in \mathbb{N} \text{ and } 1 \le n \le 100 \}\).
+\end{example}
+
+Don't worry too much about the set-builder notation in \cref{ex:counting-numbers-1-to-100-set-builder}. Just know that it translates as ``The set of all \(n\) such that \(n\) is a natural number and \(n\) is between \(1\) and \(100\)'' (the vertical bar \(|\) means ``such that'', the symbol \(\in\) means ``is an element of'', and the symbol \(\mathbb{N}\) means ``the set of natural numbers'').
+
+\end{document}
