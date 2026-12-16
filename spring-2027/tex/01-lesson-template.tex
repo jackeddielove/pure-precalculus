@@ -41,7 +41,7 @@ read as ``\(A\) is the set of all \(E\) such that \(P\)'', where \(E\) is an exp
     \end{enumerate}
 \end{example}
 
-While sets are among the most fundamental mathematical objects, functions between sets are among the most fundamental ways to relate them. In order to define what a function is, we first introduce the cartesian product of two sets.
+A common theme in mathematics is the combining of two or more mathematical objects to create new mathematical objects. One of the most basic examples is the cartesian product of sets.
 
 \begin{definition}\label{def:cartesian-product}
     Let \(A\) and \(B\) be sets. The \textbf{cartesian product} of \(A\) and \(B\), denoted \(A \times B\), is the set of all ordered pairs \((a, b)\) such that \(a \in A\) and \(b \in B\). That is,
@@ -59,7 +59,9 @@ While sets are among the most fundamental mathematical objects, functions betwee
     \end{enumerate}
 \end{example}
 
-Note that the cartesian product of two sets pairs each element of the first set with every element of the second set. We are often concerned with only certain pairings. For example, the line \(y=2x\) defines a pairing where the second element is always two times the first. This brings us to the notion of a relation.
+\section{Relations and Functions}\label{sec:relations-and-functions}
+
+While sets are useful on their own, they also let us describe relationships between their elements. The cartesian product of two sets contains every possible ordered pair formed from them, in a sense relating each element of one set to every element of the other. Often, we are interested in only some of those pairings. For example, while the cartesian product \(\mathbb{R}\times\mathbb{R}\) contains all pairs of real numbers, the equation \(y=2x\) defines only certain pair, those in which the second number is two times the first. This brings us to the notion of a relation.
 
 \begin{definition}\label{def:relation}
     Let \(A\) and \(B\) be sets. A \textbf{relation} from \(A\) to \(B\) is a subset of the cartesian product \(A \times B\). That is, a relation from \(A\) to \(B\) is a set of ordered pairs \((a, b)\) such that \(a \in A\) and \(b \in B\).
@@ -71,10 +73,29 @@ Note that the cartesian product of two sets pairs each element of the first set 
         \item Let \(A = \{1, 2, 3\}\) and \(B = \{x, y\}\). Then
         \[R = \{(1, x), (2, y)\}\]
         is a relation from \(A\) to \(B\). Two more relations from \(A\) to \(B\) are
-        \[S = \{(1, x), (1, y), (3, x)\} \quad\text{and}\quad T = \{(1, y), (2, x), (3, y)\}.\]
-        \item The line \(y=2x\) defines a relation from \(\mathbb{R}\) to \(\mathbb{R}\):
-        \[R = \{(x, y) \mid y=2x\}.\]
+        \[S = \{(1, x), (1, y), (3, x)\} \quad\text{and}\quad T = \{(1, y), (2, x), (2, y)\}.\]
+        \item The equation \(x^2 + y^2 = 1\) defines a relation from \(\mathbb{R}\) to \(\mathbb{R}\):
+        \[R = \{(x, y) \mid x^2 + y^2 = 1\}.\]
     \end{enumerate}
 \end{example}
+
+Most of the relations we will study this semester are of a certain type, called functions. While relations place no limitations on how the elements of two sets get paired up, functions introduce important restrictions.
+
+\begin{definition}\label{def:function}
+    Let \(A\) and \(B\) be sets. A \textbf{function} from \(A\) to \(B\) is a relation \(f\) from \(A\) to \(B\) such that for every \(a \in A\), there exists a unique \(b \in B\) such that \((a, b) \in f\). We write \(f: A \to B\) to denote that \(f\) is a function from \(A\) to \(B\). Moreover, we write \(f(a) = b\), pronounced "f of a equals b", to denote that \((a, b) \in f\).
+\end{definition}
+
+\begin{example}\label{ex:function-examples}
+    Here are some examples of functions.
+    \begin{enumerate}[label=(\alph*)]
+        \item Let \(A = \{1, 2, 3\}\) and \(B = \{x, y\}\). Then
+        \[f = \{(1, x), (2, y), (3, x)\}\]
+        is a function from \(A\) to \(B\). We have \(f(1) = x\), \(f(2) = y\), and \(f(3) = x\).
+        \item The equation \(y = 2x + 1\) defines a function from \(\mathbb{R}\) to \(\mathbb{R}\):
+        \[f = \{(x, y) \mid y = 2x + 1\}.\]
+        Since, for example, \((3, 7) \in f\), we write \(f(3) = 7\) and say "f of 3 equals 7".
+    \end{enumerate}
+\end{example}
+
 
 \end{document}
