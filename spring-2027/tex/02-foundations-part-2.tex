@@ -1,0 +1,54 @@
+\documentclass{article}
+
+\input{preamble}
+
+\title{02. Foundations Part 2}
+\author{}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\section{The Field of Real Numbers}\label{sec:field-of-real-numbers}
+All of the algebra we will do in this class is based on a few simple axioms. The goal of this section is to lay out the foundations of algebra so there is never any guesswork when it comes to manipulating algebraic expressions or solving algebraic equations. We must first introduce the notion of a binary operation, because that is what addition and multiplication are.
+
+\begin{definition}\label{def:binary-operation}
+    Let \(A\) be a set. A \textbf{binary operation} on \(A\) is a function \(*: A \times A \to A\). That is, a binary operation takes two elements of \(A\) and produces another element of \(A\).
+\end{definition}
+
+\begin{definition}\label{def:field-of-real-numbers}
+    The \textbf{field of real numbers} is the set \(\mathbb{R}\) together with two binary operations, addition \(+\) and multiplication \(\cdot\), that satisfy the following axioms:
+    \begin{enumerate}[label=(\roman*)]
+        \item (Closure) For all \(a, b \in \mathbb{R}\), \(a + b \in \mathbb{R}\) and \(a \cdot b \in \mathbb{R}\).
+        \item (Associativity) For all \(a, b, c \in \mathbb{R}\), \(a + (b + c) = (a + b) + c\) and \(a \cdot (b \cdot c) = (a \cdot b) \cdot c\).
+        \item (Commutativity) For all \(a, b \in \mathbb{R}\), \(a + b = b + a\) and \(a \cdot b = b \cdot a\).
+        \item (Identity elements) There exist elements \(0, 1 \in \mathbb{R}\) such that for all \(a \in \mathbb{R}\), \(a + 0 = a\) and \(a \cdot 1 = a\).
+        \item (Additive inverses) For every \(a \in \mathbb{R}\), there exists an element \(-a \in \mathbb{R}\) such that \(a + (-a) = 0\).
+        \item (Multiplicative inverses) For every \(a \in \mathbb{R}\setminus\{0\}\), there exists an element \(\frac{1}{a} \in \mathbb{R}\) such that \(a \cdot \frac{1}{a} = 1\).
+        \item (Distributivity) For all \(a, b, c \in \mathbb{R}\), \(a \cdot (b + c) = a \cdot b + a \cdot c\).
+    \end{enumerate}
+\end{definition}
+
+Notice that subtraction and division are not defined above. This is because they can be defined in terms of addition and multiplication.
+
+\begin{definition}\label{def:subtraction-and-division}
+Let \(a\), \(b\) be real numbers. The difference of \(a\) and \(b\) is
+\[a - b = a + (-b)\]
+and the quotient of \(a\) and \(b\) is
+\[\frac{a}{b} = a \cdot \frac{1}{b}.\]
+\end{definition}
+
+\begin{properties}\label{prop:additive-inverse}
+    Let \(a\) and \(b\) be real numbers. By definition, we have \(a + (-a) = 0\) and \(a - b = a + (-b)\). From these definitions, several properties follow.
+    \begin{itemize}
+        \item \(-(-a) = a\)
+        \item \(-(a + b) = -a + (-b)\)
+        \item \(-(ab) = (-a)(b) = a(-b)\)
+        \item \((-a)(-b) = ab\)
+        \item \(\displaystyle{-\frac{a}{b} = \frac{-a}{b} = \frac{a}{-b}}\)
+        \item \(\displaystyle{\frac{-a}{-b} = \frac{a}{b}}\)
+    \end{itemize}
+\end{properties}
+
+\end{document}

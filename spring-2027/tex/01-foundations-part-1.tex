@@ -1,0 +1,129 @@
+\documentclass{article}
+
+\input{preamble}
+
+\title{01. Foundations Part 1}
+\author{}
+\date{}
+
+\begin{document}
+
+\maketitle
+
+\section{Introduction}\label{sec:introduction}
+Much of the trouble students face in a mathematics class stems from not having a reliable foundation. In Foundations Part 1 and Part 2, the goal is to develop such a foundation. One of the main purposes of this course is to familiarize students with a variety of mathematical objects called functions, many of which rely on algebraic operations, so we need to know exactly what a function is and exactly how algebraic operations are defined. In order to do this, we begin by introducing sets.
+
+\section{Sets and Cartesian Products}\label{sec:sets-and-cartesian-products}
+
+Sets are among the most fundamental mathematical objects. Here is a simple definition and some notation.
+
+\begin{definition}\label{def:set}
+    A \textbf{set} is a collection of objects. The objects in a set are called \textbf{elements}. If \(A\) is a set and \(a\) is an element of \(A\), we write \(a \in A\).
+\end{definition}
+
+There are different ways to write down a set. If the number of elements is small enough, we may just list them inside a pair of curly braces as in \cref{ex:set-examples} (a). If the number of elements is large but they can be suggested by listing only a few, we use ellipses to stand in for the rest as in \cref{ex:set-examples} (b). If the elements are defined by a particular property, we can use set-builder notation as in \cref{ex:set-examples} (c). In set-builder notation, we define a set as
+\[A = \{E \mid P\},\]
+read as ``\(A\) is the set of all \(E\) such that \(P\)'', where \(E\) is an expression involving mathematical objects, and \(P\) is a statement about those objects. Some sets appear often enough in mathematics that they have been assigned their own names and notation, like those in \cref{ex:set-examples} (d).
+
+\begin{example}\label{ex:set-examples}
+    Here are some examples of sets.
+    \begin{enumerate}[label=(\alph*)]
+        \item The set of coffee shops I visited this week is
+        \[\{\text{La Lucha}, \text{Noe Cafe}, \text{Linea}, \text{Ritual}, \text{Tartine}\}.\]
+        \item The set of counting numbers from 20 to 50 is
+        \[\{20, 21, 22, \ldots, 50\}.\]
+        \item The set of even integers is
+        \[\{2n \mid n \text{ is an integer.}\}.\]
+        \item The set of counting numbers is
+        \[\mathbb{N}=\{1, 2, 3, \ldots\}.\]
+        The set of integers is
+        \[\mathbb{Z}=\{\ldots, -3, -2, -1, 0, 1, 2, 3, \ldots\}.\]
+        The set of rational numbers is
+        \[\mathbb{Q}=\left\{\frac{p}{q} \mid p, q \in \mathbb{Z}, q \neq 0\right\}.\]
+        The set of real numbers is denoted \(\mathbb{R}\). The precise definition of a real number is beyond the scope of this class, but you may think of \(\mathbb{R}\) intuitively as the set of points on the number line, or as the set of all decimal expressions.
+    \end{enumerate}
+\end{example}
+
+Now that we have sets defined, the next step toward developing functions and algebra is to introduce cartesian products of sets.
+
+\begin{definition}\label{def:cartesian-product}
+    Let \(A\) and \(B\) be sets. The \textbf{cartesian product} of \(A\) and \(B\), denoted \(A \times B\), is the set of all \textbf{ordered pairs} \((a, b)\) such that \(a \in A\) and \(b \in B\). That is,
+    \[A \times B = \{(a, b) \mid a \in A, b \in B\}.\]
+\end{definition}
+
+\begin{example}\label{ex:cartesian-product-examples}
+    Here are some examples of cartesian products.
+    \begin{enumerate}[label=(\alph*)]
+        \item Let \(A = \{1, 2\}\) and \(B = \{x, y, z\}\). Then
+        \[A \times B = \{(1, x), (1, y), (1, z), (2, x), (2, y), (2, z)\}.\]
+        \item The familiar coordinate plane is the cartesian product \(\mathbb{R} \times \mathbb{R}\), often written \(\mathbb{R}^2\):
+        \[\mathbb{R}^2 = \{ (x, y) \mid x, y \in \mathbb{R}\}.\]
+        The elements \((x, y)\) are the points in the coordinate plane. Here is a picture of \(\mathbb{R}^2\) and one of its elements.
+        \[
+        \begin{tikzpicture}
+            \begin{axis}[
+                width=7cm,
+                height=5cm,
+                xmin=-10, xmax=10,
+                ymin=-6, ymax=6,
+                axis lines=middle,
+                axis line style={<->},
+                xtick=\empty,
+                ytick=\empty,
+                axis equal image
+            ]
+                \addplot[only marks, mark=*] coordinates {(5, 3)};
+                \node[anchor=south west, xshift=2pt, yshift=2pt] at (axis cs:5,3) {$(5,3)$};
+                \node at (axis cs:9.4,0.6) {$\mathbb{R}$};
+                \node at (axis cs:0.6,5.4) {$\mathbb{R}$};
+            \end{axis}
+        \end{tikzpicture}
+        \]
+    \end{enumerate}
+\end{example}
+
+\section{Relations and Functions}\label{sec:relations-and-functions}
+
+With the cartesian product of two sets defined, we have the necessary machinery to define functions. We begin with more general objects called relations, of which functions are a special class.
+
+\begin{definition}\label{def:relation}
+    Let \(A\) and \(B\) be sets. A \textbf{relation} from \(A\) to \(B\) is a subset of the cartesian product \(A \times B\). That is, a relation from \(A\) to \(B\) is a set of ordered pairs \((a, b)\) such that \(a \in A\) and \(b \in B\).
+\end{definition}
+
+\begin{example}\label{ex:relation-examples}
+    Here are some examples of relations.
+    \begin{enumerate}[label=(\alph*)]
+        \item Let \(A = \{1, 2, 3\}\) and \(B = \{x, y\}\). Then
+        \[R = \{(1, x), (2, y)\}\]
+        is a relation from \(A\) to \(B\). Two more relations from \(A\) to \(B\) are
+        \[S = \{(1, x), (1, y), (3, x)\} \quad\text{and}\quad T = \{(1, y), (2, x), (2, y)\}.\]
+        \item The equation \(x^2 + y^2 = 1\) defines a relation from \(\mathbb{R}\) to \(\mathbb{R}\):
+        \[R = \{(x, y) \mid x^2 + y^2 = 1\}.\]
+    \end{enumerate}
+\end{example}
+
+While relations place no limitations on how the elements of two sets get paired up, functions introduce important restrictions.
+
+\begin{definition}\label{def:function}
+    Let \(A\) and \(B\) be sets. A \textbf{function} from \(A\) to \(B\) is a relation \(f\) from \(A\) to \(B\) such that for every \(a \in A\), there exists a unique \(b \in B\) such that \((a, b) \in f\). We write \(f: A \to B\) to denote that \(f\) is a function from \(A\) to \(B\). If the pair \((a, b)\) is an element of the function \(f\), we write \(f(a)=b\), pronounced ``f of a equals b''.
+\end{definition}
+
+\begin{example}\label{ex:function-examples}
+    Here are two examples of functions, followed by two nonexamples.
+    \begin{enumerate}[label=(\alph*)]
+        \item Let \(A = \{1, 2, 3\}\) and \(B = \{x, y\}\). Then
+        \[f = \{(1, x), (2, y), (3, x)\}\]
+        is a function from \(A\) to \(B\). We have \(f(1) = x\), \(f(2) = y\), and \(f(3) = x\).
+        \item The equation \(y = 2x + 1\) defines a function from \(\mathbb{R}\) to \(\mathbb{R}\):
+        \[f = \{(x, y) \mid y = 2x + 1\}.\]
+        Since, for example, \((3, 7) \in f\), we write \(f(3) = 7\) and say ``f of 3 equals 7''.
+        \item Let \(A = \{1, 2\}\) and \(B = \{x, y\}\). Then
+        \[R = \{(1, x), (1, y), (2, x)\}\]
+        is not a function from \(A\) to \(B\), because the input \(1\) is paired with two different outputs, \(x\) and \(y\). This violates the uniqueness requirement.
+        \item For \(A = \{1, 2\}\) and \(B = \{x, y\}\), the relation
+        \[S = \{(1, x)\}\]
+        is not a function from \(A\) to \(B\), because the input \(2 \in A\) is not paired with any output. This violates the requirement that the function be defined on all of \(A\).
+    \end{enumerate}
+\end{example}
+
+\end{document}
