@@ -2,7 +2,7 @@
 
 \input{preamble}
 
-\title{01. Sets and their Cartesian Products}
+\title{01. Foundations}
 \author{}
 \date{}
 
@@ -10,11 +10,11 @@
 
 \maketitle
 
-\section{Introduction to Sets}\label{sec:introduction-to-sets}
+\section{Sets and Cartesian Products}\label{sec:sets-and-cartesian-products}
 
-Through a certain lens, sets are the most fundamental mathematical objects. In order to put our work this semester on a solid foundation, we begin by defining what a set is.
+Sets are among the most fundamental mathematical objects. In order to put our work this semester on a solid foundation, we begin by defining what a set is.
 
-\begin{definition}
+\begin{definition}\label{def:set}
     A \textbf{set} is a collection of objects. The objects in a set are called \textbf{elements}. If \(A\) is a set and \(a\) is an element of \(A\), we write \(a \in A\).
 \end{definition}
 
@@ -41,6 +41,40 @@ read as ``\(A\) is the set of all \(E\) such that \(P\)'', where \(E\) is an exp
     \end{enumerate}
 \end{example}
 
+While sets are among the most fundamental mathematical objects, functions between sets are among the most fundamental ways to relate them. In order to define what a function is, we first introduce the cartesian product of two sets.
 
+\begin{definition}\label{def:cartesian-product}
+    Let \(A\) and \(B\) be sets. The \textbf{cartesian product} of \(A\) and \(B\), denoted \(A \times B\), is the set of all ordered pairs \((a, b)\) such that \(a \in A\) and \(b \in B\). That is,
+    \[A \times B = \{(a, b) \mid a \in A, b \in B\}.\]
+\end{definition}
+
+\begin{example}\label{ex:cartesian-product-examples}
+    Here are some examples of cartesian products.
+    \begin{enumerate}[label=(\alph*)]
+        \item Let \(A = \{1, 2\}\) and \(B = \{x, y, z\}\). Then
+        \[A \times B = \{(1, x), (1, y), (1, z), (2, x), (2, y), (2, z)\}.\]
+        \item The familiar coordinate plane is the cartesian product \(\mathbb{R} \times \mathbb{R}\), often written \(\mathbb{R}^2\):
+        \[\mathbb{R}^2 = \{ (x, y) \mid x, y \in \mathbb{R}\}.\]
+        The elements \((x, y)\) are the points in the coordinate plane.
+    \end{enumerate}
+\end{example}
+
+Note that the cartesian product of two sets pairs each element of the first set with every element of the second set. We are often concerned with only certain pairings. For example, the line \(y=2x\) defines a pairing where the second element is always two times the first. This brings us to the notion of a relation.
+
+\begin{definition}\label{def:relation}
+    Let \(A\) and \(B\) be sets. A \textbf{relation} from \(A\) to \(B\) is a subset of the cartesian product \(A \times B\). That is, a relation from \(A\) to \(B\) is a set of ordered pairs \((a, b)\) such that \(a \in A\) and \(b \in B\).
+\end{definition}
+
+\begin{example}\label{ex:relation-examples}
+    Here are some examples of relations.
+    \begin{enumerate}[label=(\alph*)]
+        \item Let \(A = \{1, 2, 3\}\) and \(B = \{x, y\}\). Then
+        \[R = \{(1, x), (2, y)\}\]
+        is a relation from \(A\) to \(B\). Two more relations from \(A\) to \(B\) are
+        \[S = \{(1, x), (1, y), (3, x)\} \quad\text{and}\quad T = \{(1, y), (2, x), (3, y)\}.\]
+        \item The line \(y=2x\) defines a relation from \(\mathbb{R}\) to \(\mathbb{R}\):
+        \[R = \{(x, y) \mid y=2x\}.\]
+    \end{enumerate}
+\end{example}
 
 \end{document}
