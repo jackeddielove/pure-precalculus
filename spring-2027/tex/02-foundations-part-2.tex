@@ -11,7 +11,7 @@
 \maketitle
 
 \section{The Field of Real Numbers}\label{sec:field-of-real-numbers}
-All of the algebra we will do in this class is based on a few simple axioms. The goal of this section is to lay out the foundations of algebra so there is never any guesswork when it comes to manipulating algebraic expressions or solving algebraic equations. We first introduce the notion of a binary operation.
+All of the algebra we do in this class is based on a few simple axioms which we state in \Cref{def:field-of-real-numbers}. That definition relies on the notion of a binary operation, so we begin by defining and giving examples of binary operations. After \Cref{def:field-of-real-numbers}, we end this section with the definitions of subtraction and division and some basic properties of equality. Then, in \Cref{sec:properties-of-real-numbers}, we use the material just developed to explore properties of algebra on the real numbers that we use throughout the course.
 
 \begin{definition}[Binary Operations]\label{def:binary-operation}
     Let \(A\) be a set. A \textbf{binary operation} on \(A\) is a function \(*: A \times A \to A\). That is, a binary operation takes two elements of \(A\) and produces another element of \(A\).
@@ -20,7 +20,7 @@ All of the algebra we will do in this class is based on a few simple axioms. The
 \begin{example}[Binary Operations]\label{ex:binary-operations}
     The following are examples of binary operations on a set \(A\):
     \begin{itemize}
-        \item Let \(A\) be any noneempty set and define \(*(a, b)=a\). Then \(*\) is a binary operation on \(\mathbb{N}\).
+        \item Let \(A\) be any noneempty set and define \(*(a, b)=a\). Then \(*\) is a binary operation on \(A\).
         \item Let \(A = \{a, b, c\}\). Define \(*: A \times A \to A\) by the following table:
         \[\begin{array}{c|ccc}
             * & a & b & c \\
@@ -29,6 +29,8 @@ All of the algebra we will do in this class is based on a few simple axioms. The
             b & b & c & a \\
             c & c & a & b \\
         \end{array}\]
+        For example, \(*(c, b) = a\) since \(a\) is the entry in row \(c\) and column \(b\).
+        \item The familiar addition \((+)\) and multiplication \((\cdot)\) operations on \(\mathbb{R}\) are binary operations. For example, \(+(3, 5) = 8\) and \(\cdot(3, 5) = 15\).
     \end{itemize}
 \end{example}
 
@@ -40,12 +42,22 @@ All of the algebra we will do in this class is based on a few simple axioms. The
         \item (Commutativity) For all \(a, b \in \mathbb{R}\), \(a + b = b + a\) and \(a \cdot b = b \cdot a\).
         \item (Identity elements) There exist elements \(0, 1 \in \mathbb{R}\) such that for all \(a \in \mathbb{R}\), \(a + 0 = a\) and \(a \cdot 1 = a\).
         \item (Additive inverses) For every \(a \in \mathbb{R}\), there exists an element \(-a \in \mathbb{R}\) such that \(a + (-a) = 0\).
-        \item (Multiplicative inverses) For every \(a \in \mathbb{R}\setminus\{0\}\), there exists an element \(\frac{1}{a} \in \mathbb{R}\) such that \(a \cdot \frac{1}{a} = 1\).
+        \item (Multiplicative inverses) For every nonzero \(a \in \mathbb{R}\), there exists an element \(\frac{1}{a} \in \mathbb{R}\) such that \(a \cdot \frac{1}{a} = 1\).
         \item (Distributivity) For all \(a, b, c \in \mathbb{R}\), \(a \cdot (b + c) = a \cdot b + a \cdot c\).
     \end{enumerate}
 \end{definition}
 
-In addition to the above axioms, we shall assume a few basic properties of equality, stated here.
+
+Notice that subtraction and division are not defined above. This is because they can be defined in terms of addition and multiplication.
+
+\begin{definition}[Subtraction and Division]\label{def:subtraction-and-division}
+Let \(a\), \(b\) be real numbers. The difference of \(a\) and \(b\), denoted \(a - b\), is defined as
+\[a - b = a + (-b).\]
+If \(b \neq 0\), the quotient of \(a\) and \(b\), denoted \(\frac{a}{b}\), is defined as
+\[\frac{a}{b} = a \cdot \frac{1}{b}.\]
+\end{definition}
+
+In addition to the above definitions, we assume a few basic properties of equality, stated here.
 
 \begin{property}[Properties of Equality]\label{prop:equality}
     Let \(a\), \(b\), and \(c\) be real numbers. Then
@@ -58,43 +70,42 @@ In addition to the above axioms, we shall assume a few basic properties of equal
     \end{itemize}
 \end{property}
 
-An immediate consequence of the axioms above is that any number times 0 is 0. We state this property now, along with its proof.
-
-\begin{property}[Multiplication by 0]\label{prop:multiplication-by-0}
-    Let \(a\) be a real number. Then \(a \cdot 0 = 0\).
-    \begin{proof}
-        By the additive identity axiom, we have \(0 + 0 = 0\). Observe:
-        \begin{align*}
-            0 + 0 = 0 &\implies (0 + 0) \cdot a = 0 \cdot a \tag{multiplication property}\\
-            &\implies a \cdot (0 + 0) = a \cdot 0 \tag{commutativity axiom}\\
-            &\implies a \cdot 0 + a \cdot 0 = a \cdot 0 \tag{distributivity axiom}\\
-            &\implies (a \cdot 0 + a \cdot 0) + (-(a \cdot 0)) = a \cdot 0 + (-(a \cdot 0)) \tag{addition property}\\
-            &\implies a \cdot 0 + (a \cdot 0 + (-(a \cdot 0)) ) = 0 \tag{additive inverse and associativity axioms}\\
-            &\implies a \cdot 0 + 0 = 0 \tag{additive inverse axiom}\\
-            &\implies a \cdot 0 = 0 \tag{additive identity axiom}
-        \end{align*}
-    \end{proof}
-\end{property}
-
-
-Notice that subtraction and division are not defined above. This is because they can be defined in terms of addition and multiplication.
-
-\begin{definition}[Subtraction and Division]\label{def:subtraction-and-division}
-Let \(a\), \(b\) be real numbers. The difference of \(a\) and \(b\) is
-\[a - b = a + (-b)\]
-and, if \(b \neq 0\), the quotient of \(a\) and \(b\) is
-\[\frac{a}{b} = a \cdot \frac{1}{b}.\]
-\end{definition}
-
-
+Having laid the necessary groundwork, we are ready to develop the many properties of algebra on real numbers that we use throughout the remainder of the course.
 
 \section{Properties of Real Numbers}\label{sec:properties-of-real-numbers}
 
 Before stating and proving many useful properties of the real numbers, we introduce some notation used in forming mathematical statements.
 
 \begin{definition}[Implies]\label{def:implies}
-    Let \(P\) and \(Q\) be statements. We say that \(P\) \textbf{implies} \(Q\), denoted \mbox{\(P \implies Q\)}, if whenever \(P\) is true, \(Q\) is also true.
+    Let \(P\) and \(Q\) be statements. We say that \(P\) \textbf{implies} \(Q\), denoted \mbox{\(P \implies Q\)}, if whenever \(P\) is true, \(Q\) is also true. If \(P \implies Q\) and \(Q \implies P\), we write \(P \iff Q\) and say ``\(P\) if and only if \(Q\)''.
 \end{definition}
+
+\begin{example}[Implies]\label{ex:implies}
+    \begin{itemize}
+        \item Let \(P\) be the statement ``\(x + 2 = 5\)'' and let \(Q\) be the statement ``\(x = 3\)''. Then \(P \implies Q\) since if \(x + 2 = 5\), then \(x = 3\). Also, if \(x = 3\), then \(x + 2 = 5\), so \(Q \implies P\). Thus, \(x + 2 = 5 \iff x = 3\), read ``\(x + 2 = 5\) if and only if \(x = 2\)''.
+        \item Let \(P\) be the statement \(x = 2\) and let \(Q\) be the statment \(x^2 = 4\). Then \(P \implies Q\) since if \(x = 2\), then \(x^2 = 4\). It is not the case, however, that \(Q \implies P\), because it is possible for \(x^2\) to equal \(4\) but for \(x\) not to equal \(2\) (it could be \(-2\)).
+    \end{itemize}
+    When we have \(P \iff Q\), \(P\) and \(Q\) are essentially saying the same thing. There is no information in either statement that is not also contained in the other.
+\end{example}
+
+The first property of real numbers we prove is the property that any number multiplied by zero is zero. It may seem silly to prove something we all know to be true, but we do this to demonstrate reliance on the axioms of algebra stated in \Cref{def:field-of-real-numbers}. Whenever we get stuck on a mathematics problem, we can always go back to the foundational definitions and axioms to gain our footing.
+
+\begin{property}[Multiplication by Zero]\label{prop:multiplication-by-zero}
+    Let \(a \in \mathbb{R}\). Then \(a \cdot 0 = 0\).
+    \begin{proof}
+        By the additive identity axiom, we have \(0 + 0 = 0\), so
+        \[a \cdot 0 = a(0 + 0).\]
+        Thus by the distributivity axiom, we have
+        \[a \cdot 0 = a \cdot 0 + a \cdot 0.\]
+        By the additive inverse axiom, \(a \cdot 0\) has an additive inverse \(-(a \cdot 0)\) with the property that \(a \cdot 0 + (-(a \cdot 0)) = 0\). By the addition property of equality we have
+        \[a \cdot 0 + (-(a \cdot 0))= (a \cdot 0 + a \cdot 0) + (-(a \cdot 0)).\] Applying the additive inverse axiom on the lefthand side of the equation, and the associativity axiom on the right, we have
+        \[0 = a \cdot 0 + (a \cdot 0 + (-(a \cdot 0))).\]
+        Applying the additive inverse axiom again we have
+        \[0 = a \cdot 0 + 0,\]
+        so finally, applying the additive identity axiom, we have our desired result:
+        \[0 = a \cdot 0.\]
+    \end{proof}
+\end{property}
 
 \begin{property}[Properties of Additive Inverses]\label{prop:additive-inverse}
     Let \(a\) and \(b\) be real numbers. By definition, we have \(a + (-a) = 0\) and \(a - b = a + (-b)\). From these definitions, several properties follow.
@@ -121,8 +132,9 @@ Before stating and proving many useful properties of the real numbers, we introd
     \begin{align*}
         ab + (-a)(b) &= a(b + (-b)) \tag{distributivity axiom}\\
         &= a \cdot 0 \tag{additive inverse axiom}\\
-        &= a. \tag{additive identity axiom}
+        &= 0. \tag{additive identity axiom}
     \end{align*}
+
     \end{proof}
    \end{itemize}
 \end{workedexample}
