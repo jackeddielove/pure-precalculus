@@ -11,11 +11,26 @@
 \maketitle
 
 \section{The Field of Real Numbers}\label{sec:field-of-real-numbers}
-All of the algebra we will do in this class is based on a few simple axioms. The goal of this section is to lay out the foundations of algebra so there is never any guesswork when it comes to manipulating algebraic expressions or solving algebraic equations. We must first introduce the notion of a binary operation, because that is what addition and multiplication are.
+All of the algebra we will do in this class is based on a few simple axioms. The goal of this section is to lay out the foundations of algebra so there is never any guesswork when it comes to manipulating algebraic expressions or solving algebraic equations. We first introduce the notion of a binary operation.
 
 \begin{definition}[Binary Operations]\label{def:binary-operation}
     Let \(A\) be a set. A \textbf{binary operation} on \(A\) is a function \(*: A \times A \to A\). That is, a binary operation takes two elements of \(A\) and produces another element of \(A\).
 \end{definition}
+
+\begin{example}[Binary Operations]\label{ex:binary-operations}
+    The following are examples of binary operations on a set \(A\):
+    \begin{itemize}
+        \item Let \(A\) be any noneempty set and define \(*(a, b)=a\). Then \(*\) is a binary operation on \(\mathbb{N}\).
+        \item Let \(A = \{a, b, c\}\). Define \(*: A \times A \to A\) by the following table:
+        \[\begin{array}{c|ccc}
+            * & a & b & c \\
+            \hline
+            a & a & b & c \\
+            b & b & c & a \\
+            c & c & a & b \\
+        \end{array}\]
+    \end{itemize}
+\end{example}
 
 \begin{definition}[The Field of Real Numbers]\label{def:field-of-real-numbers}
     The \textbf{field of real numbers} is the set \(\mathbb{R}\) together with two binary operations, addition \(+\) and multiplication \(\cdot\), that satisfy the following axioms:
