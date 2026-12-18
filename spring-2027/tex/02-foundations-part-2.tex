@@ -50,7 +50,7 @@ Notice that subtraction and division are not defined above. This is because they
 \begin{definition}[Subtraction and Division]\label{def:subtraction-and-division}
 Let \(a\), \(b\) be real numbers. The difference of \(a\) and \(b\) is
 \[a - b = a + (-b)\]
-and the quotient of \(a\) and \(b\) is
+and, if \(b \neq 0\), the quotient of \(a\) and \(b\) is
 \[\frac{a}{b} = a \cdot \frac{1}{b}.\]
 \end{definition}
 
@@ -82,10 +82,30 @@ Before stating and proving many useful properties of the real numbers, we introd
         \item \(-(a + b) = -a + (-b)\)
         \item \(-(ab) = (-a)(b) = a(-b)\)
         \item \((-a)(-b) = ab\)
-        \item \(\displaystyle{-\frac{a}{b} = \frac{-a}{b} = \frac{a}{-b}}\)
-        \item \(\displaystyle{\frac{-a}{-b} = \frac{a}{b}}\)
+        \item \(\displaystyle{-\frac{a}{b} = \frac{-a}{b} = \frac{a}{-b}}, \quad b \neq 0\)
+        \item \(\displaystyle{\frac{-a}{-b} = \frac{a}{b}}, \quad b \neq 0\)
     \end{itemize}
 \end{properties}
+
+\begin{workedexample}[Properties of Additive Inverses]\label{ex:additive-inverse}
+   In this worked example, we prove some of the properties in \Cref{prop:additive-inverse}. Let \(a\) and \(b\) be real numbers.
+   \begin{itemize}
+    \item \(-(-a) = a\)
+    
+    \begin{proof}
+    Let \(x = -(-a)\). We aim to show that \(x = a\). Observe:
+    \begin{align*}
+    x = -(-a) &\implies -a + x = 0 \tag{additive inverse axiom}\\
+    &\implies x + (-a) = 0 \tag{commutativity axiom}\\
+    &\implies (x + (-a)) + a = 0 + a \tag{addition property of equality}\\
+    &\implies x + (-a + a) = a \tag{associativity and additive identity axioms}\\
+    &\implies x + (a + (-a)) = a \tag{commutativity axiom}\\
+    &\implies x + 0 = a \tag{additive inverse axiom}\\
+    &\implies x = a. \tag{additive identity axiom}
+    \end{align*}
+    \end{proof}
+   \end{itemize}
+\end{workedexample}
 
 
 
