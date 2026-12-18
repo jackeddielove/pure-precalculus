@@ -17,7 +17,7 @@ Much of the trouble students face in a mathematics class stems from not having a
 
 Sets are among the most fundamental mathematical objects. Here is a simple definition and some notation.
 
-\begin{definition}\label{def:set}
+\begin{definition}[Sets]\label{def:set}
     A \textbf{set} is a collection of objects. The objects in a set are called \textbf{elements}. If \(A\) is a set and \(a\) is an element of \(A\), we write \(a \in A\).
 \end{definition}
 
@@ -25,7 +25,7 @@ There are different ways to write down a set. If the number of elements is small
 \[A = \{E \mid P\},\]
 read as ``\(A\) is the set of all \(E\) such that \(P\)'', where \(E\) is an expression involving mathematical objects, and \(P\) is a statement about those objects. Some sets appear often enough in mathematics that they have been assigned their own names and notation, like those in \cref{ex:set-examples} (d).
 
-\begin{example}\label{ex:set-examples}
+\begin{example}[Examples of Sets]\label{ex:set-examples}
     Here are some examples of sets.
     \begin{enumerate}[label=(\alph*)]
         \item The set of coffee shops I visited this week is
@@ -46,12 +46,12 @@ read as ``\(A\) is the set of all \(E\) such that \(P\)'', where \(E\) is an exp
 
 Now that we have sets defined, the next step toward developing functions and algebra is to introduce cartesian products of sets.
 
-\begin{definition}\label{def:cartesian-product}
+\begin{definition}[Cartesian Products]\label{def:cartesian-product}
     Let \(A\) and \(B\) be sets. The \textbf{cartesian product} of \(A\) and \(B\), denoted \(A \times B\), is the set of all \textbf{ordered pairs} \((a, b)\) such that \(a \in A\) and \(b \in B\). That is,
     \[A \times B = \{(a, b) \mid a \in A, b \in B\}.\]
 \end{definition}
 
-\begin{example}\label{ex:cartesian-product-examples}
+\begin{example}[Examples of Cartesian Products]\label{ex:cartesian-product-examples}
     Here are some examples of cartesian products.
     \begin{enumerate}[label=(\alph*)]
         \item Let \(A = \{1, 2\}\) and \(B = \{x, y, z\}\). Then
@@ -86,11 +86,11 @@ Now that we have sets defined, the next step toward developing functions and alg
 
 With the cartesian product of two sets defined, we have the necessary machinery to define functions. We begin with more general objects called relations, of which functions are a special class.
 
-\begin{definition}\label{def:relation}
+\begin{definition}[Relations]\label{def:relation}
     Let \(A\) and \(B\) be sets. A \textbf{relation} from \(A\) to \(B\) is a subset of the cartesian product \(A \times B\). That is, a relation from \(A\) to \(B\) is a set of ordered pairs \((a, b)\) such that \(a \in A\) and \(b \in B\).
 \end{definition}
 
-\begin{example}\label{ex:relation-examples}
+\begin{example}[Examples of Relations]\label{ex:relation-examples}
     Here are some examples of relations.
     \begin{enumerate}[label=(\alph*)]
         \item Let \(A = \{1, 2, 3\}\) and \(B = \{x, y\}\). Then
@@ -104,11 +104,11 @@ With the cartesian product of two sets defined, we have the necessary machinery 
 
 While relations place no limitations on how the elements of two sets get paired up, functions introduce important restrictions.
 
-\begin{definition}\label{def:function}
+\begin{definition}[Functions]\label{def:function}
     Let \(A\) and \(B\) be sets. A \textbf{function} from \(A\) to \(B\) is a relation \(f\) from \(A\) to \(B\) such that for every \(a \in A\), there exists a unique \(b \in B\) such that \((a, b) \in f\). We write \(f: A \to B\) to denote that \(f\) is a function from \(A\) to \(B\). If the pair \((a, b)\) is an element of the function \(f\), we write \(f(a)=b\), pronounced ``f of a equals b''.
 \end{definition}
 
-\begin{example}\label{ex:function-examples}
+\begin{example}[Functions and Nonexamples]\label{ex:function-examples}
     Here are two examples of functions, followed by two nonexamples.
     \begin{enumerate}[label=(\alph*)]
         \item Let \(A = \{1, 2, 3\}\) and \(B = \{x, y\}\). Then

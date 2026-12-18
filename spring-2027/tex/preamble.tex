@@ -31,11 +31,12 @@
 \theoremstyle{definition}
 \newcounter{definition}
 \renewcommand{\thedefinition}{\arabic{definition}}
-\newenvironment{definition}{%
+\newenvironment{definition}[1][]{%
     \refstepcounter{definition}%
     \begin{tcolorbox}[
         colback=white,
         colframe=definitionColor,
+        breakable,
         boxrule=0pt,
         leftrule=6pt,
         rightrule=0pt,
@@ -45,7 +46,8 @@
         left=8pt, right=8pt, top=6pt, bottom=6pt,
         before skip=10pt, after skip=10pt
     ]%
-    \textbf{Definition~\thedefinition}\par\smallskip\ignorespaces
+    \textbf{Definition~\thedefinition\if\relax\detokenize{#1}\relax\else\space(#1)\fi}%
+    \par\smallskip\ignorespaces
 }{%
     \end{tcolorbox}%
 }
@@ -99,6 +101,30 @@
 }
 \crefname{example}{Example}{Examples}
 \Crefname{example}{Example}{Examples}
+\newcounter{workedexample}
+\renewcommand{\theworkedexample}{\arabic{workedexample}}
+\newenvironment{workedexample}[1][]{%
+    \refstepcounter{workedexample}%
+    \begin{tcolorbox}[
+        colback=white,
+        colframe=workedExampleColor,
+        breakable,
+        boxrule=0pt,
+        leftrule=6pt,
+        rightrule=0pt,
+        toprule=0pt,
+        bottomrule=0pt,
+        arc=2pt,
+        left=8pt, right=8pt, top=6pt, bottom=6pt,
+        before skip=10pt, after skip=10pt
+    ]%
+    \textbf{Worked Example~\theworkedexample\if\relax\detokenize{#1}\relax\else\space(#1)\fi}%
+    \par\smallskip\ignorespaces
+}{%
+    \end{tcolorbox}%
+}
+\crefname{workedexample}{Worked Example}{Worked Examples}
+\Crefname{workedexample}{Worked Example}{Worked Examples}
 \newtheorem{activity}{Activity}
 \renewcommand{\theactivity}{\Alph{activity}}
 
