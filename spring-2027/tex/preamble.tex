@@ -53,10 +53,10 @@
 }
 \crefname{definition}{Definition}{Definitions}
 \Crefname{definition}{Definition}{Definitions}
-\newcounter{properties}
-\renewcommand{\theproperties}{\arabic{properties}}
-\newenvironment{properties}[1][]{%
-    \refstepcounter{properties}%
+\newcounter{property}
+\renewcommand{\theproperty}{\arabic{property}}
+\newenvironment{property}[1][]{%
+    \refstepcounter{property}%
     \begin{tcolorbox}[
         colback=white,
         colframe=propertiesColor,
@@ -70,13 +70,13 @@
         left=8pt, right=8pt, top=6pt, bottom=6pt,
         before skip=10pt, after skip=10pt
     ]%
-    \textbf{Properties~\theproperties\if\relax\detokenize{#1}\relax\else\space(#1)\fi}%
+    \textbf{Property~\theproperty\if\relax\detokenize{#1}\relax\else\space(#1)\fi}%
     \par\smallskip\ignorespaces
 }{%
     \end{tcolorbox}%
 }
-\crefname{properties}{Properties}{Properties}
-\Crefname{properties}{Properties}{Properties}
+\crefname{property}{Property}{Properties}
+\Crefname{property}{Property}{Properties}
 \newcounter{example}
 \renewcommand{\theexample}{\arabic{example}}
 \newenvironment{example}[1][]{%
