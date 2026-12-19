@@ -17,7 +17,7 @@ Much of the material in this class focuses on a family of mathematical objects c
 
 Sets are among the most fundamental mathematical objects. Here is a simple definition and some notation.
 
-\begin{definition}[Sets]\label{def:set}
+\begin{definition}[Set]\label{def:set}
     A \textbf{set} is a collection of objects. The objects in a set are called \textbf{elements}. If \(A\) is a set and \(a\) is an element of \(A\), we write \(a \in A\).
 \end{definition}
 
@@ -46,7 +46,7 @@ read as ``\(A\) is the set of all \(E\) such that \(P\)'', where \(E\) is an exp
 
 Now that we have sets defined, the next step toward developing functions and algebra is to introduce cartesian products of sets.
 
-\begin{definition}[Cartesian Products]\label{def:cartesian-product}
+\begin{definition}[Cartesian Product]\label{def:cartesian-product}
     Let \(A\) and \(B\) be sets. The \textbf{cartesian product} of \(A\) and \(B\), denoted \(A \times B\), is the set of all \textbf{ordered pairs} \((a, b)\) such that \(a \in A\) and \(b \in B\). That is,
     \[A \times B = \{(a, b) \mid a \in A, b \in B\}.\]
 \end{definition}
@@ -86,7 +86,7 @@ Now that we have sets defined, the next step toward developing functions and alg
 
 With the cartesian product of two sets defined, we have the necessary machinery to define functions. We begin with more general objects called relations, of which functions are a special class.
 
-\begin{definition}[Relations]\label{def:relation}
+\begin{definition}[Relation]\label{def:relation}
     Let \(A\) and \(B\) be sets. A \textbf{relation} from \(A\) to \(B\) is a subset of the cartesian product \(A \times B\). That is, a relation from \(A\) to \(B\) is a set of ordered pairs \((a, b)\) such that \(a \in A\) and \(b \in B\).
 \end{definition}
 
@@ -104,8 +104,8 @@ With the cartesian product of two sets defined, we have the necessary machinery 
 
 While relations place no limitations on how the elements of two sets get paired up, functions introduce important restrictions.
 
-\begin{definition}[Functions]\label{def:function}
-    Let \(A\) and \(B\) be sets. A \textbf{function} from \(A\) to \(B\) is a relation \(f\) from \(A\) to \(B\) such that for every \(a \in A\), there exists a unique \(b \in B\) such that \((a, b) \in f\). We write \(f: A \to B\) to denote that \(f\) is a function from \(A\) to \(B\). If the pair \((a, b)\) is an element of the function \(f\), we write \(f(a)=b\), pronounced ``f of a equals b''.
+\begin{definition}[Function]\label{def:function}
+    Let \(A\) and \(B\) be sets. A \textbf{function} from \(A\) to \(B\) is a relation \(f\) from \(A\) to \(B\) such that for every \(a \in A\), there exists a unique \(b \in B\) such that \((a, b) \in f\). We write \(f: A \to B\) to denote that \(f\) is a function from \(A\) to \(B\). The set \(A\) is called the \textbf{domain} of \(f\), and the set \(B\) is called the \textbf{codomain} of \(f\). If the pair \((a, b)\) is an element of the function \(f\), we write \(f(a)=b\), pronounced ``f of a equals b'', and we say that \(b\) is the \textbf{image} of \(a\) under \(f\). Given a subset \(X \subset A\), the \textbf{image} of \(X\) under \(f\) is the set of all \(b \in B\) such that \((a, b) \in f\) for some \(a \in X\). The \textbf{range} of \(f\) is the image of the entire domain \(A\).
 \end{definition}
 
 \begin{example}[Functions and Nonexamples]\label{ex:function-examples}
