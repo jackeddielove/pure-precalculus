@@ -112,7 +112,7 @@ The first property of real numbers we prove is the property that any number mult
     \begin{itemize}
         \item \(-(-a) = a\)
         \item \(-(a + b) = -a + (-b)\)
-        \item \(-(ab) = (-a)(b) = a(-b)\)
+        \item \(-(ab) = (-a)b = a(-b)\)
         \item \((-a)(-b) = ab\)
         \item \(\displaystyle{-\frac{a}{b} = \frac{-a}{b} = \frac{a}{-b}}, \quad b \neq 0\)
         \item \(\displaystyle{\frac{-a}{-b} = \frac{a}{b}}, \quad b \neq 0\)
@@ -126,15 +126,20 @@ The first property of real numbers we prove is the property that any number mult
     \begin{proof}
         By the additive inverse axiom we have \(a + (-a) = 0\), and thus by the commutativity axiom we have \(-a + a = 0\). Thus by the uniqueness of additive inverses, \(a\) is the additive inverse of \(-a\), so \(a = -(-a)\).
     \end{proof}
-    \item \(-(ab) = (-a)(b) = a(-b)\)
+    \item \(-(ab) = (-a)b = a(-b)\)
     \begin{proof}
-    We begin by proving \(-(ab) = (-a)(b)\). Since additive inverses are unique, it suffices to show \(ab + (-a)(b) = 0\). Observe:
+    We begin by proving \(-(ab) = (-a)b\). Since additive inverses are unique, it suffices to show \(ab + (-a)b = 0\). We show this here:
     \begin{align*}
-        ab + (-a)(b) &= a(b + (-b)) \tag{distributivity axiom}\\
-        &= a \cdot 0 \tag{additive inverse axiom}\\
-        &= 0. \tag{additive identity axiom}
+        ab + (-a)b &= (a + (-a))b \tag{distributivity and commutativity axioms}\\
+        &= 0 \cdot b \tag{additive inverse axiom}\\
+        &= 0. \tag{multiplication by zero property}
     \end{align*}
-
+    Having shown that \(-(ab) = (-a)b\), we now show that \(-(ab) = a(-b)\). Again, it suffices to show \(ab + a(-b) = 0\). 
+    \begin{align*}
+        ab + a(-b) &= a(b + (-b)) \tag{distributivity axiom}\\
+        &= a \cdot 0 \tag{additive inverse axiom}\\
+        &= 0. \tag{multiplication by zero property}
+    \end{align*}
     \end{proof}
    \end{itemize}
 \end{workedexample}
