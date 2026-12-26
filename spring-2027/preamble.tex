@@ -19,6 +19,29 @@
 }
 \usepackage[capitalise, noabbrev, nameinlink]{cleveref}
 
+\newcommand{\unitname}[1]{%
+    \ifcase#1\relax
+        \PackageError{dayheader}{Unknown unit number #1}{Use a unit number from 1 to 6.}%
+    \or Foundations%
+    \or Linear and Quadratic Functions%
+    \or Polynomial and Rational Functions%
+    \or Exponential, Logarithmic, and Piecewise Functions%
+    \or Linear Systems and Conic Sections%
+    \or Topics in Discrete Mathematics%
+    \else
+        \PackageError{dayheader}{Unknown unit number #1}{Use a unit number from 1 to 6.}%
+    \fi
+}
+
+\newcommand{\dayheader}[3]{%
+    \noindent{\small\textsc{Unit #1: \unitname{#1}}}\par
+    \vspace{6pt}
+    \noindent{\LARGE\bfseries Day #2: #3}\par
+    \vspace{4pt}
+    \hrule
+    \vspace{14pt}
+}
+
 % Callout accent colors
 \definecolor{definitionColor}{HTML}{2563EB}
 \definecolor{theoremColor}{HTML}{059669}
