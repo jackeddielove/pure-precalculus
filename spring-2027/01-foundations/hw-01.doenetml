@@ -65,6 +65,58 @@
   </part>
 
   <part>
+    <p>Let <m>A = \{a, b, c, d\}</m> and <m>B = \{1, 2, 3, 4, 5\}</m>. For each of the following functions <m>f : A \to B</m>, determine the stated sets or elements.</p>
+
+    <part>
+      <p><m>f = \{(a, 1), (b, 2), (c, 4), (d, 5)\}</m></p>
+      <part>
+        <p>The domain of <m>f</m></p>
+        <answer name="function1Domain" type="text">{a, b, c, d}</answer>
+      </part>
+      <part>
+        <p>The codomain of <m>f</m></p>
+        <answer name="function1Codomain" type="text">{1, 2, 3, 4, 5}</answer>
+      </part>
+      <part>
+        <p>The range of <m>f</m></p>
+        <answer name="function1Range" type="text">{1, 2, 4, 5}</answer>
+      </part>
+      <part>
+        <p><m>f(b)</m></p>
+        <answer name="function1AtB" type="text">2</answer>
+      </part>
+      <part>
+        <p>The image of <m>\{a, d\}</m></p>
+        <answer name="function1Image" type="text">{1, 5}</answer>
+      </part>
+    </part>
+
+    <part>
+      <p><m>f = \{(a, 1), (b, 1), (c, 1), (d, 1)\}</m></p>
+      <part>
+        <p>The domain of <m>f</m></p>
+        <answer name="function2Domain" type="text">{a, b, c, d}</answer>
+      </part>
+      <part>
+        <p>The codomain of <m>f</m></p>
+        <answer name="function2Codomain" type="text">{1, 2, 3, 4, 5}</answer>
+      </part>
+      <part>
+        <p>The range of <m>f</m></p>
+        <answer name="function2Range" type="text">{1}</answer>
+      </part>
+      <part>
+        <p><m>f(b)</m></p>
+        <answer name="function2AtB" type="text">1</answer>
+      </part>
+      <part>
+        <p>The image of <m>\{a, d\}</m></p>
+        <answer name="function2Image" type="text">{1}</answer>
+      </part>
+    </part>
+  </part>
+
+  <part>
     <p>Let <m>A = \{a,b\}</m> and <m>B = \{x,y\}</m>. The set <m>B^A</m> is the set of all functions <m>f:A \to B</m>. List the elements of <m>B^A</m> in braces, with each function written as a set of ordered pairs.</p>
     <answer name="functionSet" type="text">{{(a,x),(b,x)}, {(a,x),(b,y)}, {(a,y),(b,x)}, {(a,y),(b,y)}}</answer>
   </part>
