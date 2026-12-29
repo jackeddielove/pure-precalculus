@@ -104,7 +104,7 @@ While relations place no limitations on how the elements of two sets get paired 
 \end{definition}
 
 \begin{example}[Functions and Nonexamples]\label{ex:function-examples}
-    Here are two examples of functions, followed by two nonexamples.
+    Here are two examples of functions, two nonexamples, and a set of all functions from one set to another.
     \begin{enumerate}[label=(\alph*)]
         \item Let \(A = \{1, 2, 3\}\) and \(B = \{x, y\}\). Then
         \[f = \{(1, x), (2, y), (3, x)\}\]
@@ -118,6 +118,19 @@ While relations place no limitations on how the elements of two sets get paired 
         \item For \(A = \{1, 2\}\) and \(B = \{x, y\}\), the relation
         \[S = \{(1, x)\}\]
         is not a function from \(A\) to \(B\), because the input \(2 \in A\) is not paired with any output. This violates the requirement that the function be defined on all of \(A\).
+        \item     Let \(A = \{1, 2, 3\}\) and \(B = \{x, y\}\). The set of all functions from \(A\) to \(B\) is
+    \[
+    \begin{aligned}
+       \bigl\{ &\{(1, x), (2, x), (3, x)\}, \\
+        &\{(1, x), (2, x), (3, y)\}, \\
+        &\{(1, x), (2, y), (3, x)\}, \\
+        &\{(1, x), (2, y), (3, y)\}, \\
+        &\{(1, y), (2, x), (3, x)\}, \\
+        &\{(1, y), (2, x), (3, y)\}, \\
+        &\{(1, y), (2, y), (3, x)\}, \\
+        &\{(1, y), (2, y), (3, y)\} \bigr\}
+    \end{aligned}
+    \]
     \end{enumerate}
 \end{example}
 
