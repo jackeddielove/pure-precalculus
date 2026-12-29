@@ -19,7 +19,15 @@ Complete the PDF homework assignment, then enter your answers in Doenet. Materia
 5. Linear Systems and Conic Sections
 6. Topics in Discrete Mathematics
 
-<table>
+<style>
+#course-schedule tr,
+#course-schedule th,
+#course-schedule td {
+  background-color: #f6f8fa;
+}
+</style>
+
+<table id="course-schedule">
 <thead>
 <tr><th scope="col" style="border-right: 2px solid">Week</th><th scope="col">Unit</th><th scope="col">Day and Topic</th><th scope="col">Notes (PDF)</th><th scope="col">Preview Activity</th><th scope="col" style="border-left: 2px solid">Homework (PDF)</th><th scope="col">Enter Homework Answers</th></tr>
 </thead>
