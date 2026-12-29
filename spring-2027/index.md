@@ -1,4 +1,4 @@
-# Pure Precalculus — Spring 2027
+# Precalculus Algebra — Spring 2027
 
 Course notes, preview activities, and weekly homework.
 
