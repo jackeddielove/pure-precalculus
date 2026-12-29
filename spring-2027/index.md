@@ -8,7 +8,14 @@ Course notes, preview activities, and weekly homework.
 
 ## Weekly Course Materials
 
-Complete the PDF homework assignment, then enter your answers in Doenet. Materials will be posted as they become available.
+The table below has links to all class notes, preview activities, and homework assignments.
+
+The preview activities are completed in Doenet and are due before the beginning of class (Example: The 02. Algebra Fundamentals Preview Activity is due at 11:00 am on the day that we will cover that topic, January 25).
+
+
+Your weekly homework assignments can be found in the Homework (PDF) column in the table below. You must turn in a complete write-up for each homework assignment. <a href="homework-example.pdf" target="_blank" rel="noopener">Here</a> is an example of what a complete write-up looks like for Week 1 Homework. Make sure the assignment title goes in the top left and your name goes in the top right. Write-ups must be stapled (not folded or taped) in the top left corner, and the paper edges must be clean (not torn from a spiralbound notebook, for example). You must also submit your solutions in Doenet by clicking the link in the Enter Homework Answers column in the table below.
+
+Homework write-ups and their Doenet solutions are due Monday mornings at 11:00 am. For example, Week 1 Homework is due at 11:00 am on January 25, the Monday of Week 2.
 
 ### Units
 
