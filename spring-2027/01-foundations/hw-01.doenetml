@@ -1,3 +1,79 @@
 <problem>
-  <p>Replace this text with the lesson exercises.</p>
+  <title>Week 1 Homework</title>
+  <p>Due Monday, January 25, 11:00 am</p>
+
+  <part>
+    <p>The following sets are given in set-builder notation. List their elements in braces (for example, <m>\{a, b, c, d\}</m>).</p>
+
+    <p><m>\{2n \mid n \in \{1, 2, 3\}\}</m></p>
+    <answer name="setElements1" type="text">{2, 4, 6}</answer>
+
+    <p><m>\{x \mid x \text{ is a vowel}\}</m></p>
+    <answer name="setElements2" type="text">{a, e, i, o, u}</answer>
+
+    <p><m>\{(x, y) \mid x \in \{a, b\}, y \in \{1, 2\}\}</m></p>
+    <answer name="setElements3" type="text">{(a,1), (a,2), (b,1), (b,2)}</answer>
+  </part>
+
+  <part>
+    <p>List the elements of the Cartesian product <m>A \times B</m>. Enter the set in braces.</p>
+
+    <p><m>A = \{a, b\}, B = \{1, 2\}</m></p>
+    <answer name="cartesian1" type="text">{(a,1), (a,2), (b,1), (b,2)}</answer>
+
+    <p><m>A = \{a\}, B = \{x, y, z\}</m></p>
+    <answer name="cartesian2" type="text">{(a,x), (a,y), (a,z)}</answer>
+
+    <p><m>A = \{a, b, c\}, B = \{x, y\}</m></p>
+    <answer name="cartesian3" type="text">{(a,x), (a,y), (b,x), (b,y), (c,x), (c,y)}</answer>
+  </part>
+
+  <part>
+    <p>Let <m>A</m> and <m>B</m> be sets. If <m>A</m> has <m>n</m> elements and <m>B</m> has <m>m</m> elements, how many elements does <m>A \times B</m> have?</p>
+    <mathInput name="cartesianSize"/>
+    <answer name="cartesianSizeAnswer">
+      <award><when>$cartesianSize = n*m</when></award>
+    </answer>
+  </part>
+
+  <part>
+    <p>Let <m>A = \{a, b, c, d\}</m> and <m>B = \{x, y, z\}</m>. Determine whether each relation from <m>A</m> to <m>B</m> is a function from <m>A</m> to <m>B</m>.</p>
+
+    <p><m>R = \{(a,x), (b,x), (c,x), (d,x)\}</m></p>
+    <answer name="relation1">
+      <choice>This relation is not a function.</choice>
+      <choice credit="1">This relation is a function.</choice>
+    </answer>
+
+    <p><m>R = \{(a,x), (b,y), (c,z)\}</m></p>
+    <answer name="relation2">
+      <choice credit="1">This relation is not a function.</choice>
+      <choice>This relation is a function.</choice>
+    </answer>
+
+    <p><m>R = \{(a,x), (b,y), (c,z), (d,z)\}</m></p>
+    <answer name="relation3">
+      <choice>This relation is not a function.</choice>
+      <choice credit="1">This relation is a function.</choice>
+    </answer>
+
+    <p><m>R = \{(a,x), (b,y), (c,z), (d,x), (a,y)\}</m></p>
+    <answer name="relation4">
+      <choice credit="1">This relation is not a function.</choice>
+      <choice>This relation is a function.</choice>
+    </answer>
+  </part>
+
+  <part>
+    <p>Let <m>A = \{a,b\}</m> and <m>B = \{x,y\}</m>. The set <m>B^A</m> is the set of all functions <m>f:A \to B</m>. List the elements of <m>B^A</m> in braces, with each function written as a set of ordered pairs.</p>
+    <answer name="functionSet" type="text">{{(a,x),(b,x)}, {(a,x),(b,y)}, {(a,y),(b,x)}, {(a,y),(b,y)}}</answer>
+  </part>
+
+  <part>
+    <p>Let <m>A</m> and <m>B</m> be sets, and let <m>B^A</m> denote the set of all functions <m>f:A \to B</m>. If <m>A</m> has <m>n</m> elements and <m>B</m> has <m>m</m> elements, how many elements does <m>B^A</m> have?</p>
+    <mathInput name="functionCount"/>
+    <answer name="functionCountAnswer">
+      <award><when>$functionCount = m^n</when></award>
+    </answer>
+  </part>
 </problem>
