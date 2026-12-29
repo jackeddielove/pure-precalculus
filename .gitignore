@@ -8,8 +8,9 @@ build/
 *.synctex.gz
 *.toc
 *.pdf
-!docs/*.pdf
-!docs/spring-2027/*.pdf
+!fall-2026/docs/*.pdf
+!fall-2026/docs/spring-2027/*.pdf
+!spring-2027/*.pdf
 
 # macOS system files
 .DS_Store

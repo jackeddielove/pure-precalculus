@@ -8,6 +8,6 @@
     "**/*.out": true,
     "**/*.synctex.gz": true,
     "**/*.xdv": true,
-    "docs/figures/*.pdf": true
+    "fall-2026/docs/figures/*.pdf": true
   }
 }

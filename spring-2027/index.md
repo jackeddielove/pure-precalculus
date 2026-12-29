@@ -4,7 +4,7 @@ Course notes, preview activities, and weekly homework.
 
 ## Getting Started
 
-* <a href="../docs/doenet-sign-in.pdf" target="_blank" rel="noopener">Doenet Sign-In Instructions (PDF)</a>
+* <a href="doenet-sign-in.pdf" target="_blank" rel="noopener">Doenet Sign-In Instructions (PDF)</a>
 
 ## Weekly Course Materials
 
@@ -43,7 +43,7 @@ Complete the PDF homework assignment, then enter your answers in Doenet. Materia
 <tr><td style="border-bottom: 2px solid">3</td><td style="border-bottom: 2px solid">16. Rational Functions (Part 4)</td><td align="center" style="border-bottom: 2px solid">-</td><td align="center" style="border-bottom: 2px solid">-</td></tr>
 <tr><td rowspan="2" style="border-bottom: 2px solid; border-right: 2px solid"><strong>10</strong> (Mar 22–26)</td><td>4</td><td>17. Exponential and Logarithmic Functions (Part 1)</td><td align="center">-</td><td align="center">-</td><td rowspan="2" align="center" style="border-bottom: 2px solid; border-left: 2px solid">-</td><td rowspan="2" align="center" style="border-bottom: 2px solid">-</td></tr>
 <tr><td style="border-bottom: 2px solid">4</td><td style="border-bottom: 2px solid">18. Exponential and Logarithmic Functions (Part 2)</td><td align="center" style="border-bottom: 2px solid">-</td><td align="center" style="border-bottom: 2px solid">-</td></tr>
-<tr><td style="border-bottom: 2px solid; border-right: 2px solid"><strong>11</strong> (Mar 29–Apr 2)</td><td colspan="6" align="center" style="border-bottom: 2px solid">Spring recess</td></tr>
+<tr><td style="border-bottom: 2px solid; border-right: 2px solid">(Mar 29–Apr 2)</td><td colspan="6" align="center" style="border-bottom: 2px solid">Spring recess</td></tr>
 <tr><td rowspan="2" style="border-bottom: 2px solid; border-right: 2px solid"><strong>12</strong> (Apr 5–9)</td><td>4</td><td>19. Exponential and Logarithmic Functions (Part 3)</td><td align="center">-</td><td align="center">-</td><td rowspan="2" align="center" style="border-bottom: 2px solid; border-left: 2px solid">-</td><td rowspan="2" align="center" style="border-bottom: 2px solid">-</td></tr>
 <tr><td style="border-bottom: 2px solid">4</td><td style="border-bottom: 2px solid">20. Exponential and Logarithmic Functions (Part 4)</td><td align="center" style="border-bottom: 2px solid">-</td><td align="center" style="border-bottom: 2px solid">-</td></tr>
 <tr><td rowspan="2" style="border-bottom: 2px solid; border-right: 2px solid"><strong>13</strong> (Apr 12–16)</td><td>4</td><td>21. Piecewise Functions (Part 1)</td><td align="center">-</td><td align="center">-</td><td rowspan="2" align="center" style="border-bottom: 2px solid; border-left: 2px solid">-</td><td rowspan="2" align="center" style="border-bottom: 2px solid">-</td></tr>

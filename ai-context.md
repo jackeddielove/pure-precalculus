@@ -1,11 +1,12 @@
 # Pure Precalculus — AI Context & Conventions
 
-I am developing LaTeX lesson documents (`tex/0X-topic.tex`) and matching DoenetML preview activities and exercises for a precalculus course. Please follow my exact preamble macros, formatting conventions, and DoenetML patterns below.
+I am developing Spring 2027 LaTeX lesson documents and matching DoenetML preview activities and exercises for a precalculus course. Please follow the active semester's preamble macros, formatting conventions, and DoenetML patterns below.
 
 ## 1. Course Structure & Workflow
 * **Repository Layout:**
-  * `tex/`: Source `.tex` files (`preamble.tex`, `01-systems-of-equations-1.tex`, `02-systems-of-equations-2.tex`, `03-sequences.tex`, etc.).
-  * `docs/`: Compiled PDFs hosted via GitHub Pages alongside `index.md`.
+  * `spring-2027/`: Active course materials, including lesson sources, DoenetML activities, `preamble.tex`, and the course index.
+  * `fall-2026/`: Archived Fall 2026 course sources and published materials.
+  * GitHub Pages is built from `spring-2027/`.
 * **Course Index (`index.md`):** Tracks each section with links to `[Read Notes](0X-....pdf)`, `[Start Preview](https://doenet.org/code/...)`, and `[Start Exercises](https://doenet.org/code/...)`.
 * **Linking Policy:**
   * In `.tex` files, use `\doenetlink{Title}{URL}` **only** for **Preview Activities** (never for homework/exercises).
@@ -85,7 +86,7 @@ I am developing LaTeX lesson documents (`tex/0X-topic.tex`) and matching DoenetM
 </answer>
 ```
 
-## 5. Preamble (`tex/preamble.tex`)
+## 5. Preamble (`spring-2027/preamble.tex`)
 ```latex
 \(\usepackage{graphicx} \usepackage{amsmath, amsthm, amssymb} \usepackage{mathtools} \usepackage{enumitem} \usepackage{pgfplots} \pgfplotsset{compat=1.18} \usepackage{mdframed} \usepackage{float} \usepackage{xcolor} \usepackage{tcolorbox} \usepackage{xurl} \usepackage{colortbl} \usepackage{hyperref} \hypersetup{ colorlinks=true, urlcolor=blue!70!black, linkcolor=purple!70!black } \usepackage\)[capitalise, noabbrev, nameinlink]{cleveref}
 
