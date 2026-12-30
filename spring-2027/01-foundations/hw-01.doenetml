@@ -12,20 +12,32 @@
     <answer name="setElements2" symbolicEquality="true" unorderedCompare="true"><math>{a, e, i, o, u}</math></answer>
 
     <p><m>\{(x, y) \mid x \in \{a, b\}, y \in \{1, 2\}\}</m></p>
-    <answer name="setElements3" symbolicEquality="true" unorderedCompare="true"><math>{(a,1), (a,2), (b,1), (b,2)}</math></answer>
+    <answer name="setElements3" symbolicEquality="true" unorderedCompare="true">
+      <mathInput minWidth="300"/>
+      <math>{(a,1), (a,2), (b,1), (b,2)}</math>
+    </answer>
   </part>
 
   <part>
     <p>List the elements of the Cartesian product <m>A \times B</m>. Enter the set in braces.</p>
 
     <p><m>A = \{a, b\}, B = \{1, 2\}</m></p>
-    <answer name="cartesian1" symbolicEquality="true" unorderedCompare="true"><math>{(a,1), (a,2), (b,1), (b,2)}</math></answer>
+    <answer name="cartesian1" symbolicEquality="true" unorderedCompare="true">
+      <mathInput minWidth="300"/>
+      <math>{(a,1), (a,2), (b,1), (b,2)}</math>
+    </answer>
 
     <p><m>A = \{a\}, B = \{x, y, z\}</m></p>
-    <answer name="cartesian2" symbolicEquality="true" unorderedCompare="true"><math>{(a,x), (a,y), (a,z)}</math></answer>
+    <answer name="cartesian2" symbolicEquality="true" unorderedCompare="true">
+      <mathInput minWidth="300"/>
+      <math>{(a,x), (a,y), (a,z)}</math>
+    </answer>
 
     <p><m>A = \{a, b, c\}, B = \{x, y\}</m></p>
-    <answer name="cartesian3" symbolicEquality="true" unorderedCompare="true"><math>{(a,x), (a,y), (b,x), (b,y), (c,x), (c,y)}</math></answer>
+    <answer name="cartesian3" symbolicEquality="true" unorderedCompare="true">
+      <mathInput minWidth="400"/>
+      <math>{(a,x), (a,y), (b,x), (b,y), (c,x), (c,y)}</math>
+    </answer>
   </part>
 
   <part>
@@ -127,7 +139,10 @@
 
   <part>
     <p>Let <m>A = \{a,b\}</m> and <m>B = \{x,y\}</m>. The set <m>B^A</m> is the set of all functions <m>f:A \to B</m>. List the elements of <m>B^A</m> in braces, with each function written as a set of ordered pairs.</p>
-    <answer name="functionSet" symbolicEquality="true" unorderedCompare="true"><math>{{(a,x),(b,x)}, {(a,x),(b,y)}, {(a,y),(b,x)}, {(a,y),(b,y)}}</math></answer>
+    <answer name="functionSet" symbolicEquality="true" unorderedCompare="true">
+      <mathInput minWidth="550"/>
+      <math>{{(a,x),(b,x)}, {(a,x),(b,y)}, {(a,y),(b,x)}, {(a,y),(b,y)}}</math>
+    </answer>
   </part>
 
   <part>
