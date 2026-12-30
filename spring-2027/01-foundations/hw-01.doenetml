@@ -6,26 +6,26 @@
     <p>The following sets are given in set-builder notation. List their elements in braces (for example, <m>\{a, b, c, d\}</m>).</p>
 
     <p><m>\{2n \mid n \in \{1, 2, 3\}\}</m></p>
-    <answer name="setElements1" type="text">{2, 4, 6}</answer>
+    <answer name="setElements1" symbolicEquality="true" unorderedCompare="true"><math>{2, 4, 6}</math></answer>
 
     <p><m>\{x \mid x \text{ is a vowel}\}</m></p>
-    <answer name="setElements2" type="text">{a, e, i, o, u}</answer>
+    <answer name="setElements2" symbolicEquality="true" unorderedCompare="true"><math>{a, e, i, o, u}</math></answer>
 
     <p><m>\{(x, y) \mid x \in \{a, b\}, y \in \{1, 2\}\}</m></p>
-    <answer name="setElements3" type="text">{(a,1), (a,2), (b,1), (b,2)}</answer>
+    <answer name="setElements3" symbolicEquality="true" unorderedCompare="true"><math>{(a,1), (a,2), (b,1), (b,2)}</math></answer>
   </part>
 
   <part>
     <p>List the elements of the Cartesian product <m>A \times B</m>. Enter the set in braces.</p>
 
     <p><m>A = \{a, b\}, B = \{1, 2\}</m></p>
-    <answer name="cartesian1" type="text">{(a,1), (a,2), (b,1), (b,2)}</answer>
+    <answer name="cartesian1" symbolicEquality="true" unorderedCompare="true"><math>{(a,1), (a,2), (b,1), (b,2)}</math></answer>
 
     <p><m>A = \{a\}, B = \{x, y, z\}</m></p>
-    <answer name="cartesian2" type="text">{(a,x), (a,y), (a,z)}</answer>
+    <answer name="cartesian2" symbolicEquality="true" unorderedCompare="true"><math>{(a,x), (a,y), (a,z)}</math></answer>
 
     <p><m>A = \{a, b, c\}, B = \{x, y\}</m></p>
-    <answer name="cartesian3" type="text">{(a,x), (a,y), (b,x), (b,y), (c,x), (c,y)}</answer>
+    <answer name="cartesian3" symbolicEquality="true" unorderedCompare="true"><math>{(a,x), (a,y), (b,x), (b,y), (c,x), (c,y)}</math></answer>
   </part>
 
   <part>
@@ -65,21 +65,21 @@
   </part>
 
   <part>
-    <p>Let <m>A = \{a, b, c, d\}</m> and <m>B = \{1, 2, 3, 4, 5\}</m>. For each of the following functions <m>f : A \to B</m>, determine the stated sets or elements.</p>
+    <p>Let <m>A = \{a, b, c, d\}</m> and <m>B = \{1, 2, 3, 4, 5\}</m>. For each of the following functions <m>f : A \to B</m>, determine the stated sets or elements. Enter sets in braces.</p>
 
     <part>
       <p><m>f = \{(a, 1), (b, 2), (c, 4), (d, 5)\}</m></p>
       <part>
         <p>The domain of <m>f</m></p>
-        <answer name="function1Domain" type="text">{a, b, c, d}</answer>
+        <answer name="function1Domain" symbolicEquality="true" unorderedCompare="true"><math>{a, b, c, d}</math></answer>
       </part>
       <part>
         <p>The codomain of <m>f</m></p>
-        <answer name="function1Codomain" type="text">{1, 2, 3, 4, 5}</answer>
+        <answer name="function1Codomain" symbolicEquality="true" unorderedCompare="true"><math>{1, 2, 3, 4, 5}</math></answer>
       </part>
       <part>
         <p>The range of <m>f</m></p>
-        <answer name="function1Range" type="text">{1, 2, 4, 5}</answer>
+        <answer name="function1Range" symbolicEquality="true" unorderedCompare="true"><math>{1, 2, 4, 5}</math></answer>
       </part>
       <part>
         <p><m>f(b)</m></p>
@@ -87,7 +87,7 @@
       </part>
       <part>
         <p>The image of <m>\{a, d\}</m></p>
-        <answer name="function1Image" type="text">{1, 5}</answer>
+        <answer name="function1Image" symbolicEquality="true" unorderedCompare="true"><math>{1, 5}</math></answer>
       </part>
     </part>
 
@@ -95,15 +95,20 @@
       <p><m>f = \{(a, 1), (b, 1), (c, 1), (d, 1)\}</m></p>
       <part>
         <p>The domain of <m>f</m></p>
-        <answer name="function2Domain" type="text">{a, b, c, d}</answer>
+        <answer name="function2Domain" symbolicEquality="true" unorderedCompare="true"><math>{a, b, c, d}</math></answer>
       </part>
       <part>
         <p>The codomain of <m>f</m></p>
-        <answer name="function2Codomain" type="text">{1, 2, 3, 4, 5}</answer>
+        <answer name="function2Codomain" symbolicEquality="true" unorderedCompare="true"><math>{1, 2, 3, 4, 5}</math></answer>
       </part>
       <part>
         <p>The range of <m>f</m></p>
-        <answer name="function2Range" type="text">{1}</answer>
+        <!-- Doenet otherwise treats a singleton set as equal to its element. -->
+        <answer name="function2Range" symbolicEquality="true">
+          <mathInput name="function2RangeInput"/>
+          <text name="function2RangeText" hide="true">$function2RangeInput.text</text>
+          <award><when>$function2RangeInput = <math>{1}</math> and $function2RangeText.characters[1] = <text>{</text></when></award>
+        </answer>
       </part>
       <part>
         <p><m>f(b)</m></p>
@@ -111,14 +116,18 @@
       </part>
       <part>
         <p>The image of <m>\{a, d\}</m></p>
-        <answer name="function2Image" type="text">{1}</answer>
+        <answer name="function2Image" symbolicEquality="true">
+          <mathInput name="function2ImageInput"/>
+          <text name="function2ImageText" hide="true">$function2ImageInput.text</text>
+          <award><when>$function2ImageInput = <math>{1}</math> and $function2ImageText.characters[1] = <text>{</text></when></award>
+        </answer>
       </part>
     </part>
   </part>
 
   <part>
     <p>Let <m>A = \{a,b\}</m> and <m>B = \{x,y\}</m>. The set <m>B^A</m> is the set of all functions <m>f:A \to B</m>. List the elements of <m>B^A</m> in braces, with each function written as a set of ordered pairs.</p>
-    <answer name="functionSet" type="text">{{(a,x),(b,x)}, {(a,x),(b,y)}, {(a,y),(b,x)}, {(a,y),(b,y)}}</answer>
+    <answer name="functionSet" symbolicEquality="true" unorderedCompare="true"><math>{{(a,x),(b,x)}, {(a,x),(b,y)}, {(a,y),(b,x)}, {(a,y),(b,y)}}</math></answer>
   </part>
 
   <part>
