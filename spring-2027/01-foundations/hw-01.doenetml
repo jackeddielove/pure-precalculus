@@ -5,6 +5,12 @@
   <part>
     <p>The following sets are given in set-builder notation. List their elements in braces (for example, <m>\{a, b, c, d\}</m>).</p>
 
+    <p><m>\{n \mid n \text{ is an integer}, -2 \lt n \le 3\}</m></p>
+    <answer name="setElements0" symbolicEquality="true" unorderedCompare="true">
+      <mathInput minWidth="300"/>
+      <math>{-1, 0, 1, 2, 3}</math>
+    </answer>
+
     <p><m>\{2n \mid n \in \{1, 2, 3\}\}</m></p>
     <answer name="setElements1" symbolicEquality="true" unorderedCompare="true"><math>{2, 4, 6}</math></answer>
 
