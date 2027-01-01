@@ -10,22 +10,22 @@
 All of the algebra we do in this class is based on a few simple axioms which we state in \Cref{def:field-of-real-numbers}. That definition relies on the notion of a binary operation, so we begin by defining and giving examples of binary operations. After \Cref{def:field-of-real-numbers}, we end this section with the definitions of subtraction and division and some basic properties of equality. Then, in \Cref{sec:properties-of-real-numbers}, we use the material just developed to explore properties of algebra on the real numbers that we use throughout the course.
 
 \begin{definition}[Binary Operations]\label{def:binary-operation}
-    Let \(A\) be a set. A \textbf{binary operation} on \(A\) is a function \(*: A \times A \to A\). That is, a binary operation takes two elements of \(A\) and produces another element of \(A\).
+    Let \(A\) be a set. A \textbf{binary operation} on \(A\) is a function \(\ast: A \times A \to A\). That is, a binary operation takes two elements of \(A\) and produces another element of \(A\). If \(a, b, c \in A\) such that \(\ast((a, b)) = c\), we write \(a \ast b = c\).
 \end{definition}
 
 \begin{example}[Binary Operations]\label{ex:binary-operations}
     The following are examples of binary operations on a set \(A\):
     \begin{itemize}
-        \item Let \(A\) be any noneempty set and for any \(a, b \in A\), define \(*(a, b)=a\). Then \(*\) is a binary operation on \(A\).
-        \item Let \(A = \{a, b, c\}\). Define \(*: A \times A \to A\) by the following table:
+        \item Let \(A\) be any noneempty set and for any \(a, b \in A\), define \(a \ast b=a\). Then \(\ast\) is a binary operation on \(A\).
+        \item Let \(A = \{a, b, c\}\). Define \(\ast: A \times A \to A\) by the following table:
         \[\begin{array}{c|ccc}
-            * & a & b & c \\
+            \ast & a & b & c \\
             \hline
             a & a & b & c \\
             b & b & c & a \\
             c & c & a & b \\
         \end{array}\]
-        For example, \(*(c, b) = a\) since \(a\) is the entry in row \(c\) and column \(b\).
+        For example, \(c \ast b = a\) since \(a\) is the entry in row \(c\) and column \(b\).
         \item The familiar addition \((+)\) and multiplication \((\cdot)\) operations on \(\mathbb{R}\) are binary operations. For example, \(+(3, 5) = 8\) and \(\cdot(3, 5) = 15\).
     \end{itemize}
 \end{example}
