@@ -1,0 +1,63 @@
+\documentclass{article}
+
+\input{../preamble}
+
+\begin{document}
+
+Recall that a function from a set \(A\) to a set \(B\) is a subset of \(A \times B\)---that is, a set of ordered pairs \((a, b)\) where \(a \in A\) and \(b \in B\)---that satisfies certain conditions. In Example 4 in Day 01 Notes, we had \(A = \{1, 2, 3\}\) and \(B = \{x, y\}\)
+
+\begin{definition}[Binary Operations]\label{def:binary-operation}
+    Let \(A\) be a set. A \textbf{binary operation} on \(A\) is a function \(*: A \times A \to A\). That is, a binary operation takes two elements of \(A\) and produces another element of \(A\).
+\end{definition}
+
+\begin{example}\label{ex:binary-operation}
+    Let \(A\) be a set with just three elements, for example, \(A = \{a, b, c\}\). Let's start by listing all the elements of \(A \times A\): 
+    \[
+    A \times A = \{(a,a), (a,b), (a,c), (b,a), (b,b), (b,c), (c,a), (c,b), (c,c)\}.
+    \]
+  
+\end{example}
+
+% \begin{activity}[Binary Operations]
+%     Let \(A=\{a,b,c\}\), and define a binary operation \(*\) on \(A\) by the table below.
+%     \[
+%     \begin{array}{c|ccc}
+%         * & a & b & c \\
+%         \hline
+%         a & b & c & a \\
+%         b & c & a & b \\
+%         c & a & b & c
+%     \end{array}
+%     \]
+%     \begin{enumerate}[label=(\alph*)]
+%         \item What is \(a*b\)?
+%         \item What is \(c*a\)?
+%         \item Is \(*\) closed on \(A\)? Explain.
+%         \item Does \(*\) appear to be commutative on \(A\)? Give evidence for your answer.
+%     \end{enumerate}
+% \end{activity}
+
+% \begin{activity}[From Arithmetic to Algebra]
+%     \begin{enumerate}[label=(\alph*)]
+%         \item Explain why the statement \(a+(-a)=0\) is true for every real number \(a\).
+%         \item Write an equivalent expression for \(a-b\) using addition.
+%         \item Write an equivalent expression for \(\frac{a}{b}\), where \(b\neq 0\), using multiplication.
+%         \item Use the distributive property to rewrite \(3(x+4)\).
+%     \end{enumerate}
+% \end{activity}
+
+% \begin{activity}[Logical Implications]
+%     Consider the statements
+%     \[
+%     P:\ x=2
+%     \qquad\text{and}\qquad
+%     Q:\ x^2=4.
+%     \]
+%     \begin{enumerate}[label=(\alph*)]
+%         \item Does \(P\) imply \(Q\)? Explain.
+%         \item Does \(Q\) imply \(P\)? Explain.
+%         \item Is \(P\) equivalent to \(Q\)? Explain.
+%     \end{enumerate}
+% \end{activity}
+
+\end{document}
