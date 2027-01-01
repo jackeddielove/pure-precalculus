@@ -4,19 +4,46 @@
 
 \begin{document}
 
-Recall that a function from a set \(A\) to a set \(B\) is a subset of \(A \times B\)---that is, a set of ordered pairs \((a, b)\) where \(a \in A\) and \(b \in B\)---that satisfies certain conditions. In Example 4 in Day 01 Notes, we had \(A = \{1, 2, 3\}\) and \(B = \{x, y\}\)
+Recall from Definition 4 of Day 1 Notes that a function \(f\) from a set \(A\) to a set \(B\) is a subset of \(A \times B\) with the property that for every \(a \in A\), there is a unique \(b \in B\) such that \((a, b) \in f\). For example, if \(A = \{a, b, c\}\) and \(B = \{x, y\}\), then \(f = \{(a, x), (b, y), (c, y)\}\) is a function from \(A\) to \(B\) since every element of \(A\) is paired with one, and only one, element of \(B\). In this way, functions ``take'' elements from one set and ``turn them into'' elements from another set.
+
+We can also use functions to combine two elements of a single set into a third element from that same set. Take addition, for example. Addition combines two numbers \(a\) and \(b\) into a third number \(a + b\). We formalize this idea with the following definition.
 
 \begin{definition}[Binary Operations]\label{def:binary-operation}
-    Let \(A\) be a set. A \textbf{binary operation} on \(A\) is a function \(*: A \times A \to A\). That is, a binary operation takes two elements of \(A\) and produces another element of \(A\).
+Let \(A\) be a set. A \textbf{binary operation} on \(A\) is a function \(*: A \times A \to A\). That is, a binary operation takes two elements of \(A\) and produces another element of \(A\). If \(a, b, c \in A\) such that \(\ast((a, b)) = c\), we write \(a \ast b = c\).
 \end{definition}
 
-\begin{example}\label{ex:binary-operation}
-    Let \(A\) be a set with just three elements, for example, \(A = \{a, b, c\}\). Let's start by listing all the elements of \(A \times A\): 
-    \[
-    A \times A = \{(a,a), (a,b), (a,c), (b,a), (b,b), (b,c), (c,a), (c,b), (c,c)\}.
-    \]
-  
+Since a binary operation \(\ast\) on a set \(A\) is a function from \(A \times A\) to \(A\), then by the definition of function, \(\ast\) a subset of \((A \times A) \times A\) with the property that for every \((a, b) \in A \times A\), there is a unique \(c \in A\) such that \(((a, b), c) \in \ast\).
+
+\begin{example}
+Let \(X = \{x, y\}\). Then \(X \times X = \{(x, x), (x, y), (y, x), (y, y)\}\), and
+\[
+\begin{aligned}
+(X \times X) \times X
+= \bigl\{ &((x, x), x), ((x, x), y), \\
+&((x, y), x), ((x, y), y), \\
+&((y, x), x), ((y, x), y), \\
+&((y, y), x), ((y, y), y) \bigr\}.
+\end{aligned}
+\]
 \end{example}
+
+Exercise:
+
+Let \(A = \{a, b, c\}\).
+
+\begin{enumerate}
+    \item Enter the set \(A \times A\).
+    \item Enter the set \((A \times A) \times A\).
+\end{enumerate}
+
+% \begin{example}\label{ex:binary-operation}
+%     Let \(A\) be a set with just three elements, for example, \(A = \{a, b, c\}\). Let's start by listing all the elements of \(A \times A\): 
+%     \[
+%     A \times A = \{(a,a), (a,b), (a,c), (b,a), (b,b), (b,c), (c,a), (c,b), (c,c)\}.
+%     \]
+%     A function from \(A \times A\) to \(A\) is a subset of \((A \times A) \times A\).
+  
+% \end{example}
 
 % \begin{activity}[Binary Operations]
 %     Let \(A=\{a,b,c\}\), and define a binary operation \(*\) on \(A\) by the table below.
