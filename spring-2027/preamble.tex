@@ -124,6 +124,30 @@
 }
 \crefname{example}{Example}{Examples}
 \Crefname{example}{Example}{Examples}
+\newcounter{remark}
+\renewcommand{\theremark}{\arabic{remark}}
+\newenvironment{remark}[1][]{%
+    \refstepcounter{remark}%
+    \begin{tcolorbox}[
+        colback=white,
+        colframe=theoremColor,
+        breakable,
+        boxrule=0pt,
+        leftrule=6pt,
+        rightrule=0pt,
+        toprule=0pt,
+        bottomrule=0pt,
+        arc=2pt,
+        left=8pt, right=8pt, top=6pt, bottom=6pt,
+        before skip=10pt, after skip=10pt
+    ]%
+    \textbf{Remark~\theremark\if\relax\detokenize{#1}\relax\else\space(#1)\fi}%
+    \par\smallskip\ignorespaces
+}{%
+    \end{tcolorbox}%
+}
+\crefname{remark}{Remark}{Remarks}
+\Crefname{remark}{Remark}{Remarks}
 \newcounter{workedexample}
 \renewcommand{\theworkedexample}{\arabic{workedexample}}
 \newenvironment{workedexample}[1][]{%

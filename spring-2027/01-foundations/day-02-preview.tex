@@ -3,116 +3,81 @@
 \input{../preamble}
 
 \begin{document}
-Multiplication and addition are examples of a more general class of object called a binary operation (which we will define in class). When we make a statement like \(3 + 5 = 8\), we can think of the operation \(+\) as taking a pair of numbers \((3, 5)\) and turning it into a third number \(8\). In this way, \(+\) is actually a function \(+: \mathbb{R} \times \mathbb{R} \to \mathbb{R}\).
 
-Consider the familiar multiplication table up to \(9\):
+On Day 2, we take an axiomatic approach to algebra. Instead of using our intuition to understand numbers---and addition and multiplication of numbers---we construct them from abstract principles. Both addition and multiplication are examples of an abstract mathematical object called a binary operation, which we introduce now.
+
+\begin{remark}[An axiomatic approach]\label{rem:binary-operations}
+It may appear that we are over-complicating something as simple as addition and multiplication, but studying these operations axiomatically allows us to justify algebraic rules and recognize hidden assumptions. Having a reliable definition to fall back on allows us to check our intuition (which can be contradictory or ambiguous) with logic.
+\end{remark}
+
+\begin{definition}[Binary Operations]\label{def:binary-operation}
+    Let \(A\) be a set. A \textbf{binary operation} on \(A\) is a function \(\ast: A \times A \to A\). That is, a binary operation takes two elements of \(A\) and produces another element of \(A\). If \(a, b, c \in A\) such that \(\ast((a, b)) = c\), we write \(a \ast b = c\).
+\end{definition}
+
+\begin{example}[Binary Operations]\label{ex:binary-operations}
+    The following are examples of binary operations on a set \(A\):
+    \begin{itemize}
+        \item Addition \((+)\) and multiplication \((\cdot)\) are binary operations on \(\mathbb{R}\). In the notation of \Cref{def:binary-operation}, we write \(+ : \mathbb{R} \times \mathbb{R} \to \mathbb{R}\) and \(\cdot : \mathbb{R} \times \mathbb{R} \to \mathbb{R}\). Since, for example, \(3 + 5 = 8\), then \(((3, 5), 8)\) is an element of \(+\) and \(+((3, 5)) = 8\); similarly, since \(3 \cdot 5 = 15\), then \(((3, 5), 15)\) is an element of \(\cdot\) and \(\cdot((3, 5)) = 15\).        
+        \item Let \(A = \{a, b, c\}\). Define \(\ast: A \times A \to A\) by the following table:
+        \[\begin{array}{c|ccc}
+            \ast & a & b & c \\
+            \hline
+            a & a & b & c \\
+            b & b & c & a \\
+            c & c & a & b \\
+        \end{array}\]
+        For example, \(c \ast b = a\) since \(a\) is the entry in row \(c\) and column \(b\). Equivalently, \(((c, b), a)\) is an element of \(\ast\). According to the table, the binary operation \(\ast\) is the function
+        \[\begin{aligned}
+            \ast = \bigl\{&((a, a), a), ((a, b), b), ((a, c), c),\\
+            &((b, a), b), ((b, b), c), ((b, c), a),\\
+            &((c, a), c), ((c, b), a), ((c, c), b)\bigr\}.
+        \end{aligned}\]
+        
+        \item Let \(A\) be any noneempty set and for any \(a, b \in A\), define \(a \ast b=a\). Then \(\ast\) is a binary operation on \(A\).
+    \end{itemize}
+\end{example}
+
+Exercises:
+
+Let \(A = \{x, y\}\). The binary operation \(\ast\) on \(A\)
+is defined by the table below. Write \(\ast\) as a set of
+ordered pairs as in the second bullet point of \Cref{ex:binary-operations}.
+
 \[
-\begin{array}{c|ccccccccc}
-\times & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 \\
-\hline
-1 & 1 & 2 & 3 & 4 & 5 & 6 & 7 & 8 & 9 \\
-2 & 2 & 4 & 6 & 8 & 10 & 12 & 14 & 16 & 18 \\
-3 & 3 & 6 & 9 & 12 & 15 & 18 & 21 & 24 & 27 \\
-4 & 4 & 8 & 12 & 16 & 20 & 24 & 28 & 32 & 36 \\
-5 & 5 & 10 & 15 & 20 & 25 & 30 & 35 & 40 & 45 \\
-6 & 6 & 12 & 18 & 24 & 30 & 36 & 42 & 48 & 54 \\
-7 & 7 & 14 & 21 & 28 & 35 & 42 & 49 & 56 & 63 \\
-8 & 8 & 16 & 24 & 32 & 40 & 48 & 56 & 64 & 72 \\
-9 & 9 & 18 & 27 & 36 & 45 & 54 & 63 & 72 & 81 \\
+\begin{array}{c|cc}
+    \ast & x & y \\
+    \hline
+    x & y & x \\
+    y & y & y
 \end{array}
 \]
 
-Multiplication is an example of a binary operaation (which we will define in class). We can think of multiplication 
-
-% Recall from Definition 4 of Day 1 Notes that a function \(f\) from a set \(A\) to a set \(B\) is a subset of \(A \times B\) with the property that for every \(a \in A\), there is a unique \(b \in B\) such that \((a, b) \in f\). For example, if \(A = \{a, b, c\}\) and \(B = \{x, y\}\), then \(f = \{(a, x), (b, y), (c, y)\}\) is a function from \(A\) to \(B\) since every element of \(A\) is paired with one, and only one, element of \(B\). In this way, functions ``take'' elements from one set and ``turn them into'' elements from another set.
-
-We can use functions to combine two elements of a single set into a third element from that same set. Take addition, for example. Addition combines two numbers \(a\) and \(b\) into a third number \(a + b\). We formalize this idea with the following definition.
-
-\begin{definition}[Binary Operations]\label{def:binary-operation}
-Let \(A\) be a set. A \textbf{binary operation} on \(A\) is a function \(*: A \times A \to A\). That is, a binary operation takes two elements of \(A\) and produces another element of \(A\). If \(a, b, c \in A\) such that \(\ast((a, b)) = c\), we write \(a \ast b = c\).
-\end{definition}
-
-Since a binary operation \(\ast\) on a set \(A\) is a function from \(A \times A\) to \(A\), then by the definition of function, \(\ast\) a subset of \((A \times A) \times A\) with the property that for every \((a, b) \in A \times A\), there is a unique \(c \in A\) such that \(((a, b), c) \in \ast\).
-
-Let \(A = \{1, 2\}\). Then \(A \times A = \{(1, 1), (1, 2), (2, 1), (2, 2)\}\), and
+Let \(A = \{a, b, c\}\). Define the binary operation
+\(\ast: A \times A \to A\) by
 \[
 \begin{aligned}
-(A \times A) \times A
-= \bigl\{ &\bigl((1, 1), 1\bigr), \bigl((1, 1), 2\bigr), \\
-&\bigl((1, 2), 1\bigr), \bigl((1, 2), 2\bigr), \\
-&\bigl((2, 1), 1\bigr), \bigl((2, 1), 2\bigr), \\
-&\bigl((2, 2), 1\bigr), \bigl((2, 2), 2\bigr) \bigr\}.
+    \ast = \bigl\{&((a,a),b), ((a,b),c), ((a,c),a),\\
+    &((b,a),a), ((b,b),b), ((b,c),c),\\
+    &((c,a),c), ((c,b),a), ((c,c),b)\bigr\}.
 \end{aligned}
 \]
-Thus a binary operation on \(X\) is a subset \(\ast\) of
+Fill out the corresponding table.
+
+Let \(A = \{x,y\}\). For each of the following subsets of
+\((A \times A) \times A\), determine if it defines a binary operation on \(A\). If it does, fill in the corresponding table.
+
 \[
 \begin{aligned}
-\bigl\{ &\bigl((1, 1), 1\bigr), \bigl((1, 1), 2\bigr), \\
-&\bigl((1, 2), 1\bigr), \bigl((1, 2), 2\bigr), \\
-&\bigl((2, 1), 1\bigr), \bigl((2, 1), 2\bigr), \\
-&\bigl((2, 2), 1\bigr), \bigl((2, 2), 2\bigr) \bigr\}
+    R &= \{((x,x),x), ((x,y),y), ((y,x),y), ((y,y),x)\},\\
+    S &= \{((x,x),y), ((x,y),x), ((y,x),y), ((y,y),x)\},\\
+    T &= \{((x,x),x), ((x,y),y), ((y,x),x), ((y,x),y)\}.
 \end{aligned}
 \]
-with the property that for every \((a, b) \in \{(1, 1), (1, 2), (2, 1), (2, 2)\}\), there is a unique \(c \in \{1, 2\}\) such that \(\bigl((a, b), c\bigr) \in \ast\).
 
-Exercise:
 
-Let \(A = \{a, b, c\}\).
 
-\begin{enumerate}
-    \item Enter the set \(A \times A\).
-    \item Enter the set \((A \times A) \times A\).
-\end{enumerate}
 
-% \begin{example}\label{ex:binary-operation}
-%     Let \(A\) be a set with just three elements, for example, \(A = \{a, b, c\}\). Let's start by listing all the elements of \(A \times A\): 
-%     \[
-%     A \times A = \{(a,a), (a,b), (a,c), (b,a), (b,b), (b,c), (c,a), (c,b), (c,c)\}.
-%     \]
-%     A function from \(A \times A\) to \(A\) is a subset of \((A \times A) \times A\).
-  
-% \end{example}
 
-% \begin{activity}[Binary Operations]
-%     Let \(A=\{a,b,c\}\), and define a binary operation \(*\) on \(A\) by the table below.
-%     \[
-%     \begin{array}{c|ccc}
-%         * & a & b & c \\
-%         \hline
-%         a & b & c & a \\
-%         b & c & a & b \\
-%         c & a & b & c
-%     \end{array}
-%     \]
-%     \begin{enumerate}[label=(\alph*)]
-%         \item What is \(a*b\)?
-%         \item What is \(c*a\)?
-%         \item Is \(*\) closed on \(A\)? Explain.
-%         \item Does \(*\) appear to be commutative on \(A\)? Give evidence for your answer.
-%     \end{enumerate}
-% \end{activity}
 
-% \begin{activity}[From Arithmetic to Algebra]
-%     \begin{enumerate}[label=(\alph*)]
-%         \item Explain why the statement \(a+(-a)=0\) is true for every real number \(a\).
-%         \item Write an equivalent expression for \(a-b\) using addition.
-%         \item Write an equivalent expression for \(\frac{a}{b}\), where \(b\neq 0\), using multiplication.
-%         \item Use the distributive property to rewrite \(3(x+4)\).
-%     \end{enumerate}
-% \end{activity}
-
-% \begin{activity}[Logical Implications]
-%     Consider the statements
-%     \[
-%     P:\ x=2
-%     \qquad\text{and}\qquad
-%     Q:\ x^2=4.
-%     \]
-%     \begin{enumerate}[label=(\alph*)]
-%         \item Does \(P\) imply \(Q\)? Explain.
-%         \item Does \(Q\) imply \(P\)? Explain.
-%         \item Is \(P\) equivalent to \(Q\)? Explain.
-%     \end{enumerate}
-% \end{activity}
 
 \end{document}
