@@ -16,7 +16,7 @@ All of the algebra we do in this class is based on a few simple axioms which we 
 \begin{example}[Binary Operations]\label{ex:binary-operations}
     The following are examples of binary operations on a set \(A\):
     \begin{itemize}
-        \item Let \(A\) be any noneempty set and for any \(a, b \in A\), define \(a \ast b=a\). Then \(\ast\) is a binary operation on \(A\).
+        \item Addition \((+)\) and multiplication \((\cdot)\) are binary operations on \(\mathbb{R}\). By definition, a binary operation on \(\mathbb{R}\) is a function from \(\mathbb{R} \times \mathbb{R}\) to \(\mathbb{R}\), so its elements have the form \(((a, b), c)\), where \(a, b, c\) are real numbers. Indeed, the fact that, say, \(2 + 3 = 5\) is equivalent to saying that \(((2, 3), 5)\) is an element of the binary operation \(+\) on \(\mathbb{R}\).
         \item Let \(A = \{a, b, c\}\). Define \(\ast: A \times A \to A\) by the following table:
         \[\begin{array}{c|ccc}
             \ast & a & b & c \\
@@ -25,8 +25,8 @@ All of the algebra we do in this class is based on a few simple axioms which we 
             b & b & c & a \\
             c & c & a & b \\
         \end{array}\]
-        For example, \(c \ast b = a\) since \(a\) is the entry in row \(c\) and column \(b\).
-        \item The familiar addition \((+)\) and multiplication \((\cdot)\) operations on \(\mathbb{R}\) are binary operations. For example, \(+(3, 5) = 8\) and \(\cdot(3, 5) = 15\).
+        For example, \(c \ast b = a\) since \(a\) is the entry in row \(c\) and column \(b\). Equivalently, \(((c, b), a)\) is an element of \(\ast\).
+        \item Let \(A\) be any noneempty set and for any \(a, b \in A\), define \(a \ast b=a\). Then \(\ast\) is a binary operation on \(A\).
     \end{itemize}
 \end{example}
 
